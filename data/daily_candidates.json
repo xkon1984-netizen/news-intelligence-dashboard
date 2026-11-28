@@ -1,45 +1,26 @@
 {
-  "generated_at": "2026-11-28T14:07:52.726048+00:00",
+  "generated_at": "2026-11-28T21:44:28.656655+00:00",
   "counts": {
-    "sportdog": 15,
+    "sportdog": 11,
     "geopolitico": 8,
     "pontos_voice": 6
   },
   "modes": {
     "sportdog": [
       {
-        "external_id": "097acf596b792cd3c565edb5",
+        "external_id": "77f3a3639bf940c542c07c05",
         "mode": "sportdog",
-        "title": "Patrick Berg Transfer from Bodø / Glimt to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVhETE5BM2JwUlI0ckEzV29kSFZGaUxqVXB4d0tkLWIzUUFtYUFtbVBvN2lZVlpaOEEtWGpYYlpuUm4zeWJNMmdiR2tmUXRYQlJvanI0RXotTkd5YkhYWHJNdFlrRExDUUJPUmQ3Y0NIamhoT1pFLWJrNHdhVU93bFN2NGVCVmcwLUkxTw?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Sat, 28 Nov 2026 10:06:13 GMT",
-        "base_score": 58,
-        "candidate_score": 88,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "42c99fb91434053b8e2cd805",
-        "mode": "sportdog",
-        "title": "PAOK - Olympiacos Piraeus - Flashscore.com",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3JOOUxTUV9VZWJuOVpYSU1CRlBEMUFSb0l5bmtoTkVDQmZraXZiWGZKbjZsN3F5UTdKMEJhNUZwamlsTUZyaWQyaTVBT1dwSFBvbTg4cFFCeEJSV3ExR0d3emtaQzF5WWJwdWNDWDU0SHpQSVQzRmdJZUh0a1lpWkFneEtFYWxlc2VxdA?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Sat, 28 Nov 2026 10:02:15 GMT",
-        "base_score": 62,
+        "title": "Olympiacos Interested in Rosario Central’s Defensive Midfielder - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSjhqQkFac1p4b2gyZ2p4aXBNcDU4eFh3Ry1TdkFOWS1oN1gyUHk3ci05bmZsRHpJeVlRYlA3S2ZTMlNzWHduMnlIUXliOGpzbVZESjdfQTI3UkhPdUhZTlgySnJvYi16TTIzRG0yTThHaTBzOVBwTmZuVGlWOEwwM3lwd2U4Y09LanpTQTNIV3BQN3JISzJVc2h2OXNLaTNwUHRSRWdn?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Sat, 28 Nov 2026 15:21:33 GMT",
+        "base_score": 70,
         "candidate_score": 88,
         "priority": "High",
         "matched_keywords": [
           "Olympiacos",
-          "PAOK"
+          "interested in",
+          "midfielder"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
@@ -55,7 +36,7 @@
         "source": "AEK Rumour Watch",
         "published": "Sat, 28 Nov 2026 08:23:55 GMT",
         "base_score": 62,
-        "candidate_score": 88,
+        "candidate_score": 84,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -64,8 +45,28 @@
         "content_type": "news",
         "editorial_type": "Team News",
         "team": "AEK",
-        "readiness": "READY",
-        "needs_second_source": false
+        "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "45337cd8661daa6b147065dc",
+        "mode": "sportdog",
+        "title": "AEK vs PAOK Prediction, Betting Tips, Lineups & Odds | 29 Nov 2026 - Sportsgambler",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEJLbEdQbnYxWmxRRHhzbDlBaERDWmRJaEs3eWFPcHl5NFJna3p2R1B3a1RCd25vTFRXdXM5Vk5Hd29va0NsLXFBTVNRQmZtMzYtcUhJa3BZS0VaRGk0TjBBdmdpTmlMa0xmbFpNVEdiWGxDZTlSamNuV0VBZFZRLXhDT1RLX05rUmU3bFRZSTJSa0NSR055SFU5dWYwSlFK?oc=5",
+        "source": "PAOK Rumour Watch",
+        "published": "Sat, 28 Nov 2026 02:31:14 GMT",
+        "base_score": 62,
+        "candidate_score": 81,
+        "priority": "High",
+        "matched_keywords": [
+          "AEK",
+          "PAOK"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "AEK",
+        "readiness": "VERIFY",
+        "needs_second_source": true
       },
       {
         "external_id": "a3cc780c7a36e2e8dc0b461b",
@@ -75,7 +76,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Fri, 27 Nov 2026 22:35:40 GMT",
         "base_score": 62,
-        "candidate_score": 84,
+        "candidate_score": 81,
         "priority": "High",
         "matched_keywords": [
           "Olympiacos",
@@ -88,46 +89,6 @@
         "needs_second_source": true
       },
       {
-        "external_id": "3924ff34c5979060cebbc9e7",
-        "mode": "sportdog",
-        "title": "Adriano Jagušić Transfer from Panathinaikos to Dinamo Zagreb - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmxBUnp6N3pxanloYnBTbUxCQUpra2VFc1J2M2dqeFpqb2NTT20ycmVHMW11eUxUckFGblRfUDQzWENOVkVXalVZSTRFdjFkZ0VOa2E5VV9hY0JtOXkxZHBjWXo2SVhwcTIyX3hsaV9qN2FiaHhVU2I2eUZxbHNIRUtqU1czXzFYR2VVeTZ5N3QzOURhQ2c?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Fri, 27 Nov 2026 19:35:45 GMT",
-        "base_score": 58,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "490296fd46f6a04fa3f4ac9d",
-        "mode": "sportdog",
-        "title": "Amine Harit Transfer from Olympique Marseille to AEK Athens - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeDU2QzFkSmlOS1lzMjVwUUdzLU54ZjI1Qk5vTkc4Z1dYNnNWQS11RFJQaEplVTA5WTU4dFRFblVlVmdOY0UxVUNRZjNvemxEWVdhRi1PNVRPMnFOV2NPM21NcjJPQ0t1bW9lSDIzeWNjZU5tVllKX0tUZXBfLW5pS0NyVFpjeDZNd09TcFRrQW5ROE1X?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Fri, 27 Nov 2026 18:36:12 GMT",
-        "base_score": 58,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "AEK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
         "external_id": "f52b592288010c78a8327d65",
         "mode": "sportdog",
         "title": "AEK Athens to Sign Adidas Kit Deal - No More Nike - Footy Headlines",
@@ -135,7 +96,7 @@
         "source": "AEK Rumour Watch",
         "published": "Fri, 27 Nov 2026 11:55:00 GMT",
         "base_score": 56,
-        "candidate_score": 77,
+        "candidate_score": 74,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -148,58 +109,17 @@
         "needs_second_source": true
       },
       {
-        "external_id": "e56f354e981b0da60353b8c7",
+        "external_id": "343f54d223eedb0f20d95165",
         "mode": "sportdog",
-        "title": "Maarten Vandevoordt Transfer from RB Leipzig to Paris Saint Germain - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDFwa3hidlB2VGVpWm5oNWluS19PRUU0eTZHZWxrX1daSjJQRF9UbXVDam5KeEFsMnFZSTN3NHFVeXVtbERzSmhmczQ3aXo2bjJINl9HeERzNm9KTEoxVHF2RVFlQS1ONHVEVkZuM2R4cWlFRW1qanlUXzd1S2JJaFh6UmV6UFJxLWFBWTMtX01DeDR2ak5VNmlFTXpRRUk?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Fri, 27 Nov 2026 18:34:40 GMT",
-        "base_score": 52,
-        "candidate_score": 67,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Aris",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Aris",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "f73ba2f0bcf914389c3c5200",
-        "mode": "sportdog",
-        "title": "Amorim confirms Gonçalo Ramos injury after epic Milan comeback win over Jota Silva’s Olympiacos - portugoal.net",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU2VWN1djMzh0QzYyR2RBVVdMZG1PU0NCbkJ6eTFjVVFCNC11dk1RVmE2SkhGRXdKMDJXS3Jvc3N2c2wzbnd4MkdFTDRneFFMWVoyWVF4VWVWbmpZR19UTkJnSHhSdG1MYUZsNkZ1djhkYzF6U1MwN043YjJUaGQxQ0tCOUVyb3ExeENZQ3FnS1o4SDh2UjZKTEwtcENoNUtjWFF2ZjlkcnRncHJqNF8xelNNVWR4T0pfOGFCSmhIalRXdU1rOUx2WFh5eDJwOWVNY3pYUDV3?oc=5",
+        "title": "Olympiacos Eye Nottingham Forest Man as Midfield Addition - roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUV6bW5ISzRvRFNNTDFORThsZFlJQUJ5N2F2UzJPU0RFbHdzQV84dXRETHpZbFN5NTdMeTYwNkpTTl95bmdSS1p5STItMHE0cm5XYXlUZ0c5eW1HQ0JRczB6NElSNV9nSFA1TkU3aVc0cDFicGg3ZEx4MGFGN3BqQ2FyM2hvMi1aX2ZHUEszWHZRVjFfRFI2bGl5YzV2YnhQWEZSNjVXNDA0TC1VcVBkR0hrTmE?oc=5",
         "source": "Olympiacos Rumour Watch",
-        "published": "Fri, 27 Nov 2026 09:02:41 GMT",
-        "base_score": 41,
-        "candidate_score": 61,
+        "published": "Sat, 28 Nov 2026 15:38:45 GMT",
+        "base_score": 31,
+        "candidate_score": 49,
         "priority": "Normal",
         "matched_keywords": [
-          "Olympiacos",
-          "injury"
-        ],
-        "content_type": "news",
-        "editorial_type": "Injury",
-        "team": "Olympiacos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "97ae9550e813e516d4440195",
-        "mode": "sportdog",
-        "title": "Lazio and Roma keeping tabs on Olympiacos defender Lorenzo Pirola - reports - Tribuna.com",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTWhZUjZEdkswRkNBazluWW9HXzZzNWgyYksydnpXQUthNUhJc1RILWszd1FvWV9WQUpUUVZsaEdseFFTaFk3N21qM1FaY2xfS0lROGd6LTF6aGNzRWgxZnRRTzZhUnlmbDBDU1RiV0tqMTNsTk5uQy11SnZqb1JMSVBQdVJsQWEwWEcwLWxaV0YyaDBIaUI5cDgxbFpGWHNGRlV6NmZIRnJkYWZFbnNvRUJB0gG3AUFVX3lxTE5ZdXI1Mk0ySGpVR1ZtaldyMWF5QTZjYVd5ZWpxUlgtbWhOZFYtdVFqV29ESEhrR3BBX0dSNWhCczl0YUxQckFfRFRvTEcwZHpZRTkyaFZyV0dtNnl1dDVaYTducnNmTklQR2JUcFNReUdsSWZFWTdPbUVwMUpEQjFWRVU1NkU4V05kLW5MS245aFFQNUNDTHFLZWJfRXNLWnlSZzlFeUJ0SDBuZ2syekhXQWJfVVFrcw?oc=5",
-        "source": "Transfer Insiders Greece Only",
-        "published": "Sat, 28 Nov 2026 08:05:37 GMT",
-        "base_score": 40,
-        "candidate_score": 58,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos",
-          "defender"
+          "Olympiacos"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
@@ -208,42 +128,21 @@
         "needs_second_source": true
       },
       {
-        "external_id": "c6dc9021a6c155f870df1fb5",
+        "external_id": "bcb7f9f0d376bff72eb30e03",
         "mode": "sportdog",
-        "title": "EUROPA LEAGUE: Juventus, Palace and Bournemouth win as Milan stun Olympiacos - IOL",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNemEtUHcxWkJXSzVha3BrLTZ0WFVEQ2NjRHA4V2xDMC1oemp1ZDFrZWZuaXpDLUZtWFhiWFhPdUdEaUJYS3dsQjViQ1dBTUd5MjFVQTRKRE1hT1JMRUpnWTRTLWZNRTBFdWVSclppRE1QYUdZd3pEbTN5WnpPaFdramV1ZTE0OFExcEQ3YzEydTExTnFraThHRXZuSE1KVG5QM05FbWlZNDRITmF1SzQyUndpRDE2cHM4?oc=5",
+        "title": "Hutchinson stars against Forest owner’s Olympiacos, but Milan still face 50m decision - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWljVzJZVjZuVFZjQ1BwZFNBS1NNUFRPUGVBVU1iaXl1SldFUDZPRDJYeFlseE1vN254QndET0lyTlJWeUY4S2ViaVFVUTh0dVN2ck5seEdQazJrc0lBaHoxNUxKY1ZBSVUwS2F1MkE3X1c1MWZSMV9CUVJqbHhDRnEyMHgtV0xoNVlfSXhwZ2NDemlpRXg5Vg?oc=5",
         "source": "Olympiacos Rumour Watch",
-        "published": "Fri, 27 Nov 2026 04:45:00 GMT",
-        "base_score": 50,
-        "candidate_score": 58,
+        "published": "Sat, 28 Nov 2026 14:08:00 GMT",
+        "base_score": 31,
+        "candidate_score": 49,
         "priority": "Normal",
         "matched_keywords": [
-          "Olympiacos",
-          "Europa League"
+          "Olympiacos"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
         "team": "Olympiacos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "44eeb5718c68f04f25ea8a5c",
-        "mode": "sportdog",
-        "title": "Panathinaikos lose 3-2 at Nordsjælland in Conference League after leading 2-0 - Cyprus Inform",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUZkTGRZbUt4by1Qd29tNVNadm5NYXpnQlZnazczX1FzS2VzQk9uTmI3NFhGQnpLNkl3LW02a3I3VXR5Nl9IaDlqUmM0T05kamFpV2tzOEZ1QURxelN5OXpwbTZka3Z6amcwRm93cDZIN1NVck44ZnJkN3FJZjVVVktJdkhNN1lDazBHYjNYTFdJWXZDa0VOelk1YWxUYmRENERPMWlWX2NqVnFLNFZLbElLOV8?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Fri, 27 Nov 2026 04:38:31 GMT",
-        "base_score": 50,
-        "candidate_score": 58,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos",
-          "Conference League"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
         "readiness": "WATCH",
         "needs_second_source": true
       },
@@ -255,7 +154,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Sat, 28 Nov 2026 13:01:50 GMT",
         "base_score": 31,
-        "candidate_score": 54,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos"
@@ -274,7 +173,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Sat, 28 Nov 2026 10:43:36 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos"
@@ -286,26 +185,138 @@
         "needs_second_source": true
       },
       {
-        "external_id": "f82e3543ca9742b4c8aabe38",
+        "external_id": "8c6ca13aeb335d292495fee9",
         "mode": "sportdog",
-        "title": "Lorenzo Pirola on Roma and Lazio's radar from Olympiacos - Tu Futbolero",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk54dzBRVmJvamNQOTNSNlM4aGVQc0xQNE1wQjFTeFN4V0NQNmR0MFBEZkVPR0dvZkF5VFpiZy00LWVSaTAzQVV3dXRxSHVuRkkzSVNVci1Qei1vVnBaN2JENWttNzlMTWhPQ282UDNVR1ZGNE0zRDdKdDZPb05tZTg2TFpVOFNDVGN1MmlmYjJTcW5sZU9Wb3ZLeXpaNlRi?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Sat, 28 Nov 2026 09:12:42 GMT",
+        "title": "Atromitos vs Panathinaikos Prediction, Betting Tips, Lineups & Odds | 29 Nov 2026 - Sportsgambler",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTVWSFVJVTYxZlNIOU5xTmtzSGlDRlRxc1o0ZjBaTkpZMUl4T3F6c053bF9nUktOdFRISk8zSDhrcVNzakNxMW0yWkstRXU5b3drNUJENEdKdWxGa2s5YTNBVldOd0hTVGJNalhuWlBwUW1zWEk0Q2NWYUx0VzVkZEhvdWh2cWFkWGVwMnlraE1LZHMwUERmWHp5bUNwaWpXcGw1UXBob1FmalpXT3AxSi1aWG0?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Fri, 27 Nov 2026 22:42:41 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 42,
         "priority": "Normal",
         "matched_keywords": [
-          "Olympiacos"
+          "Panathinaikos"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
-        "team": "Olympiacos",
+        "team": "Panathinaikos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "1970634a7eefe2255c2a519f",
+        "mode": "sportdog",
+        "title": "Panathinaikos were winning when Adriano Jagušić was substituted: Greek media question Jacob Neestrup - Nogomania",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWxHTk1pTGZnUnVxMlhrRTR1NEwzc09wUUdMMVJBeW5XY29YeTkxSm80enByTncza2xRby16MkRRd0c1cGo5Tm02QkRqSjhBelplTTZlYTVCdzdSRy1QOG5HY3RjUXRtcnRmUlBsQ09DdFBkS0EzTVRKUEE5djN6TWdUei1SWm4xblBpUmFYbE1vdmE4QzAwd2tGYVRTcWRYWHFyVjluSU8zWUd4RVJmU0NvZC1uU0NCT25URC1JUTZhNFJKcGJMcg?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Fri, 27 Nov 2026 18:02:38 GMT",
+        "base_score": 31,
+        "candidate_score": 42,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Panathinaikos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Panathinaikos",
         "readiness": "WATCH",
         "needs_second_source": true
       }
     ],
     "geopolitico": [
+      {
+        "external_id": "4ce1025862a47a99348950d5",
+        "mode": "geopolitico",
+        "title": "Cumhurbaşkanı Erdoğan’dan Yunanistan ile Diplomasi Trafiği: Konstantinos Tasulas ile Dolmabahçe’de Ege, Doğu Akdeniz ve İkili İlişkiler Görüşüldü! | Haberler > CUMHURBAŞKANI - Ardahan Haberi",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQUhVclRHWFlKRW5WdE5zZ0lzVzllWFppbGhHWjRtNWxhekozMmduR2kzN2YtVnFyQTFPQVZETmpiMnd5UzlPelJoc1VyNmk4MmhSMENaUENwa0tYWFVibEVfZDg5ZERVX3FFSGtFXzA0UHE3MVdXdlBpcTUtSU8wdGdmcmw4NmhKbl9CWmZNUnBjM0kwU3dkN2NWTVhUc0Vhajl1eDhTV01rUzR2SUtCYmhJUk5jbHlyZkFCMVkxTGZYNFZRdy1ZRTNlVnk0NUlaeWp4b3J5MHdEUmZyVTJBYzVnRFVaMkNUaG5sM1F5OXNrNkRqYTRQSHpTUnRRUkVWUWJ1b1hEZUQ?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Sat, 28 Nov 2026 20:36:57 GMT",
+        "base_score": 100,
+        "candidate_score": 115,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Yunanistan",
+          "Ege",
+          "Doğu Akdeniz",
+          "Erdoğan",
+          "diplomasi"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "ecce4c61cad4f16b2fe34c1e",
+        "mode": "geopolitico",
+        "title": "Rum Savunma Bakanı, Fransız araştırma gemisinin Güney Kıbrıs’ın sözde MEB’inde bulunduğunu açıkladı - Kıbrıs Postası",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ2dCTXM4SnV6aWJIc05PSVpsYTIxNDFtbnZ4WGdUeE0wUFFub2M1ek1ocm1faGE5Yk9mbG9rZExxNVl4Smt1c0o3N1poMDlPeXBvREdDTHE2bnNLOU9vVE96ZU1pN3dWazJUS3BvZGtwQ0l0MHpQQ3k1T1dEYjhuUlNtNlB4T1ozbThzVjA4X3dId1hMWllyRXZwcjBpRG9OSGRwa3h4NHRLRWpnR3Q2TEtnLU8yOEowS01DeXJQa19nNmRGZm4tVlNYRW1XVWZhMHI1dFdqRnVOTDB0YXFBNUlpOGZ3Zw?oc=5",
+        "source": "Turkish Greek Defence Watch",
+        "published": "Sat, 28 Nov 2026 17:00:00 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Kıbrıs",
+          "Güney Kıbrıs",
+          "MEB",
+          "araştırma gemisi",
+          "savunma"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "f6da74f772a1aa619566863c",
+        "mode": "geopolitico",
+        "title": "Dolmabahçe'de Erdoğan-Tasulas görüşmesi! Masada Ege ve Doğu Akdeniz vardı - Avaz Türk",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEo5ZTlCRVoxb0tKeEE5SldES3hna01HQklqV2dORWJqcWFsLXdmUy01bTIySE1uZjZMcUpMQVRlRk1QWGtOWnp3OVoxeERWUF96LVJNdlViakFweHctMVNOZ3pPSzJEMkQ4WV9VUDdNQjNOOUFDVXJpeXljRTlhcm9CMzAzc0hsazNMT1N1bkNyN1p1dzY1c25ldm9MTTdRc3lTd2pXN0R2X0pv0gG8AUFVX3lxTFBiUnA4YXB1Y2I0aTU5cXA3a2lMM2tZak94N1k4b19rcWRTbjMzWGt6dFhQM0ZDRHlydkU3UWkteVhPN0JFeW4xeWNQamxxQk9YME9WUmFraTNUTUotSkp0a2FvenBubnZQYkE4MVpvTmkxR25JSmxFbGVVSUp6YWlYYW1YMGlkbW8wZGduMEl0NW1oc1p6ZVZuWDdiMm9JbTdHOE1YTEFLM1RFVmpYTHlBUWJPd2tSWUNkbFpR?oc=5",
+        "source": "Eastern Mediterranean Turkey Watch",
+        "published": "Sat, 28 Nov 2026 15:55:56 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Ege",
+          "Doğu Akdeniz",
+          "Erdoğan",
+          "görüşme",
+          "ada"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "6ee267a5dcc428b148ed433e",
+        "mode": "geopolitico",
+        "title": "Erdoğan, Yunanistan Cumhurbaşkanı Tasulas ile görüştü: Ege ve Doğu Akdeniz vurgusu - Aydınlık",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3N2YU5IOFV5dFBPZ0xhbXpKb2JQZkxac3k4YWNsLVdBenFock9GV1Y4Mm9LNEV4TEZDZ19uaXE1cWVIQUo1QzR3SS1pY3AtU1IyU2M5bEViZUdtMHA4M1JHNUJ1M3pfNUllT3V5Zl82TXhYTFdLWkg2TVpOb0QyYXJuM2djSktoQkIzMnc0bW9UQlJtdzRuOGZlbThKWXo1UHZaS0h0OTJlemFqeWk5VUljREpob3Y2ZnRqVmtB?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Sat, 28 Nov 2026 15:40:19 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Yunanistan",
+          "Ege",
+          "Doğu Akdeniz",
+          "Erdoğan"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "3055302f8f6210e9eb066fc9",
+        "mode": "geopolitico",
+        "title": "Başkan Erdoğan'dan Yunanistan'a Ege ve Doğu Akdeniz mesajı - A Haber",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZzBzZnVBcTEtUUJuenZLZFV2ZldxeHJYTHpQNm1uVGtUb0JjOHdxd2JrOXZMU0hRZ0laZ0p4X1pZQXdSUzZ0WHNpdjJOQTRMSjV6ektJMWJ5bGdFOHE4Qkdyb3pvZXJ3bVVOemE2ZmI5X2k5NG5BUjFDQWZuc3hrUjFoOTB1dWl0TzdUOG5Cd3pKYklhS2Z0RXpWUTUzUFZnclhwakxqY2w?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Sat, 28 Nov 2026 15:39:13 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Yunanistan",
+          "Ege",
+          "Doğu Akdeniz",
+          "Erdoğan"
+        ],
+        "content_type": "turkey_greece"
+      },
       {
         "external_id": "1f6d4e3c6589fbf82fe0fbd8",
         "mode": "geopolitico",
@@ -314,30 +325,13 @@
         "source": "Pakistan Turkey Watch",
         "published": "Sat, 28 Nov 2026 10:30:31 GMT",
         "base_score": 98,
-        "candidate_score": 108,
+        "candidate_score": 104,
         "priority": "URGENT",
         "matched_keywords": [
           "India",
           "Pakistan",
           "China",
           "Turkey"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "28689a51cb62dffb48272e37",
-        "mode": "geopolitico",
-        "title": "Terrorism inflicted heavy losses on Pakistan, KP among worst hit: Musadik Malik - | Associated Press Of Pakistan",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQklQaFBZSVltS1RpQWJXZ3psa0tSdXM4bzRaOW9DQ2U2Z2hrazVwa0U4X2JRakt5XzQ0dlQ4ZlJ6ZGo4RnFlRlFKTG5zZml1dktZQ1RSY2FsZ0FoVDFNX1NEVy04MDVjallxWGh1NVJhMGI0OHVYd0l1SXVnR0hEOXYtUVZPWElRYmZhc2ZjQkpaTDVrUnY1dmJSX3hOaTk3MUZUMktvVmxpVlFwaUVV?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Sat, 28 Nov 2026 11:22:26 GMT",
-        "base_score": 88,
-        "candidate_score": 103,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Pakistan",
-          "Pakistan terrorism",
-          "terrorism"
         ],
         "content_type": "news"
       },
@@ -361,79 +355,6 @@
         "content_type": "news"
       },
       {
-        "external_id": "7b90efe26eb980769f4b016a",
-        "mode": "geopolitico",
-        "title": "Turkey Takes Cyprus Defense Ties With Greece, Israel To The UN - tovima.com",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFQyU1FwMGsxVUdHX3NoLVE2LUtvZEtPbzNoUlh2RDEzeVVDc2Fub2JlcjN0VmRLcnFQOTI0aDZKMk1GanhhTXF6OUdfREZESVpsMzlUTkdERjR4RnlPaFZQUDJsVmRjR3piOFFORVEzaEkyaWk0cTh5ZTBEZkdSbjVWcV9ReF8wai02eW9SUmUxNzRTR1E?oc=5",
-        "source": "Greece Israel Strategic Watch",
-        "published": "Fri, 27 Nov 2026 13:46:28 GMT",
-        "base_score": 100,
-        "candidate_score": 103,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Greece",
-          "Israel",
-          "Cyprus",
-          "Turkey",
-          "defense"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "4675ee1fad77fc9248b4e107",
-        "mode": "geopolitico",
-        "title": "Greece Receives Israeli SPICE Bombs and Rampage Missiles for Its F-16s - Мілітарний",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlVWcUxXTkdlT0JmV2Z0YjVUYjdtUlh3YW9hbUxhWm5SRzJvaWoxN25YLXFFV2N1RjNqUktJQXVQUWNYQXlJT1R3amtlOXJTS1NCNVowWHhJd01TMzcxVHlwOWZ6cThRYmVpNVE0bmp0ejZlV2p4cjFZOXowbGlvS3dJSEhFRDZlaE1LX05lckp5OVEwRFQ5N3NlQ1JqN1M3aGFhbQ?oc=5",
-        "source": "Greece Israel Strategic Watch",
-        "published": "Fri, 27 Nov 2026 13:39:49 GMT",
-        "base_score": 98,
-        "candidate_score": 101,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Greece",
-          "Israel",
-          "Israeli",
-          "F-16"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "097f263353bed8bdcbba756c",
-        "mode": "geopolitico",
-        "title": "Punjab Youth Arrested for Allegedly Sharing Bathinda Army Cantonment Locations With Pakistan’s ISI - SSBCrack",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVA4Sm9yYUtxSnE1am1na2tRWnp3cUxlQXp6bFViLU5Cb0U5X1dxSlVYd1dmbDdvYUJSUU90MURyU0Q3Y1BkSTNXNEZETUE5c0doVE1Cdzk2Q1RJTTBwYjJTTE4yOFB4bkFIZE9ieXFJc0pPUEhiSFhKVHV0c2laZmZKZzZkVGlONGx1ZUhUV05rZGoyVTN5YXRXRmh5Z0M0Y2hPTGVqWTh4LThFMXZ1WlN6QktaZkxrZWhDdEVzVWhPbjlZSkJkUjZMMzF3ek9v?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Sat, 28 Nov 2026 04:44:39 GMT",
-        "base_score": 91,
-        "candidate_score": 97,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Pakistan",
-          "Ege",
-          "ISI",
-          "arrest"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "722bf2268c7e1ad1b8f0d362",
-        "mode": "geopolitico",
-        "title": "Yunanistan, PULS Roketatar Sistemleri İçin 8×8 Askeri Araç Üretecek - SavunmaTR",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEsxX21kNjBoN25LdUpkRnF6RnBKMHZEMlJOSFdRNkFWUGcwcUVULVZ0WE1DaFR3RFRzQWxjSGNyWXNsa2hLc0pUdTVNMlpqeVJwaDYtNHd4OWJzLU9wcDI4MjZhVUMyYXM4WjQ2QlRJSjc2WmhfaVZUR0hLaXMtdDVfZWhERWRHZ1Z5eGtsbFVVeXRRcFNFTw?oc=5",
-        "source": "Turkish Greek Defence Watch",
-        "published": "Fri, 27 Nov 2026 09:17:26 GMT",
-        "base_score": 94,
-        "candidate_score": 97,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Yunanistan",
-          "PULS",
-          "savunma",
-          "askeri"
-        ],
-        "content_type": "turkey_greece"
-      },
-      {
         "external_id": "3926e123680f5e7f81ad7997",
         "mode": "geopolitico",
         "title": "Greece and India Explore Maritime Investment and Shipping Partnership - Greek City Times",
@@ -441,7 +362,7 @@
         "source": "Greece India Strategic Watch",
         "published": "Fri, 27 Nov 2026 21:02:16 GMT",
         "base_score": 86,
-        "candidate_score": 92,
+        "candidate_score": 89,
         "priority": "High",
         "matched_keywords": [
           "Greece",
@@ -461,7 +382,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Sat, 28 Nov 2026 09:03:26 GMT",
         "base_score": 100,
-        "candidate_score": 110,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
@@ -479,12 +400,28 @@
         "source": "Greek Press Pontic Watch",
         "published": "Fri, 27 Nov 2026 15:09:57 GMT",
         "base_score": 100,
-        "candidate_score": 103,
+        "candidate_score": 100,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
           "Τραπεζούντα",
           "Σύλλογος Ποντίων"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "c158d1ef31419eb21b91bf36",
+        "mode": "pontos_voice",
+        "title": "Πανόραμα Θεσσαλονίκης: Το Αρσακλί όπως το θυμούνταν οι Πόντιοι πρόσφυγες - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU43amNpMzBvWU1FbmhiLU9QV1QxT2tEOXlFd3RuX1NZNXZFRXVldm1yNDBHcFNObDlLNl9Nb3NLSkpOc0lsWlFac0ZOdjJXX19CRnBXYmhwcjE5SEczMEFhOGFBOVRpN1RWQ2J6YnBBc0xUdmpEcmdsaTc5czhCUi1Rb3FFU3ltTW93YTZUSlNBcUtYcVBKdzVLNDNJVWNoNXk1UVhEY2pGVjVYYmlaM2xHeGQ?oc=5",
+        "source": "Greek Press Pontic Watch",
+        "published": "Sat, 28 Nov 2026 17:10:00 GMT",
+        "base_score": 75,
+        "candidate_score": 85,
+        "priority": "High",
+        "matched_keywords": [
+          "Pontos",
+          "Πόντιοι"
         ],
         "content_type": "news"
       },
@@ -505,54 +442,37 @@
         "content_type": "news"
       },
       {
-        "external_id": "52a4a55e757c62865ca84f1a",
+        "external_id": "d97d6140d7aa1c273f086ac9",
         "mode": "pontos_voice",
-        "title": "Οι Πόντιοι της Βάδης-Βυρτεμβέργης ενάντια στην κατάργηση της Έδρας Ελληνικής Φιλολογίας στη Φρανκφούρτη – Κάλεσμα για συλλογή υπογραφών - pontosnews.gr",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdG1MR0tqN1lwaE1aQmNHWFFFYmVocUVQa2lHcEFfSUdtQzZ2cVVsTi02M1RZTVZmeFhZbldybTZENld0UkxsRlc0SUJ6eGx2bVpXQ2pxRU9Xd1JQWEJ4RmxxS1pQWVdwdFVwV1NHYUQ2Y2VkTlBFajExbnIwWm1XTFFoSzZJZF9MZl9UYWsxbTZ3QlRrc0xwTFNsZkJYTXZoclQwRjZTZGE0QnB0MlZPSU43dXJnRGRfeE0tZGdBSzZMN3lw?oc=5",
-        "source": "Greek Press Pontic Watch",
-        "published": "Fri, 27 Nov 2026 19:58:42 GMT",
-        "base_score": 75,
-        "candidate_score": 78,
-        "priority": "High",
-        "matched_keywords": [
-          "Pontos",
-          "Πόντιοι"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "399a2e4ff80c0565e75bedd7",
-        "mode": "pontos_voice",
-        "title": "Trabzon'da belediyeler için kritik toplantı! 2027 planı görüşüldü",
-        "url": "https://www.61saat.com/trabzonda-belediyeler-icin-kritik-toplanti-2027-plani-gorusuldu",
+        "title": "Trabzon Şehir Hastanesi'nde yeni gelişme! Randevu sisteminde yerini aldı",
+        "url": "https://www.61saat.com/trabzon-sehir-hastanesinde-yeni-gelisme-randevu-sisteminde-yerini-aldi",
         "source": "61Saat Trabzon",
-        "published": "Sat, 28 Nov 2026 13:42:00 +0300",
-        "base_score": 55,
-        "candidate_score": 65,
+        "published": "Sat, 28 Nov 2026 22:00:00 +0300",
+        "base_score": 44,
+        "candidate_score": 59,
         "priority": "Normal",
         "matched_keywords": [
           "Trabzon",
-          "belediye başkanı",
-          "Trabzon",
-          "Karadeniz"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "5da5d498519284a4cadf23b3",
-        "mode": "pontos_voice",
-        "title": "Ünlü yazar Loresima'dan Trabzon açıklaması! “Ben bu bölgenin yazarıyım”",
-        "url": "https://www.61saat.com/unlu-yazar-loresimadan-trabzon-aciklamasi-ben-bu-bolgenin-yazariyim",
-        "source": "61Saat Trabzon",
-        "published": "Sat, 28 Nov 2026 14:42:00 +0300",
-        "base_score": 49,
-        "candidate_score": 64,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Trabzon",
-          "açıklama",
           "Trabzon",
           "dil"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "8d6de9a8b4a8bcb5ee363e45",
+        "mode": "pontos_voice",
+        "title": "Trabzon-Gümüşhane sınırında yıllardır süren tartışmada yeni karar! Danıştay iptal etti - Haber61",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWF9DeGRURTVEM2N1TjBYTS1LTnFoc1Mtbk5MOVNmZmowaEtsYXg3QlZtQVp3czBlNDdfSUprcXV5Szd0ZUZpU09VN3FOZWt3c0R0YkR0cHJ3LWhuX090N2FRX2JFV3R2Q29oOF8wVnhudnFRT0YxY1B5YnNwSXJ0YnNkaThWdi1ZMUQ3dmNSaE4xTU10c09RZFRtMXU5eTlRa1BZbGdvUzJzQzJtdVFkNHNuUXJwZldPbGtCcDVFVjFSdw?oc=5",
+        "source": "Haber61 Trabzon",
+        "published": "Sat, 28 Nov 2026 06:09:15 GMT",
+        "base_score": 53,
+        "candidate_score": 59,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Trabzon",
+          "Gümüşhane",
+          "tartışma",
+          "Trabzon"
         ],
         "content_type": "news"
       }
@@ -560,38 +480,19 @@
   },
   "items": [
     {
-      "external_id": "097acf596b792cd3c565edb5",
+      "external_id": "77f3a3639bf940c542c07c05",
       "mode": "sportdog",
-      "title": "Patrick Berg Transfer from Bodø / Glimt to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVhETE5BM2JwUlI0ckEzV29kSFZGaUxqVXB4d0tkLWIzUUFtYUFtbVBvN2lZVlpaOEEtWGpYYlpuUm4zeWJNMmdiR2tmUXRYQlJvanI0RXotTkd5YkhYWHJNdFlrRExDUUJPUmQ3Y0NIamhoT1pFLWJrNHdhVU93bFN2NGVCVmcwLUkxTw?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Sat, 28 Nov 2026 10:06:13 GMT",
-      "base_score": 58,
-      "candidate_score": 88,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "42c99fb91434053b8e2cd805",
-      "mode": "sportdog",
-      "title": "PAOK - Olympiacos Piraeus - Flashscore.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3JOOUxTUV9VZWJuOVpYSU1CRlBEMUFSb0l5bmtoTkVDQmZraXZiWGZKbjZsN3F5UTdKMEJhNUZwamlsTUZyaWQyaTVBT1dwSFBvbTg4cFFCeEJSV3ExR0d3emtaQzF5WWJwdWNDWDU0SHpQSVQzRmdJZUh0a1lpWkFneEtFYWxlc2VxdA?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Sat, 28 Nov 2026 10:02:15 GMT",
-      "base_score": 62,
+      "title": "Olympiacos Interested in Rosario Central’s Defensive Midfielder - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSjhqQkFac1p4b2gyZ2p4aXBNcDU4eFh3Ry1TdkFOWS1oN1gyUHk3ci05bmZsRHpJeVlRYlA3S2ZTMlNzWHduMnlIUXliOGpzbVZESjdfQTI3UkhPdUhZTlgySnJvYi16TTIzRG0yTThHaTBzOVBwTmZuVGlWOEwwM3lwd2U4Y09LanpTQTNIV3BQN3JISzJVc2h2OXNLaTNwUHRSRWdn?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Sat, 28 Nov 2026 15:21:33 GMT",
+      "base_score": 70,
       "candidate_score": 88,
       "priority": "High",
       "matched_keywords": [
         "Olympiacos",
-        "PAOK"
+        "interested in",
+        "midfielder"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
@@ -607,7 +508,7 @@
       "source": "AEK Rumour Watch",
       "published": "Sat, 28 Nov 2026 08:23:55 GMT",
       "base_score": 62,
-      "candidate_score": 88,
+      "candidate_score": 84,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -616,8 +517,28 @@
       "content_type": "news",
       "editorial_type": "Team News",
       "team": "AEK",
-      "readiness": "READY",
-      "needs_second_source": false
+      "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "45337cd8661daa6b147065dc",
+      "mode": "sportdog",
+      "title": "AEK vs PAOK Prediction, Betting Tips, Lineups & Odds | 29 Nov 2026 - Sportsgambler",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEJLbEdQbnYxWmxRRHhzbDlBaERDWmRJaEs3eWFPcHl5NFJna3p2R1B3a1RCd25vTFRXdXM5Vk5Hd29va0NsLXFBTVNRQmZtMzYtcUhJa3BZS0VaRGk0TjBBdmdpTmlMa0xmbFpNVEdiWGxDZTlSamNuV0VBZFZRLXhDT1RLX05rUmU3bFRZSTJSa0NSR055SFU5dWYwSlFK?oc=5",
+      "source": "PAOK Rumour Watch",
+      "published": "Sat, 28 Nov 2026 02:31:14 GMT",
+      "base_score": 62,
+      "candidate_score": 81,
+      "priority": "High",
+      "matched_keywords": [
+        "AEK",
+        "PAOK"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "AEK",
+      "readiness": "VERIFY",
+      "needs_second_source": true
     },
     {
       "external_id": "a3cc780c7a36e2e8dc0b461b",
@@ -627,7 +548,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Fri, 27 Nov 2026 22:35:40 GMT",
       "base_score": 62,
-      "candidate_score": 84,
+      "candidate_score": 81,
       "priority": "High",
       "matched_keywords": [
         "Olympiacos",
@@ -640,46 +561,6 @@
       "needs_second_source": true
     },
     {
-      "external_id": "3924ff34c5979060cebbc9e7",
-      "mode": "sportdog",
-      "title": "Adriano Jagušić Transfer from Panathinaikos to Dinamo Zagreb - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmxBUnp6N3pxanloYnBTbUxCQUpra2VFc1J2M2dqeFpqb2NTT20ycmVHMW11eUxUckFGblRfUDQzWENOVkVXalVZSTRFdjFkZ0VOa2E5VV9hY0JtOXkxZHBjWXo2SVhwcTIyX3hsaV9qN2FiaHhVU2I2eUZxbHNIRUtqU1czXzFYR2VVeTZ5N3QzOURhQ2c?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Fri, 27 Nov 2026 19:35:45 GMT",
-      "base_score": 58,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "490296fd46f6a04fa3f4ac9d",
-      "mode": "sportdog",
-      "title": "Amine Harit Transfer from Olympique Marseille to AEK Athens - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeDU2QzFkSmlOS1lzMjVwUUdzLU54ZjI1Qk5vTkc4Z1dYNnNWQS11RFJQaEplVTA5WTU4dFRFblVlVmdOY0UxVUNRZjNvemxEWVdhRi1PNVRPMnFOV2NPM21NcjJPQ0t1bW9lSDIzeWNjZU5tVllKX0tUZXBfLW5pS0NyVFpjeDZNd09TcFRrQW5ROE1X?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Fri, 27 Nov 2026 18:36:12 GMT",
-      "base_score": 58,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "AEK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
       "external_id": "f52b592288010c78a8327d65",
       "mode": "sportdog",
       "title": "AEK Athens to Sign Adidas Kit Deal - No More Nike - Footy Headlines",
@@ -687,7 +568,7 @@
       "source": "AEK Rumour Watch",
       "published": "Fri, 27 Nov 2026 11:55:00 GMT",
       "base_score": 56,
-      "candidate_score": 77,
+      "candidate_score": 74,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -700,58 +581,17 @@
       "needs_second_source": true
     },
     {
-      "external_id": "e56f354e981b0da60353b8c7",
+      "external_id": "343f54d223eedb0f20d95165",
       "mode": "sportdog",
-      "title": "Maarten Vandevoordt Transfer from RB Leipzig to Paris Saint Germain - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDFwa3hidlB2VGVpWm5oNWluS19PRUU0eTZHZWxrX1daSjJQRF9UbXVDam5KeEFsMnFZSTN3NHFVeXVtbERzSmhmczQ3aXo2bjJINl9HeERzNm9KTEoxVHF2RVFlQS1ONHVEVkZuM2R4cWlFRW1qanlUXzd1S2JJaFh6UmV6UFJxLWFBWTMtX01DeDR2ak5VNmlFTXpRRUk?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Fri, 27 Nov 2026 18:34:40 GMT",
-      "base_score": 52,
-      "candidate_score": 67,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Aris",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Aris",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "f73ba2f0bcf914389c3c5200",
-      "mode": "sportdog",
-      "title": "Amorim confirms Gonçalo Ramos injury after epic Milan comeback win over Jota Silva’s Olympiacos - portugoal.net",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU2VWN1djMzh0QzYyR2RBVVdMZG1PU0NCbkJ6eTFjVVFCNC11dk1RVmE2SkhGRXdKMDJXS3Jvc3N2c2wzbnd4MkdFTDRneFFMWVoyWVF4VWVWbmpZR19UTkJnSHhSdG1MYUZsNkZ1djhkYzF6U1MwN043YjJUaGQxQ0tCOUVyb3ExeENZQ3FnS1o4SDh2UjZKTEwtcENoNUtjWFF2ZjlkcnRncHJqNF8xelNNVWR4T0pfOGFCSmhIalRXdU1rOUx2WFh5eDJwOWVNY3pYUDV3?oc=5",
+      "title": "Olympiacos Eye Nottingham Forest Man as Midfield Addition - roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUV6bW5ISzRvRFNNTDFORThsZFlJQUJ5N2F2UzJPU0RFbHdzQV84dXRETHpZbFN5NTdMeTYwNkpTTl95bmdSS1p5STItMHE0cm5XYXlUZ0c5eW1HQ0JRczB6NElSNV9nSFA1TkU3aVc0cDFicGg3ZEx4MGFGN3BqQ2FyM2hvMi1aX2ZHUEszWHZRVjFfRFI2bGl5YzV2YnhQWEZSNjVXNDA0TC1VcVBkR0hrTmE?oc=5",
       "source": "Olympiacos Rumour Watch",
-      "published": "Fri, 27 Nov 2026 09:02:41 GMT",
-      "base_score": 41,
-      "candidate_score": 61,
+      "published": "Sat, 28 Nov 2026 15:38:45 GMT",
+      "base_score": 31,
+      "candidate_score": 49,
       "priority": "Normal",
       "matched_keywords": [
-        "Olympiacos",
-        "injury"
-      ],
-      "content_type": "news",
-      "editorial_type": "Injury",
-      "team": "Olympiacos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "97ae9550e813e516d4440195",
-      "mode": "sportdog",
-      "title": "Lazio and Roma keeping tabs on Olympiacos defender Lorenzo Pirola - reports - Tribuna.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTWhZUjZEdkswRkNBazluWW9HXzZzNWgyYksydnpXQUthNUhJc1RILWszd1FvWV9WQUpUUVZsaEdseFFTaFk3N21qM1FaY2xfS0lROGd6LTF6aGNzRWgxZnRRTzZhUnlmbDBDU1RiV0tqMTNsTk5uQy11SnZqb1JMSVBQdVJsQWEwWEcwLWxaV0YyaDBIaUI5cDgxbFpGWHNGRlV6NmZIRnJkYWZFbnNvRUJB0gG3AUFVX3lxTE5ZdXI1Mk0ySGpVR1ZtaldyMWF5QTZjYVd5ZWpxUlgtbWhOZFYtdVFqV29ESEhrR3BBX0dSNWhCczl0YUxQckFfRFRvTEcwZHpZRTkyaFZyV0dtNnl1dDVaYTducnNmTklQR2JUcFNReUdsSWZFWTdPbUVwMUpEQjFWRVU1NkU4V05kLW5MS245aFFQNUNDTHFLZWJfRXNLWnlSZzlFeUJ0SDBuZ2syekhXQWJfVVFrcw?oc=5",
-      "source": "Transfer Insiders Greece Only",
-      "published": "Sat, 28 Nov 2026 08:05:37 GMT",
-      "base_score": 40,
-      "candidate_score": 58,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos",
-        "defender"
+        "Olympiacos"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
@@ -760,42 +600,21 @@
       "needs_second_source": true
     },
     {
-      "external_id": "c6dc9021a6c155f870df1fb5",
+      "external_id": "bcb7f9f0d376bff72eb30e03",
       "mode": "sportdog",
-      "title": "EUROPA LEAGUE: Juventus, Palace and Bournemouth win as Milan stun Olympiacos - IOL",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNemEtUHcxWkJXSzVha3BrLTZ0WFVEQ2NjRHA4V2xDMC1oemp1ZDFrZWZuaXpDLUZtWFhiWFhPdUdEaUJYS3dsQjViQ1dBTUd5MjFVQTRKRE1hT1JMRUpnWTRTLWZNRTBFdWVSclppRE1QYUdZd3pEbTN5WnpPaFdramV1ZTE0OFExcEQ3YzEydTExTnFraThHRXZuSE1KVG5QM05FbWlZNDRITmF1SzQyUndpRDE2cHM4?oc=5",
+      "title": "Hutchinson stars against Forest owner’s Olympiacos, but Milan still face 50m decision - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWljVzJZVjZuVFZjQ1BwZFNBS1NNUFRPUGVBVU1iaXl1SldFUDZPRDJYeFlseE1vN254QndET0lyTlJWeUY4S2ViaVFVUTh0dVN2ck5seEdQazJrc0lBaHoxNUxKY1ZBSVUwS2F1MkE3X1c1MWZSMV9CUVJqbHhDRnEyMHgtV0xoNVlfSXhwZ2NDemlpRXg5Vg?oc=5",
       "source": "Olympiacos Rumour Watch",
-      "published": "Fri, 27 Nov 2026 04:45:00 GMT",
-      "base_score": 50,
-      "candidate_score": 58,
+      "published": "Sat, 28 Nov 2026 14:08:00 GMT",
+      "base_score": 31,
+      "candidate_score": 49,
       "priority": "Normal",
       "matched_keywords": [
-        "Olympiacos",
-        "Europa League"
+        "Olympiacos"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
       "team": "Olympiacos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "44eeb5718c68f04f25ea8a5c",
-      "mode": "sportdog",
-      "title": "Panathinaikos lose 3-2 at Nordsjælland in Conference League after leading 2-0 - Cyprus Inform",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUZkTGRZbUt4by1Qd29tNVNadm5NYXpnQlZnazczX1FzS2VzQk9uTmI3NFhGQnpLNkl3LW02a3I3VXR5Nl9IaDlqUmM0T05kamFpV2tzOEZ1QURxelN5OXpwbTZka3Z6amcwRm93cDZIN1NVck44ZnJkN3FJZjVVVktJdkhNN1lDazBHYjNYTFdJWXZDa0VOelk1YWxUYmRENERPMWlWX2NqVnFLNFZLbElLOV8?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Fri, 27 Nov 2026 04:38:31 GMT",
-      "base_score": 50,
-      "candidate_score": 58,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos",
-        "Conference League"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
       "readiness": "WATCH",
       "needs_second_source": true
     },
@@ -807,7 +626,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Sat, 28 Nov 2026 13:01:50 GMT",
       "base_score": 31,
-      "candidate_score": 54,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos"
@@ -826,7 +645,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Sat, 28 Nov 2026 10:43:36 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos"
@@ -838,23 +657,135 @@
       "needs_second_source": true
     },
     {
-      "external_id": "f82e3543ca9742b4c8aabe38",
+      "external_id": "8c6ca13aeb335d292495fee9",
       "mode": "sportdog",
-      "title": "Lorenzo Pirola on Roma and Lazio's radar from Olympiacos - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk54dzBRVmJvamNQOTNSNlM4aGVQc0xQNE1wQjFTeFN4V0NQNmR0MFBEZkVPR0dvZkF5VFpiZy00LWVSaTAzQVV3dXRxSHVuRkkzSVNVci1Qei1vVnBaN2JENWttNzlMTWhPQ282UDNVR1ZGNE0zRDdKdDZPb05tZTg2TFpVOFNDVGN1MmlmYjJTcW5sZU9Wb3ZLeXpaNlRi?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Sat, 28 Nov 2026 09:12:42 GMT",
+      "title": "Atromitos vs Panathinaikos Prediction, Betting Tips, Lineups & Odds | 29 Nov 2026 - Sportsgambler",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTVWSFVJVTYxZlNIOU5xTmtzSGlDRlRxc1o0ZjBaTkpZMUl4T3F6c053bF9nUktOdFRISk8zSDhrcVNzakNxMW0yWkstRXU5b3drNUJENEdKdWxGa2s5YTNBVldOd0hTVGJNalhuWlBwUW1zWEk0Q2NWYUx0VzVkZEhvdWh2cWFkWGVwMnlraE1LZHMwUERmWHp5bUNwaWpXcGw1UXBob1FmalpXT3AxSi1aWG0?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Fri, 27 Nov 2026 22:42:41 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 42,
       "priority": "Normal",
       "matched_keywords": [
-        "Olympiacos"
+        "Panathinaikos"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
-      "team": "Olympiacos",
+      "team": "Panathinaikos",
       "readiness": "WATCH",
       "needs_second_source": true
+    },
+    {
+      "external_id": "1970634a7eefe2255c2a519f",
+      "mode": "sportdog",
+      "title": "Panathinaikos were winning when Adriano Jagušić was substituted: Greek media question Jacob Neestrup - Nogomania",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWxHTk1pTGZnUnVxMlhrRTR1NEwzc09wUUdMMVJBeW5XY29YeTkxSm80enByTncza2xRby16MkRRd0c1cGo5Tm02QkRqSjhBelplTTZlYTVCdzdSRy1QOG5HY3RjUXRtcnRmUlBsQ09DdFBkS0EzTVRKUEE5djN6TWdUei1SWm4xblBpUmFYbE1vdmE4QzAwd2tGYVRTcWRYWHFyVjluSU8zWUd4RVJmU0NvZC1uU0NCT25URC1JUTZhNFJKcGJMcg?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Fri, 27 Nov 2026 18:02:38 GMT",
+      "base_score": 31,
+      "candidate_score": 42,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Panathinaikos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Panathinaikos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "4ce1025862a47a99348950d5",
+      "mode": "geopolitico",
+      "title": "Cumhurbaşkanı Erdoğan’dan Yunanistan ile Diplomasi Trafiği: Konstantinos Tasulas ile Dolmabahçe’de Ege, Doğu Akdeniz ve İkili İlişkiler Görüşüldü! | Haberler > CUMHURBAŞKANI - Ardahan Haberi",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQUhVclRHWFlKRW5WdE5zZ0lzVzllWFppbGhHWjRtNWxhekozMmduR2kzN2YtVnFyQTFPQVZETmpiMnd5UzlPelJoc1VyNmk4MmhSMENaUENwa0tYWFVibEVfZDg5ZERVX3FFSGtFXzA0UHE3MVdXdlBpcTUtSU8wdGdmcmw4NmhKbl9CWmZNUnBjM0kwU3dkN2NWTVhUc0Vhajl1eDhTV01rUzR2SUtCYmhJUk5jbHlyZkFCMVkxTGZYNFZRdy1ZRTNlVnk0NUlaeWp4b3J5MHdEUmZyVTJBYzVnRFVaMkNUaG5sM1F5OXNrNkRqYTRQSHpTUnRRUkVWUWJ1b1hEZUQ?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Sat, 28 Nov 2026 20:36:57 GMT",
+      "base_score": 100,
+      "candidate_score": 115,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Yunanistan",
+        "Ege",
+        "Doğu Akdeniz",
+        "Erdoğan",
+        "diplomasi"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "ecce4c61cad4f16b2fe34c1e",
+      "mode": "geopolitico",
+      "title": "Rum Savunma Bakanı, Fransız araştırma gemisinin Güney Kıbrıs’ın sözde MEB’inde bulunduğunu açıkladı - Kıbrıs Postası",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ2dCTXM4SnV6aWJIc05PSVpsYTIxNDFtbnZ4WGdUeE0wUFFub2M1ek1ocm1faGE5Yk9mbG9rZExxNVl4Smt1c0o3N1poMDlPeXBvREdDTHE2bnNLOU9vVE96ZU1pN3dWazJUS3BvZGtwQ0l0MHpQQ3k1T1dEYjhuUlNtNlB4T1ozbThzVjA4X3dId1hMWllyRXZwcjBpRG9OSGRwa3h4NHRLRWpnR3Q2TEtnLU8yOEowS01DeXJQa19nNmRGZm4tVlNYRW1XVWZhMHI1dFdqRnVOTDB0YXFBNUlpOGZ3Zw?oc=5",
+      "source": "Turkish Greek Defence Watch",
+      "published": "Sat, 28 Nov 2026 17:00:00 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Kıbrıs",
+        "Güney Kıbrıs",
+        "MEB",
+        "araştırma gemisi",
+        "savunma"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "f6da74f772a1aa619566863c",
+      "mode": "geopolitico",
+      "title": "Dolmabahçe'de Erdoğan-Tasulas görüşmesi! Masada Ege ve Doğu Akdeniz vardı - Avaz Türk",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEo5ZTlCRVoxb0tKeEE5SldES3hna01HQklqV2dORWJqcWFsLXdmUy01bTIySE1uZjZMcUpMQVRlRk1QWGtOWnp3OVoxeERWUF96LVJNdlViakFweHctMVNOZ3pPSzJEMkQ4WV9VUDdNQjNOOUFDVXJpeXljRTlhcm9CMzAzc0hsazNMT1N1bkNyN1p1dzY1c25ldm9MTTdRc3lTd2pXN0R2X0pv0gG8AUFVX3lxTFBiUnA4YXB1Y2I0aTU5cXA3a2lMM2tZak94N1k4b19rcWRTbjMzWGt6dFhQM0ZDRHlydkU3UWkteVhPN0JFeW4xeWNQamxxQk9YME9WUmFraTNUTUotSkp0a2FvenBubnZQYkE4MVpvTmkxR25JSmxFbGVVSUp6YWlYYW1YMGlkbW8wZGduMEl0NW1oc1p6ZVZuWDdiMm9JbTdHOE1YTEFLM1RFVmpYTHlBUWJPd2tSWUNkbFpR?oc=5",
+      "source": "Eastern Mediterranean Turkey Watch",
+      "published": "Sat, 28 Nov 2026 15:55:56 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Ege",
+        "Doğu Akdeniz",
+        "Erdoğan",
+        "görüşme",
+        "ada"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "6ee267a5dcc428b148ed433e",
+      "mode": "geopolitico",
+      "title": "Erdoğan, Yunanistan Cumhurbaşkanı Tasulas ile görüştü: Ege ve Doğu Akdeniz vurgusu - Aydınlık",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3N2YU5IOFV5dFBPZ0xhbXpKb2JQZkxac3k4YWNsLVdBenFock9GV1Y4Mm9LNEV4TEZDZ19uaXE1cWVIQUo1QzR3SS1pY3AtU1IyU2M5bEViZUdtMHA4M1JHNUJ1M3pfNUllT3V5Zl82TXhYTFdLWkg2TVpOb0QyYXJuM2djSktoQkIzMnc0bW9UQlJtdzRuOGZlbThKWXo1UHZaS0h0OTJlemFqeWk5VUljREpob3Y2ZnRqVmtB?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Sat, 28 Nov 2026 15:40:19 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Yunanistan",
+        "Ege",
+        "Doğu Akdeniz",
+        "Erdoğan"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "3055302f8f6210e9eb066fc9",
+      "mode": "geopolitico",
+      "title": "Başkan Erdoğan'dan Yunanistan'a Ege ve Doğu Akdeniz mesajı - A Haber",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZzBzZnVBcTEtUUJuenZLZFV2ZldxeHJYTHpQNm1uVGtUb0JjOHdxd2JrOXZMU0hRZ0laZ0p4X1pZQXdSUzZ0WHNpdjJOQTRMSjV6ektJMWJ5bGdFOHE4Qkdyb3pvZXJ3bVVOemE2ZmI5X2k5NG5BUjFDQWZuc3hrUjFoOTB1dWl0TzdUOG5Cd3pKYklhS2Z0RXpWUTUzUFZnclhwakxqY2w?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Sat, 28 Nov 2026 15:39:13 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Yunanistan",
+        "Ege",
+        "Doğu Akdeniz",
+        "Erdoğan"
+      ],
+      "content_type": "turkey_greece"
     },
     {
       "external_id": "1f6d4e3c6589fbf82fe0fbd8",
@@ -864,30 +795,13 @@
       "source": "Pakistan Turkey Watch",
       "published": "Sat, 28 Nov 2026 10:30:31 GMT",
       "base_score": 98,
-      "candidate_score": 108,
+      "candidate_score": 104,
       "priority": "URGENT",
       "matched_keywords": [
         "India",
         "Pakistan",
         "China",
         "Turkey"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "28689a51cb62dffb48272e37",
-      "mode": "geopolitico",
-      "title": "Terrorism inflicted heavy losses on Pakistan, KP among worst hit: Musadik Malik - | Associated Press Of Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQklQaFBZSVltS1RpQWJXZ3psa0tSdXM4bzRaOW9DQ2U2Z2hrazVwa0U4X2JRakt5XzQ0dlQ4ZlJ6ZGo4RnFlRlFKTG5zZml1dktZQ1RSY2FsZ0FoVDFNX1NEVy04MDVjallxWGh1NVJhMGI0OHVYd0l1SXVnR0hEOXYtUVZPWElRYmZhc2ZjQkpaTDVrUnY1dmJSX3hOaTk3MUZUMktvVmxpVlFwaUVV?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Sat, 28 Nov 2026 11:22:26 GMT",
-      "base_score": 88,
-      "candidate_score": 103,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Pakistan",
-        "Pakistan terrorism",
-        "terrorism"
       ],
       "content_type": "news"
     },
@@ -911,79 +825,6 @@
       "content_type": "news"
     },
     {
-      "external_id": "7b90efe26eb980769f4b016a",
-      "mode": "geopolitico",
-      "title": "Turkey Takes Cyprus Defense Ties With Greece, Israel To The UN - tovima.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFQyU1FwMGsxVUdHX3NoLVE2LUtvZEtPbzNoUlh2RDEzeVVDc2Fub2JlcjN0VmRLcnFQOTI0aDZKMk1GanhhTXF6OUdfREZESVpsMzlUTkdERjR4RnlPaFZQUDJsVmRjR3piOFFORVEzaEkyaWk0cTh5ZTBEZkdSbjVWcV9ReF8wai02eW9SUmUxNzRTR1E?oc=5",
-      "source": "Greece Israel Strategic Watch",
-      "published": "Fri, 27 Nov 2026 13:46:28 GMT",
-      "base_score": 100,
-      "candidate_score": 103,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Greece",
-        "Israel",
-        "Cyprus",
-        "Turkey",
-        "defense"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "4675ee1fad77fc9248b4e107",
-      "mode": "geopolitico",
-      "title": "Greece Receives Israeli SPICE Bombs and Rampage Missiles for Its F-16s - Мілітарний",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlVWcUxXTkdlT0JmV2Z0YjVUYjdtUlh3YW9hbUxhWm5SRzJvaWoxN25YLXFFV2N1RjNqUktJQXVQUWNYQXlJT1R3amtlOXJTS1NCNVowWHhJd01TMzcxVHlwOWZ6cThRYmVpNVE0bmp0ejZlV2p4cjFZOXowbGlvS3dJSEhFRDZlaE1LX05lckp5OVEwRFQ5N3NlQ1JqN1M3aGFhbQ?oc=5",
-      "source": "Greece Israel Strategic Watch",
-      "published": "Fri, 27 Nov 2026 13:39:49 GMT",
-      "base_score": 98,
-      "candidate_score": 101,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Greece",
-        "Israel",
-        "Israeli",
-        "F-16"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "097f263353bed8bdcbba756c",
-      "mode": "geopolitico",
-      "title": "Punjab Youth Arrested for Allegedly Sharing Bathinda Army Cantonment Locations With Pakistan’s ISI - SSBCrack",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVA4Sm9yYUtxSnE1am1na2tRWnp3cUxlQXp6bFViLU5Cb0U5X1dxSlVYd1dmbDdvYUJSUU90MURyU0Q3Y1BkSTNXNEZETUE5c0doVE1Cdzk2Q1RJTTBwYjJTTE4yOFB4bkFIZE9ieXFJc0pPUEhiSFhKVHV0c2laZmZKZzZkVGlONGx1ZUhUV05rZGoyVTN5YXRXRmh5Z0M0Y2hPTGVqWTh4LThFMXZ1WlN6QktaZkxrZWhDdEVzVWhPbjlZSkJkUjZMMzF3ek9v?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Sat, 28 Nov 2026 04:44:39 GMT",
-      "base_score": 91,
-      "candidate_score": 97,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Pakistan",
-        "Ege",
-        "ISI",
-        "arrest"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "722bf2268c7e1ad1b8f0d362",
-      "mode": "geopolitico",
-      "title": "Yunanistan, PULS Roketatar Sistemleri İçin 8×8 Askeri Araç Üretecek - SavunmaTR",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEsxX21kNjBoN25LdUpkRnF6RnBKMHZEMlJOSFdRNkFWUGcwcUVULVZ0WE1DaFR3RFRzQWxjSGNyWXNsa2hLc0pUdTVNMlpqeVJwaDYtNHd4OWJzLU9wcDI4MjZhVUMyYXM4WjQ2QlRJSjc2WmhfaVZUR0hLaXMtdDVfZWhERWRHZ1Z5eGtsbFVVeXRRcFNFTw?oc=5",
-      "source": "Turkish Greek Defence Watch",
-      "published": "Fri, 27 Nov 2026 09:17:26 GMT",
-      "base_score": 94,
-      "candidate_score": 97,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Yunanistan",
-        "PULS",
-        "savunma",
-        "askeri"
-      ],
-      "content_type": "turkey_greece"
-    },
-    {
       "external_id": "3926e123680f5e7f81ad7997",
       "mode": "geopolitico",
       "title": "Greece and India Explore Maritime Investment and Shipping Partnership - Greek City Times",
@@ -991,7 +832,7 @@
       "source": "Greece India Strategic Watch",
       "published": "Fri, 27 Nov 2026 21:02:16 GMT",
       "base_score": 86,
-      "candidate_score": 92,
+      "candidate_score": 89,
       "priority": "High",
       "matched_keywords": [
         "Greece",
@@ -1009,7 +850,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Sat, 28 Nov 2026 09:03:26 GMT",
       "base_score": 100,
-      "candidate_score": 110,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
@@ -1027,12 +868,28 @@
       "source": "Greek Press Pontic Watch",
       "published": "Fri, 27 Nov 2026 15:09:57 GMT",
       "base_score": 100,
-      "candidate_score": 103,
+      "candidate_score": 100,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
         "Τραπεζούντα",
         "Σύλλογος Ποντίων"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "c158d1ef31419eb21b91bf36",
+      "mode": "pontos_voice",
+      "title": "Πανόραμα Θεσσαλονίκης: Το Αρσακλί όπως το θυμούνταν οι Πόντιοι πρόσφυγες - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbU43amNpMzBvWU1FbmhiLU9QV1QxT2tEOXlFd3RuX1NZNXZFRXVldm1yNDBHcFNObDlLNl9Nb3NLSkpOc0lsWlFac0ZOdjJXX19CRnBXYmhwcjE5SEczMEFhOGFBOVRpN1RWQ2J6YnBBc0xUdmpEcmdsaTc5czhCUi1Rb3FFU3ltTW93YTZUSlNBcUtYcVBKdzVLNDNJVWNoNXk1UVhEY2pGVjVYYmlaM2xHeGQ?oc=5",
+      "source": "Greek Press Pontic Watch",
+      "published": "Sat, 28 Nov 2026 17:10:00 GMT",
+      "base_score": 75,
+      "candidate_score": 85,
+      "priority": "High",
+      "matched_keywords": [
+        "Pontos",
+        "Πόντιοι"
       ],
       "content_type": "news"
     },
@@ -1053,54 +910,37 @@
       "content_type": "news"
     },
     {
-      "external_id": "52a4a55e757c62865ca84f1a",
+      "external_id": "d97d6140d7aa1c273f086ac9",
       "mode": "pontos_voice",
-      "title": "Οι Πόντιοι της Βάδης-Βυρτεμβέργης ενάντια στην κατάργηση της Έδρας Ελληνικής Φιλολογίας στη Φρανκφούρτη – Κάλεσμα για συλλογή υπογραφών - pontosnews.gr",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdG1MR0tqN1lwaE1aQmNHWFFFYmVocUVQa2lHcEFfSUdtQzZ2cVVsTi02M1RZTVZmeFhZbldybTZENld0UkxsRlc0SUJ6eGx2bVpXQ2pxRU9Xd1JQWEJ4RmxxS1pQWVdwdFVwV1NHYUQ2Y2VkTlBFajExbnIwWm1XTFFoSzZJZF9MZl9UYWsxbTZ3QlRrc0xwTFNsZkJYTXZoclQwRjZTZGE0QnB0MlZPSU43dXJnRGRfeE0tZGdBSzZMN3lw?oc=5",
-      "source": "Greek Press Pontic Watch",
-      "published": "Fri, 27 Nov 2026 19:58:42 GMT",
-      "base_score": 75,
-      "candidate_score": 78,
-      "priority": "High",
-      "matched_keywords": [
-        "Pontos",
-        "Πόντιοι"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "399a2e4ff80c0565e75bedd7",
-      "mode": "pontos_voice",
-      "title": "Trabzon'da belediyeler için kritik toplantı! 2027 planı görüşüldü",
-      "url": "https://www.61saat.com/trabzonda-belediyeler-icin-kritik-toplanti-2027-plani-gorusuldu",
+      "title": "Trabzon Şehir Hastanesi'nde yeni gelişme! Randevu sisteminde yerini aldı",
+      "url": "https://www.61saat.com/trabzon-sehir-hastanesinde-yeni-gelisme-randevu-sisteminde-yerini-aldi",
       "source": "61Saat Trabzon",
-      "published": "Sat, 28 Nov 2026 13:42:00 +0300",
-      "base_score": 55,
-      "candidate_score": 65,
+      "published": "Sat, 28 Nov 2026 22:00:00 +0300",
+      "base_score": 44,
+      "candidate_score": 59,
       "priority": "Normal",
       "matched_keywords": [
         "Trabzon",
-        "belediye başkanı",
-        "Trabzon",
-        "Karadeniz"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "5da5d498519284a4cadf23b3",
-      "mode": "pontos_voice",
-      "title": "Ünlü yazar Loresima'dan Trabzon açıklaması! “Ben bu bölgenin yazarıyım”",
-      "url": "https://www.61saat.com/unlu-yazar-loresimadan-trabzon-aciklamasi-ben-bu-bolgenin-yazariyim",
-      "source": "61Saat Trabzon",
-      "published": "Sat, 28 Nov 2026 14:42:00 +0300",
-      "base_score": 49,
-      "candidate_score": 64,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Trabzon",
-        "açıklama",
         "Trabzon",
         "dil"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "8d6de9a8b4a8bcb5ee363e45",
+      "mode": "pontos_voice",
+      "title": "Trabzon-Gümüşhane sınırında yıllardır süren tartışmada yeni karar! Danıştay iptal etti - Haber61",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWF9DeGRURTVEM2N1TjBYTS1LTnFoc1Mtbk5MOVNmZmowaEtsYXg3QlZtQVp3czBlNDdfSUprcXV5Szd0ZUZpU09VN3FOZWt3c0R0YkR0cHJ3LWhuX090N2FRX2JFV3R2Q29oOF8wVnhudnFRT0YxY1B5YnNwSXJ0YnNkaThWdi1ZMUQ3dmNSaE4xTU10c09RZFRtMXU5eTlRa1BZbGdvUzJzQzJtdVFkNHNuUXJwZldPbGtCcDVFVjFSdw?oc=5",
+      "source": "Haber61 Trabzon",
+      "published": "Sat, 28 Nov 2026 06:09:15 GMT",
+      "base_score": 53,
+      "candidate_score": 59,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Trabzon",
+        "Gümüşhane",
+        "tartışma",
+        "Trabzon"
       ],
       "content_type": "news"
     }
