@@ -31,6 +31,15 @@ jobs:
           cp dashboard/style.css _site/style.css
           cp dashboard/app.js _site/app.js
           cp data/news.json _site/data/news.json
+          if [ -f data/source_health.json ]; then
+            cp data/source_health.json _site/data/source_health.json
+          fi
+          if [ -f data/daily_candidates.json ]; then
+            cp data/daily_candidates.json _site/data/daily_candidates.json
+          fi
+          if [ -f data/published_watch.json ]; then
+            cp data/published_watch.json _site/data/published_watch.json
+          fi
           if [ -f dashboard/data/transfer_sources.json ]; then
             cp dashboard/data/transfer_sources.json _site/data/transfer_sources.json
           fi
