@@ -28,11 +28,14 @@ sources:
     required_any: ["Greece", "Greek", "Turkey", "Turkish", "Cyprus", "IMEC", "Eastern Mediterranean", "India-Middle East-Europe"]
 
   - name: Ynet Greece Turkey Cyprus IMEC Watch
-    url: "https://news.google.com/rss/search?q=(site%3Aynetnews.com+OR+site%3Aynet.co.il)+(Greece+OR+Greek+OR+Turkey+OR+Turkish+OR+Cyprus+OR+IMEC+OR+%22Eastern+Mediterranean%22)+when%3A7d&hl=en&gl=IL&ceid=IL%3Aen"
+    # English Ynetnews only. The previous OR of ynet.co.il plus a quoted
+    # phrase was the feed that failed XML parsing. The response is also
+    # sanitized before parse (bare ampersands, HTML error pages).
+    url: "https://news.google.com/rss/search?q=site%3Aynetnews.com+(Greece+OR+Greek+OR+Turkey+OR+Turkish+OR+Cyprus+OR+IMEC+OR+EastMed+OR+Eastern+Mediterranean)+when%3A7d&hl=en&gl=US&ceid=US%3Aen"
     modes: [geopolitico]
     source_weight: 1.20
     max_age_days: 8
-    required_any: ["Greece", "Greek", "Turkey", "Turkish", "Cyprus", "IMEC", "Eastern Mediterranean"]
+    required_any: ["Greece", "Greek", "Turkey", "Turkish", "Cyprus", "IMEC", "Eastern Mediterranean", "EastMed"]
 
   - name: i24NEWS Greece Turkey Cyprus IMEC Watch
     url: "https://news.google.com/rss/search?q=site%3Ai24news.tv+(Greece+OR+Greek+OR+Turkey+OR+Turkish+OR+Cyprus+OR+IMEC+OR+%22Eastern+Mediterranean%22)+when%3A7d&hl=en&gl=IL&ceid=IL%3Aen"
