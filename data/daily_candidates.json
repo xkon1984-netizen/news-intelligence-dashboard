@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T02:11:19.735379+00:00",
+  "generated_at": "2026-12-18T08:31:26.977724+00:00",
   "counts": {
-    "sportdog": 15,
+    "sportdog": 12,
     "geopolitico": 8,
     "pontos_voice": 6
   },
@@ -15,8 +15,8 @@
         "source": "TransferFeed Greek Super League",
         "published": "Thu, 17 Dec 2026 09:39:51 GMT",
         "base_score": 69,
-        "candidate_score": 95,
-        "priority": "URGENT",
+        "candidate_score": 92,
+        "priority": "High",
         "matched_keywords": [
           "AEK",
           "transfer",
@@ -27,68 +27,6 @@
         "team": "AEK",
         "readiness": "READY",
         "needs_second_source": false
-      },
-      {
-        "external_id": "e74cb5b0ad218759820a8da0",
-        "mode": "sportdog",
-        "title": "Olympiacos Piraeus U17 - Loan player history (Detailed view) - Transfermarkt",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHFxM29ndzZQWVFpZTVyNldOZVktcEhMUDQ1Y0E1d2dXZ2hKOFhPM2FJRVBYYjhhYnN0ODhIdFM3RjVnOEZFanJ4SzhKT2VNQlVVcTU0enVqbTZwMzIyaUlUVWJ6YWNxdjJBeVRPSHRCa01QWXFwc0FRNWRJOWduQkNtSnhVSFZtZzhRSlFQRU80dmVlNHZMUjE5b211ZHJMRklDQjlZQlhLb0VycjQ1SERGeVVVVU9FeVE?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Wed, 16 Dec 2026 15:39:47 GMT",
-        "base_score": 69,
-        "candidate_score": 89,
-        "priority": "High",
-        "matched_keywords": [
-          "Olympiacos",
-          "transfer",
-          "loan"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Olympiacos",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "cd270954e5fa62ae221715a1",
-        "mode": "sportdog",
-        "title": "Roma Monitor AEK Athens Striker Zini Amid Transfer Interest - cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42bWp1UXVXcXRWVmFIbFdYUUtCdzRURWhMTnhBdFhjeEFnT2VuTGl6b0pyTUNzbkNYblhCVWhBZEFMZE1BQWw1NnNWcE0xR05ZUGZtdHo3VjJ0UWY2SC1kcg?oc=5",
-        "source": "AEK Rumour Watch",
-        "published": "Wed, 16 Dec 2026 18:03:00 GMT",
-        "base_score": 64,
-        "candidate_score": 84,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "transfer",
-          "striker"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "AEK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "fe06e9f91c8f9770e70fcfa8",
-        "mode": "sportdog",
-        "title": "Taison Transfer from PAOK to OFI - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZFZCZC1jRU1MSnU0dXZRVmRjVndaWWttWWdjZnZ0QV9Wa0JYMGVFM0tQS0Vtakd0Mzhkc0ROYTJUYkdjM0lXa2tkWXdTNFROOTFOeHhwQnVGNjgtRjhHX05UYTlwbFZpelBCZ1M0VUU?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Wed, 16 Dec 2026 20:44:53 GMT",
-        "base_score": 58,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "PAOK",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "PAOK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
       },
       {
         "external_id": "484b27a83967e0c62265ac41",
@@ -111,18 +49,38 @@
         "needs_second_source": true
       },
       {
-        "external_id": "bb6fdefddb3a42ada40aba06",
+        "external_id": "fe06e9f91c8f9770e70fcfa8",
         "mode": "sportdog",
-        "title": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live - inkl",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUpTSVRabUZwVXE5cG9fXzhGeTQ1dUtHQldYNnZ6WVZHcDZuVExRUl9zRXoxOHhoNnhjS3E0VU9OaU1DeTcyTkp1TVNTdi1YLU1HWUhHUUpLcV82TXd6TFF3R0F1NmhKQ3B2aWxfMnAzWmUxLUU0SlhqRC1tTkhUd0MtX2FjZHhjajBITVc1RVhKdzY4cEFkZkl6XzVLUEdVdGFzTXAyN1lzX00?oc=5",
+        "title": "Taison Transfer from PAOK to OFI - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZFZCZC1jRU1MSnU0dXZRVmRjVndaWWttWWdjZnZ0QV9Wa0JYMGVFM0tQS0Vtakd0Mzhkc0ROYTJUYkdjM0lXa2tkWXdTNFROOTFOeHhwQnVGNjgtRjhHX05UYTlwbFZpelBCZ1M0VUU?oc=5",
+        "source": "TransferFeed Greek Super League",
+        "published": "Wed, 16 Dec 2026 20:44:53 GMT",
+        "base_score": 58,
+        "candidate_score": 78,
+        "priority": "High",
+        "matched_keywords": [
+          "PAOK",
+          "transfer"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "PAOK",
+        "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "67eec6fd90d4df6c8befdbd7",
+        "mode": "sportdog",
+        "title": "Ex-PGMOL chief reveals how Premier League refs would have responded to Brighton 'winner' vs Panathinaikos - Football Insider",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObkROWlBIZlp0V2lDd2g0OGlONVVRcVM0WFhZNFB0YThzaWtUYzg0N3NMTHY0VGFnUEJ5YlI2dGtCUFNHSzJnREhLNWhUWTg4ZDhMZW5WRGdHQ2gyWG5ZWjB4eWFzVjI1clJiTkVheE1uTy1NeV91QThWY1I5YjBGMEw4Tk5WRXZMN3BFc2k5SWZ4eENEc0hBWEd4S1VIWmtjbkIyMDVrWUhDeVRycVZoSXdrWkF6bjdnMGdVcGlQSUpSNmpSODFNM25oWFIwaFBOcjFvVk1qbU5DREF1UlNoZDF0ZWdrX0tBS29Odmx3LTM?oc=5",
         "source": "Panathinaikos Rumour Watch",
-        "published": "Thu, 17 Dec 2026 21:44:35 GMT",
-        "base_score": 50,
-        "candidate_score": 68,
+        "published": "Fri, 18 Dec 2026 07:54:39 GMT",
+        "base_score": 41,
+        "candidate_score": 64,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos",
-          "Conference League"
+          "football"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
@@ -131,32 +89,32 @@
         "needs_second_source": true
       },
       {
-        "external_id": "370a9fdd71bd42d97c4543f7",
+        "external_id": "358e44ac8abaf9ef3ab91e11",
         "mode": "sportdog",
-        "title": "England legend's son named on Brighton bench for first time as Seagulls face Panathinaikos in Conference League - The Sun",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1ZCU05ia3RzUXV2VVRlQzBiRmNOQ1Bvd1pPZDhnZVZFRzQ3Sjd2cjhLdGdwX3hOcUdxRzc1QjBRSU5GRERhYnJsTUxIUlJlR193d2dkSGo3ZDJNMy0zaWVDV3lqOWxwSHNLUHlVZDU2blZPSi1udkxjWjBiVjYtOXVGSkYyLS1JYnI5R2lEbUh4cV8tSlhXenlNUFJ3MVNFcnUxVFF6Ym1uVkI5aGFJ?oc=5",
+        "title": "Today’s football games and predictions: Fleetwood vs Everton | Panathinaikos vs Brighton | Thursday, 17 December - TNT Sports",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CVjNHNUVmcU50UTV3eVAwaWNGMnZZQjNnY2VmOTRkZXJkbmx1NW1EaTRmREF5R251QTZPZUd0Y0trY0tiVm5Odk15Y01laG51cXA2TXVLM3hvZ0ItNzhRWHA5VEVyeXJtQjV5eXVfcnhhUld0Z3NSS0lyQlFGdTA?oc=5",
         "source": "Panathinaikos Rumour Watch",
-        "published": "Thu, 17 Dec 2026 20:42:00 GMT",
-        "base_score": 50,
-        "candidate_score": 68,
+        "published": "Fri, 18 Dec 2026 05:44:22 GMT",
+        "base_score": 41,
+        "candidate_score": 64,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos",
-          "Conference League"
+          "football"
         ],
         "content_type": "news",
-        "editorial_type": "Team News",
+        "editorial_type": "Match / Analysis",
         "team": "Panathinaikos",
         "readiness": "VERIFY",
         "needs_second_source": true
       },
       {
-        "external_id": "6558991207006ce180bbeea9",
+        "external_id": "2516ef28ec8d40686e9ed9b3",
         "mode": "sportdog",
-        "title": "How to watch Panathinaikos vs Brighton for FREE: Live stream Conference League game online from anywhere - FourFourTwo",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPam95QVFyMmJQQ3d4OGpadlRQY25iNzlIcm1vVEpDajJPbzhobGpOdHlwZWdkOWZ6aU9WbHQ0Y1lBU2tVdEN2a0JtM0VrWGpoYkJ0M2pKUjB2cF9FTEJkNk5DbElKbzFhb2FtZXhBZ04zZDJxTlltRXE1RDFCUTAxMHVEc2tJV2ZvNldqdG1qNDg3TnQ4b2tFMFBIY2dydw?oc=5",
+        "title": "Brighton scrape through in Conference League after Panathinaikos draw - Belfast Telegraph",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcEhPQkc5RXpjV0J4bTZHYTdyNlFrOWt5TXR2TFEwcE1pZmgwNGl0ZjNBeFlKSXRRT0tPTl9nUEl6NmRRRU9aaTZ0MXA5b0ZkbkRpQTgtUTlnSENSQjA5WnZydHhsZE03RlNscHkyMl93N3FfNUlRV1U2WXFpdmluUG9SNHJSYzVfZTJWWjJ5MHduN1RQbnktV0tYcXNmajZ6bTRrTnpwS2VZeHZjbnlrc2Q0S00tSk9jaTZoTVU2RTdlUnlMZ1JHczBqWTZ6VW8xenc?oc=5",
         "source": "Panathinaikos Rumour Watch",
-        "published": "Thu, 17 Dec 2026 17:00:00 GMT",
+        "published": "Thu, 17 Dec 2026 22:04:07 GMT",
         "base_score": 50,
         "candidate_score": 64,
         "priority": "Normal",
@@ -171,12 +129,12 @@
         "needs_second_source": true
       },
       {
-        "external_id": "76d5bd806fc9508aa605c9cc",
+        "external_id": "370a9fdd71bd42d97c4543f7",
         "mode": "sportdog",
-        "title": "Panathinaikos vs Brighton Live Stream: How to Watch UEFA Conference League (Dec. 17, 2026) - Fubo",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX1JUaVBVTXo1TE91bVNyQkduNFM0a2JCeDktOFg1eHJMckxSSlJ1YVdYXzRVRXlQOWc3LXJHLWtURzgtUUphZWM1SFNUSWRhRWFpVE9WcmlKVWx5Qk5nQWdsbFZrcEFNNWh0emFSOHFFS0ZtTHVBLU1SN3dWU0ZrLVlOeU9yZVU2alB0QnQybTRHY3VuaW5JeFR5WnVCRjJjckpIQ3p0QjNla09KY1NpaFNieVFOX2ZPV2c?oc=5",
+        "title": "England legend's son named on Brighton bench for first time as Seagulls face Panathinaikos in Conference League - The Sun",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1ZCU05ia3RzUXV2VVRlQzBiRmNOQ1Bvd1pPZDhnZVZFRzQ3Sjd2cjhLdGdwX3hOcUdxRzc1QjBRSU5GRERhYnJsTUxIUlJlR193d2dkSGo3ZDJNMy0zaWVDV3lqOWxwSHNLUHlVZDU2blZPSi1udkxjWjBiVjYtOXVGSkYyLS1JYnI5R2lEbUh4cV8tSlhXenlNUFJ3MVNFcnUxVFF6Ym1uVkI5aGFJ?oc=5",
         "source": "Panathinaikos Rumour Watch",
-        "published": "Thu, 17 Dec 2026 15:43:31 GMT",
+        "published": "Thu, 17 Dec 2026 20:42:00 GMT",
         "base_score": 50,
         "candidate_score": 64,
         "priority": "Normal",
@@ -198,7 +156,7 @@
         "source": "PAOK Rumour Watch",
         "published": "Fri, 18 Dec 2026 01:44:36 GMT",
         "base_score": 31,
-        "candidate_score": 54,
+        "candidate_score": 49,
         "priority": "Normal",
         "matched_keywords": [
           "PAOK"
@@ -217,7 +175,7 @@
         "source": "PAOK Rumour Watch",
         "published": "Thu, 17 Dec 2026 21:09:09 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "PAOK"
@@ -236,7 +194,7 @@
         "source": "PAOK Rumour Watch",
         "published": "Thu, 17 Dec 2026 18:48:21 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "PAOK"
@@ -274,7 +232,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Wed, 16 Dec 2026 21:53:56 GMT",
         "base_score": 31,
-        "candidate_score": 42,
+        "candidate_score": 39,
         "priority": "Normal",
         "matched_keywords": [
           "Olympiacos"
@@ -284,60 +242,41 @@
         "team": "Olympiacos",
         "readiness": "WATCH",
         "needs_second_source": true
-      },
-      {
-        "external_id": "e4eb2715defe79599a7ef888",
-        "mode": "sportdog",
-        "title": "Atromitos vs. AEK Athens (17 Dec, 2026) Live Score - ESPN Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoeG1OZUVYeEtmaXBTMUstdzJ2MGFqS0F6NE02OGZSVlRabXZ0b0xhSnpSSmN0XzdPd1l3ZHNhcUFWQ1J4NDVPb0xxZEU5dVpGUFlWR29VYmgzUFVrampjenNBV2hKV2lY?oc=5",
-        "source": "AEK Rumour Watch",
-        "published": "Wed, 16 Dec 2026 18:56:36 GMT",
-        "base_score": 31,
-        "candidate_score": 39,
-        "priority": "Normal",
-        "matched_keywords": [
-          "AEK"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "AEK",
-        "readiness": "WATCH",
-        "needs_second_source": true
       }
     ],
     "geopolitico": [
       {
-        "external_id": "43c9c1e50deaa66c47bab1c2",
+        "external_id": "64c053a5a57ec9f83565c1da",
         "mode": "geopolitico",
-        "title": "Mitsotakis welcomes EU-India trade deal, highlighting opportunities for Greece - The Greek Herald",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTE9LTngteVYwckFaV3RHSU9IZHBoNTE3OHYxUG1DUUFobm5WWmpiM3NrTW9XV09iLWVqZWFlR0NNZDAya0FMUk5ZV0lMNUtIcWxEZjV5NUtlcElScTRHdHpzVXVLVFMwTUFlcjhPMkMyRWN5eU9oYTZwWk50OGJ4aFVjRHFZSm5SdXlKUWlzWERLVWVYVzVIUzlRVUU3Y1RxRVg4VFRmc1ItU21RdjJR?oc=5",
-        "source": "Greece India Strategic Watch",
-        "published": "Wed, 16 Dec 2026 22:47:20 GMT",
+        "title": "Israeli PM Eisenkot discusses bilateral ties with counterparts from Italy, Ukraine, Greece, Cyprus - ANI News",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOXpZcnNIVldCQ3o5VlJlb29pMFRoY3ExUUx2VmZTN1ZCT2JnQnJzV05LZU9qZ3BTaEpUcDdqYTdwdTJ4Q3psdGo1aTZiOFlOSVRYLWRoSEFEUTFBQWVfSEZhaWNfRkR5OFhjU1h6OEozeGo1dEJnZGNMZWxYWlRzcmJCUUltOEQ4TmMzdXpNYkNUUE9jdDd1NXloWVV2czZjRjdPeGdON1NveGl2MTFDWVN3bEt0TWlqc3RiczFUa0hoYlVTT3FxUFpyZmQteXJUU3B2OWZDWkxubGFONXR2NUZFQWJjbms2Z2NlVg?oc=5",
+        "source": "Greece Israel Strategic Watch",
+        "published": "Fri, 18 Dec 2026 02:48:00 GMT",
         "base_score": 100,
-        "candidate_score": 103,
+        "candidate_score": 110,
         "priority": "URGENT",
         "matched_keywords": [
           "Greece",
-          "India",
-          "Mitsotakis",
-          "trade"
+          "Israel",
+          "Israeli",
+          "Cyprus"
         ],
         "content_type": "news"
       },
       {
-        "external_id": "1f47db5f0c65c42d52f017a3",
+        "external_id": "df2ebba59587db783f31810b",
         "mode": "geopolitico",
-        "title": "PM Mitsotakis: EU-India free trade agreement has particular significance for Greece... A market of 1.3 billion people opens up to Greek products - Hellasjournal.com",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOUhjeGZZV0FWNkVidmhLN0Y4UXAxTV9QNlRKQl91eUdzdDNRVlBTTVVaQWZlbDMxZElWTWlPRFB0dHRtT04yc0E4azhsUy1udWJkMVVadmUyNW5oY2ZqZndGS2hxS1VIS0xIT3B5RDBuV2laUWRYT0wzMWRQZTdMbHUtbUk5WV9PUFNnRFBBNTVXRm9MVHNjTUxDa1ZZbkVpSWNFOUozeWlWRGVvVTNIMXVPTHZ0WDZiU2U0U1JSUDBmMEwtMzVOem5hQVR3bFRVRVFYVFV4X2pjalhwNk1nMktTU2gwXzNGMkZYWk5rX3ZWSGJ5Z3BJRnAxeGFsYmg2S1F6SmRB?oc=5",
+        "title": "Greek PM Mitsotakis Sees India-EU Trade Deal Expanding Greek Agricultural Exports - CEOWORLD magazine",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONE9FMHFnTkd6OTF0Vm1yX0Q5M3M0SW43Tm0yUFRjNExYZkszUWlSQVRpRUNqb3I5Z2xQeFEwV2JrUXpBZngxdUtWa2szZFhNYkxsU0RoeUEtNl93NzZnSTU0aXJ1YUJUamhsa2V4cVEyNkZmeXUyaEU3d2ZBYWZPQWtmNVpjcmtZOEpYcjU1RzM0bU5BazE5blZRSlpGaTMxc2NEV1BDTWpvMjNkVXRoNE1ESVA?oc=5",
         "source": "Greece India Strategic Watch",
-        "published": "Wed, 16 Dec 2026 20:15:31 GMT",
-        "base_score": 100,
-        "candidate_score": 103,
+        "published": "Fri, 18 Dec 2026 05:35:20 GMT",
+        "base_score": 86,
+        "candidate_score": 101,
         "priority": "URGENT",
         "matched_keywords": [
-          "Greece",
           "India",
           "Mitsotakis",
+          "ports",
           "trade"
         ],
         "content_type": "news"
@@ -362,58 +301,6 @@
         "content_type": "news"
       },
       {
-        "external_id": "ee916b3d7bb76b9f4cb84d49",
-        "mode": "geopolitico",
-        "title": "Eisenkot speaks with leaders of Italy, Ukraine, Greece, Cyprus, agrees to meet Zelensky soon - The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYzZXbDlMN3EzQ2h2Q0dXM2FOc2tYZzk4SWZvRWQyLUNTak5RV0pHRVU1eDBLbEd1c2dWamhMOXN1QUdUNEhxMWU4OFlqNEdiZHNCZGpvZlRSNXZxSEZMRFZOVVRzT29lQThQLTJfSWU0eE1HVG5MVVVTOXQ3dUx2dDdZRWlZUjc5Sm9hRHZvV2FnSlZsdnI2ZTlRUE44a1BSOEZwY1FseUUyUkx2cW5CUnNYbGxCQWdPY3dxaExvbHUxZ2Q4Y2xSblprZ0trRms?oc=5",
-        "source": "Times of Israel Greece Turkey Cyprus IMEC Watch",
-        "published": "Thu, 17 Dec 2026 20:00:48 GMT",
-        "base_score": 90,
-        "candidate_score": 100,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Greece",
-          "Israel",
-          "Cyprus"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "80658b7fcef44004a83d8c90",
-        "mode": "geopolitico",
-        "title": "Mitsotakis, Eisenkot agree to strengthen Greece-Israel strategic ties - eKathimerini.com",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVptTXhGTXZkdmxiWjVBWGtQd2pOUm9wWmU5Wm9IMkhRZkl1aGx1cmpEVTcwaVdxekxXVU53TF9nUHlXeXF0YTR0eE02TmprYzdSRnBOOUMyZVc2c1JrbnVNXzcwOC04aURTRGZGczlTX093Y0RxcFNPdExVb2ppaFNZYlU4bjc3RVppc3kxX2NRSWlxeDhHVFk5dlpwZldCQ0xrZjMwWnFqLXJ4OXRBQzhVLVhMeGRMZkN2WFZOOHR5SlczLWdrVnBn?oc=5",
-        "source": "Greece Israel Strategic Watch",
-        "published": "Thu, 17 Dec 2026 19:15:19 GMT",
-        "base_score": 90,
-        "candidate_score": 100,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Greece",
-          "Israel",
-          "Mitsotakis"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "645a240c0cc223db950b315f",
-        "mode": "geopolitico",
-        "title": "İsrail Güney Kıbrıs’taki İHA Üreticisi Swarmly’nin Yüzde 51’ini Satın Alarak Adada Savunma Sanayii Varlığını Büyüttü - Savunma Hattı",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGphdmF4LTVCNkwtaWlReUwyX3lUcWQzYkFYUHpQdDV1cExPNFRsSWxUTHpQaDBCZHdGS0dEY1p6akZxS3ZvSXZyMTZjMHdQdDZlMEdnb21zV0Rmd3hKeUtJWW5UR0pfa1hHWGJDT0dyY2NscExkOXdkaU9fMzhTNGxGM1JOMDdwNElLVTMyeGxSeWdlT1VhOTUxRXoxc2JFZkZTYVVtbERrZ2d4LVF6aEc5NUV5eGV6MkZTa3FDNFpnWWJZU2kxdUZHTEdtUmd4LURHZmNR?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Thu, 17 Dec 2026 10:06:16 GMT",
-        "base_score": 91,
-        "candidate_score": 97,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Kıbrıs",
-          "Güney Kıbrıs",
-          "ada",
-          "savunma"
-        ],
-        "content_type": "turkey_greece"
-      },
-      {
         "external_id": "450bd1b8b16c22a8bffc0bc9",
         "mode": "geopolitico",
         "title": "As China and Pakistan deepen military ties, India bets on nuclear-powered attack submarines, but domestic shipbuilding capacity remains key - Economy.ac",
@@ -432,22 +319,73 @@
         "content_type": "news"
       },
       {
-        "external_id": "edde734d24f529219e6c779d",
+        "external_id": "ee916b3d7bb76b9f4cb84d49",
         "mode": "geopolitico",
-        "title": "Tehreek-e-Taliban Pakistan (TTP) Claims 185 Pakistani Security Personnel Killed In 282 Operations In November 2026 - MEMRI | Middle East Media Research Institute",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2FRT2xCNFFyeG44ekxKSE93c2p6SUE5Y2ZDMmd2bk9wY051SEprY1lRV2xQTTJ1bzVOZUxOU1VYbVd0MDlldWxWM2wwaF96cm1JU0tFWWQ5bzBqa282LWVpc3hHZEoxSTh4cXE4M2V6ZkhpSlk1WkFjVWVqWEJYemhaem5xTW5LalVLSHJ5WnB1VnNhVll5TVdyUGFzVHE3MGNNdVJqUEdQeENZYUlXS3MtaGZQQUczU2VF?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Thu, 17 Dec 2026 21:28:03 GMT",
-        "base_score": 86,
+        "title": "Eisenkot speaks with leaders of Italy, Ukraine, Greece, Cyprus, agrees to meet Zelensky soon - The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYzZXbDlMN3EzQ2h2Q0dXM2FOc2tYZzk4SWZvRWQyLUNTak5RV0pHRVU1eDBLbEd1c2dWamhMOXN1QUdUNEhxMWU4OFlqNEdiZHNCZGpvZlRSNXZxSEZMRFZOVVRzT29lQThQLTJfSWU0eE1HVG5MVVVTOXQ3dUx2dDdZRWlZUjc5Sm9hRHZvV2FnSlZsdnI2ZTlRUE44a1BSOEZwY1FseUUyUkx2cW5CUnNYbGxCQWdPY3dxaExvbHUxZ2Q4Y2xSblprZ0trRms?oc=5",
+        "source": "Times of Israel Greece Turkey Cyprus IMEC Watch",
+        "published": "Thu, 17 Dec 2026 20:00:48 GMT",
+        "base_score": 90,
         "candidate_score": 96,
         "priority": "URGENT",
         "matched_keywords": [
-          "Pakistan",
-          "Pakistani",
-          "TTP",
-          "research"
+          "Greece",
+          "Israel",
+          "Cyprus"
         ],
         "content_type": "news"
+      },
+      {
+        "external_id": "80658b7fcef44004a83d8c90",
+        "mode": "geopolitico",
+        "title": "Mitsotakis, Eisenkot agree to strengthen Greece-Israel strategic ties - eKathimerini.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVptTXhGTXZkdmxiWjVBWGtQd2pOUm9wWmU5Wm9IMkhRZkl1aGx1cmpEVTcwaVdxekxXVU53TF9nUHlXeXF0YTR0eE02TmprYzdSRnBOOUMyZVc2c1JrbnVNXzcwOC04aURTRGZGczlTX093Y0RxcFNPdExVb2ppaFNZYlU4bjc3RVppc3kxX2NRSWlxeDhHVFk5dlpwZldCQ0xrZjMwWnFqLXJ4OXRBQzhVLVhMeGRMZkN2WFZOOHR5SlczLWdrVnBn?oc=5",
+        "source": "Greece Israel Strategic Watch",
+        "published": "Thu, 17 Dec 2026 19:15:19 GMT",
+        "base_score": 90,
+        "candidate_score": 96,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Greece",
+          "Israel",
+          "Mitsotakis"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "78898650086c8ad1d4deeec2",
+        "mode": "geopolitico",
+        "title": "S-400'lerin verilmesi ABD'ye yetmedi! Türkiye'den Kıbrıs ve Yunanistan'da taviz talebi - Ulusal Kanal",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHVMaGthV2lod0xOSVdFTkFrWXBDdmZwS1lhTC1TOWsxLXE5cTk5a2NSRFlYNFJEM2F6TnFxNTlncW1fZmsySzBMcEVyUkRmMFZtRFpFbnRYempPb1pYU2ctSW4zX0ZYWHRYaHVVY0JzWWtDaFBxREJBeDV5T2toVGl5SWkxUXVZWDROcVRPSGtWOGYxRzYzcmdMQXNNU25ZV3Rja0RCN1BFTERWUGl3a05acXo5YjZORW1xNUV1X1g?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Thu, 17 Dec 2026 17:17:08 GMT",
+        "base_score": 88,
+        "candidate_score": 94,
+        "priority": "High",
+        "matched_keywords": [
+          "Yunanistan",
+          "S-400",
+          "Kıbrıs"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "645a240c0cc223db950b315f",
+        "mode": "geopolitico",
+        "title": "İsrail Güney Kıbrıs’taki İHA Üreticisi Swarmly’nin Yüzde 51’ini Satın Alarak Adada Savunma Sanayii Varlığını Büyüttü - Savunma Hattı",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGphdmF4LTVCNkwtaWlReUwyX3lUcWQzYkFYUHpQdDV1cExPNFRsSWxUTHpQaDBCZHdGS0dEY1p6akZxS3ZvSXZyMTZjMHdQdDZlMEdnb21zV0Rmd3hKeUtJWW5UR0pfa1hHWGJDT0dyY2NscExkOXdkaU9fMzhTNGxGM1JOMDdwNElLVTMyeGxSeWdlT1VhOTUxRXoxc2JFZkZTYVVtbERrZ2d4LVF6aEc5NUV5eGV6MkZTa3FDNFpnWWJZU2kxdUZHTEdtUmd4LURHZmNR?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Thu, 17 Dec 2026 10:06:16 GMT",
+        "base_score": 91,
+        "candidate_score": 94,
+        "priority": "High",
+        "matched_keywords": [
+          "Kıbrıs",
+          "Güney Kıbrıs",
+          "ada",
+          "savunma"
+        ],
+        "content_type": "turkey_greece"
       }
     ],
     "pontos_voice": [
@@ -459,7 +397,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Fri, 18 Dec 2026 00:33:20 GMT",
         "base_score": 100,
-        "candidate_score": 115,
+        "candidate_score": 110,
         "priority": "URGENT",
         "matched_keywords": [
           "ποντιακή",
@@ -476,7 +414,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Thu, 17 Dec 2026 20:45:55 GMT",
         "base_score": 100,
-        "candidate_score": 110,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
@@ -488,6 +426,23 @@
         "content_type": "news"
       },
       {
+        "external_id": "83802fe528ebef096772835e",
+        "mode": "pontos_voice",
+        "title": "Πόντος: Σε καθεστώς προστασίας εκκλησία στο χωριό της Χαλδίας με τον άγιο που διεκδικούσαν Έλληνες και Τούρκοι - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNam5kQkVnRUlmLU1MS0YzZjRjeEVmamdSVmRmWUw2UUFHZkRYUXRCdVM3dWdfY0I4MnhCTzRzQ00wZ2tCb1phZ3g3YmNOc0g1eHJyYTV0bDg4c1pGbDBhX01aUk12TjV0NFdvdzQwMGJrRThCbVp6OFMxVTZSSnJGS0pJeWgtRGJhSGhEdWJzZ0hCSlU0cEh1MnZqTDRPR1U0Vm54ck9jdw?oc=5",
+        "source": "Greek Press Pontic Watch",
+        "published": "Fri, 18 Dec 2026 08:04:50 GMT",
+        "base_score": 86,
+        "candidate_score": 101,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Pontos",
+          "Πόντος",
+          "εκκλησία"
+        ],
+        "content_type": "news"
+      },
+      {
         "external_id": "2ed3a92ed1e518ab30a6fafe",
         "mode": "pontos_voice",
         "title": "Μονή Βαζελώνα: Ένα ακόμη βήμα για την αποκατάσταση του ιστορικού μοναστηριού του Πόντου - pontosnews.gr",
@@ -495,28 +450,12 @@
         "source": "Pontos News Watch",
         "published": "Thu, 17 Dec 2026 09:26:28 GMT",
         "base_score": 90,
-        "candidate_score": 96,
-        "priority": "URGENT",
+        "candidate_score": 93,
+        "priority": "High",
         "matched_keywords": [
           "Pontos",
           "Βαζελώνα",
           "αποκατάσταση"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "7adc74b6ff350110d0189b4d",
-        "mode": "pontos_voice",
-        "title": "Ρωμαίικα, αρμενικά και κουρδικά θα αρχίσει να «μιλάει» ο δήμος της Κωνσταντινούπολης - pontosnews.gr",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHR6clBCRk8xN2ItUU0zMDJaUkR2anhGUEtFMVBRSlBROHpSUlRyNUhVM3V2Rk9EdG1pVVp2STZaa05BZk5aejFRTmlHYTF2b0JRMk1qbDhPMVVybWszei0weWJhaDFaM3ByRXRKRTNIbmVXVjJ5RGY2dGM3UFZLT0RvVXZzdG9xWm9vUy1oZWNwSzZOeVZoLW16NllIcUt4dlhraWE2c2h4eHRIYWdTMjRNSGM5bU13?oc=5",
-        "source": "Pontos News Watch",
-        "published": "Wed, 16 Dec 2026 08:02:58 GMT",
-        "base_score": 84,
-        "candidate_score": 84,
-        "priority": "High",
-        "matched_keywords": [
-          "Pontos",
-          "Ρωμαίικα"
         ],
         "content_type": "news"
       },
@@ -538,20 +477,19 @@
         "content_type": "news"
       },
       {
-        "external_id": "67a27bf78d7384423cf968d6",
+        "external_id": "3b9f1ef6021ee79d6ef27142",
         "mode": "pontos_voice",
-        "title": "Trabzon ekibinden sert tepki! Ayrıcalık değil adalet istiyoruz",
-        "url": "https://www.61saat.com/trabzon-ekibinden-sert-tepki-ayricalik-degil-adalet-istiyoruz",
-        "source": "61Saat Trabzon",
-        "published": "Thu, 17 Dec 2026 23:40:00 +0300",
-        "base_score": 64,
-        "candidate_score": 74,
-        "priority": "High",
+        "title": "Trabzon, Rize ve Giresun’da 66 yılın yağış rekoru! Meteoroloji verileri açıkladı - Haber61",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR0pIbkhmM0pBVkZSYm9hVVZmdkRsdTdINENGNWQwTm5TcDJzdmx5WDFZLWdhYTVGcWRWbWxfajFkZHc0RzlDT1hIWFM3UnBaWmhrc0pyWUJEMVYtM1FGcTlKUzBqLUcxYTEwaGljY0w3Q0VIb2J4amtWb0NheHEtbm1tQ1JaellHQ0o0bkhIVmNLV0hPQTAyT3V6X2VRRkJvSGpOcGdxQmF2N253alhndFVGWnowYWdz?oc=5",
+        "source": "Haber61 Trabzon",
+        "published": "Fri, 18 Dec 2026 08:05:43 GMT",
+        "base_score": 51,
+        "candidate_score": 66,
+        "priority": "Normal",
         "matched_keywords": [
           "Trabzon",
-          "Maçka",
-          "Çaykara",
-          "tepki",
+          "Giresun",
+          "Rize",
           "Trabzon"
         ],
         "content_type": "news"
@@ -567,8 +505,8 @@
       "source": "TransferFeed Greek Super League",
       "published": "Thu, 17 Dec 2026 09:39:51 GMT",
       "base_score": 69,
-      "candidate_score": 95,
-      "priority": "URGENT",
+      "candidate_score": 92,
+      "priority": "High",
       "matched_keywords": [
         "AEK",
         "transfer",
@@ -579,68 +517,6 @@
       "team": "AEK",
       "readiness": "READY",
       "needs_second_source": false
-    },
-    {
-      "external_id": "e74cb5b0ad218759820a8da0",
-      "mode": "sportdog",
-      "title": "Olympiacos Piraeus U17 - Loan player history (Detailed view) - Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHFxM29ndzZQWVFpZTVyNldOZVktcEhMUDQ1Y0E1d2dXZ2hKOFhPM2FJRVBYYjhhYnN0ODhIdFM3RjVnOEZFanJ4SzhKT2VNQlVVcTU0enVqbTZwMzIyaUlUVWJ6YWNxdjJBeVRPSHRCa01QWXFwc0FRNWRJOWduQkNtSnhVSFZtZzhRSlFQRU80dmVlNHZMUjE5b211ZHJMRklDQjlZQlhLb0VycjQ1SERGeVVVVU9FeVE?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Wed, 16 Dec 2026 15:39:47 GMT",
-      "base_score": 69,
-      "candidate_score": 89,
-      "priority": "High",
-      "matched_keywords": [
-        "Olympiacos",
-        "transfer",
-        "loan"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Olympiacos",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "cd270954e5fa62ae221715a1",
-      "mode": "sportdog",
-      "title": "Roma Monitor AEK Athens Striker Zini Amid Transfer Interest - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42bWp1UXVXcXRWVmFIbFdYUUtCdzRURWhMTnhBdFhjeEFnT2VuTGl6b0pyTUNzbkNYblhCVWhBZEFMZE1BQWw1NnNWcE0xR05ZUGZtdHo3VjJ0UWY2SC1kcg?oc=5",
-      "source": "AEK Rumour Watch",
-      "published": "Wed, 16 Dec 2026 18:03:00 GMT",
-      "base_score": 64,
-      "candidate_score": 84,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "transfer",
-        "striker"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "AEK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "fe06e9f91c8f9770e70fcfa8",
-      "mode": "sportdog",
-      "title": "Taison Transfer from PAOK to OFI - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZFZCZC1jRU1MSnU0dXZRVmRjVndaWWttWWdjZnZ0QV9Wa0JYMGVFM0tQS0Vtakd0Mzhkc0ROYTJUYkdjM0lXa2tkWXdTNFROOTFOeHhwQnVGNjgtRjhHX05UYTlwbFZpelBCZ1M0VUU?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Wed, 16 Dec 2026 20:44:53 GMT",
-      "base_score": 58,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "PAOK",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "PAOK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
     },
     {
       "external_id": "484b27a83967e0c62265ac41",
@@ -663,18 +539,38 @@
       "needs_second_source": true
     },
     {
-      "external_id": "bb6fdefddb3a42ada40aba06",
+      "external_id": "fe06e9f91c8f9770e70fcfa8",
       "mode": "sportdog",
-      "title": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live - inkl",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUpTSVRabUZwVXE5cG9fXzhGeTQ1dUtHQldYNnZ6WVZHcDZuVExRUl9zRXoxOHhoNnhjS3E0VU9OaU1DeTcyTkp1TVNTdi1YLU1HWUhHUUpLcV82TXd6TFF3R0F1NmhKQ3B2aWxfMnAzWmUxLUU0SlhqRC1tTkhUd0MtX2FjZHhjajBITVc1RVhKdzY4cEFkZkl6XzVLUEdVdGFzTXAyN1lzX00?oc=5",
+      "title": "Taison Transfer from PAOK to OFI - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZFZCZC1jRU1MSnU0dXZRVmRjVndaWWttWWdjZnZ0QV9Wa0JYMGVFM0tQS0Vtakd0Mzhkc0ROYTJUYkdjM0lXa2tkWXdTNFROOTFOeHhwQnVGNjgtRjhHX05UYTlwbFZpelBCZ1M0VUU?oc=5",
+      "source": "TransferFeed Greek Super League",
+      "published": "Wed, 16 Dec 2026 20:44:53 GMT",
+      "base_score": 58,
+      "candidate_score": 78,
+      "priority": "High",
+      "matched_keywords": [
+        "PAOK",
+        "transfer"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "PAOK",
+      "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "67eec6fd90d4df6c8befdbd7",
+      "mode": "sportdog",
+      "title": "Ex-PGMOL chief reveals how Premier League refs would have responded to Brighton 'winner' vs Panathinaikos - Football Insider",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObkROWlBIZlp0V2lDd2g0OGlONVVRcVM0WFhZNFB0YThzaWtUYzg0N3NMTHY0VGFnUEJ5YlI2dGtCUFNHSzJnREhLNWhUWTg4ZDhMZW5WRGdHQ2gyWG5ZWjB4eWFzVjI1clJiTkVheE1uTy1NeV91QThWY1I5YjBGMEw4Tk5WRXZMN3BFc2k5SWZ4eENEc0hBWEd4S1VIWmtjbkIyMDVrWUhDeVRycVZoSXdrWkF6bjdnMGdVcGlQSUpSNmpSODFNM25oWFIwaFBOcjFvVk1qbU5DREF1UlNoZDF0ZWdrX0tBS29Odmx3LTM?oc=5",
       "source": "Panathinaikos Rumour Watch",
-      "published": "Thu, 17 Dec 2026 21:44:35 GMT",
-      "base_score": 50,
-      "candidate_score": 68,
+      "published": "Fri, 18 Dec 2026 07:54:39 GMT",
+      "base_score": 41,
+      "candidate_score": 64,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos",
-        "Conference League"
+        "football"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
@@ -683,32 +579,32 @@
       "needs_second_source": true
     },
     {
-      "external_id": "370a9fdd71bd42d97c4543f7",
+      "external_id": "358e44ac8abaf9ef3ab91e11",
       "mode": "sportdog",
-      "title": "England legend's son named on Brighton bench for first time as Seagulls face Panathinaikos in Conference League - The Sun",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1ZCU05ia3RzUXV2VVRlQzBiRmNOQ1Bvd1pPZDhnZVZFRzQ3Sjd2cjhLdGdwX3hOcUdxRzc1QjBRSU5GRERhYnJsTUxIUlJlR193d2dkSGo3ZDJNMy0zaWVDV3lqOWxwSHNLUHlVZDU2blZPSi1udkxjWjBiVjYtOXVGSkYyLS1JYnI5R2lEbUh4cV8tSlhXenlNUFJ3MVNFcnUxVFF6Ym1uVkI5aGFJ?oc=5",
+      "title": "Today’s football games and predictions: Fleetwood vs Everton | Panathinaikos vs Brighton | Thursday, 17 December - TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CVjNHNUVmcU50UTV3eVAwaWNGMnZZQjNnY2VmOTRkZXJkbmx1NW1EaTRmREF5R251QTZPZUd0Y0trY0tiVm5Odk15Y01laG51cXA2TXVLM3hvZ0ItNzhRWHA5VEVyeXJtQjV5eXVfcnhhUld0Z3NSS0lyQlFGdTA?oc=5",
       "source": "Panathinaikos Rumour Watch",
-      "published": "Thu, 17 Dec 2026 20:42:00 GMT",
-      "base_score": 50,
-      "candidate_score": 68,
+      "published": "Fri, 18 Dec 2026 05:44:22 GMT",
+      "base_score": 41,
+      "candidate_score": 64,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos",
-        "Conference League"
+        "football"
       ],
       "content_type": "news",
-      "editorial_type": "Team News",
+      "editorial_type": "Match / Analysis",
       "team": "Panathinaikos",
       "readiness": "VERIFY",
       "needs_second_source": true
     },
     {
-      "external_id": "6558991207006ce180bbeea9",
+      "external_id": "2516ef28ec8d40686e9ed9b3",
       "mode": "sportdog",
-      "title": "How to watch Panathinaikos vs Brighton for FREE: Live stream Conference League game online from anywhere - FourFourTwo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPam95QVFyMmJQQ3d4OGpadlRQY25iNzlIcm1vVEpDajJPbzhobGpOdHlwZWdkOWZ6aU9WbHQ0Y1lBU2tVdEN2a0JtM0VrWGpoYkJ0M2pKUjB2cF9FTEJkNk5DbElKbzFhb2FtZXhBZ04zZDJxTlltRXE1RDFCUTAxMHVEc2tJV2ZvNldqdG1qNDg3TnQ4b2tFMFBIY2dydw?oc=5",
+      "title": "Brighton scrape through in Conference League after Panathinaikos draw - Belfast Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcEhPQkc5RXpjV0J4bTZHYTdyNlFrOWt5TXR2TFEwcE1pZmgwNGl0ZjNBeFlKSXRRT0tPTl9nUEl6NmRRRU9aaTZ0MXA5b0ZkbkRpQTgtUTlnSENSQjA5WnZydHhsZE03RlNscHkyMl93N3FfNUlRV1U2WXFpdmluUG9SNHJSYzVfZTJWWjJ5MHduN1RQbnktV0tYcXNmajZ6bTRrTnpwS2VZeHZjbnlrc2Q0S00tSk9jaTZoTVU2RTdlUnlMZ1JHczBqWTZ6VW8xenc?oc=5",
       "source": "Panathinaikos Rumour Watch",
-      "published": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "published": "Thu, 17 Dec 2026 22:04:07 GMT",
       "base_score": 50,
       "candidate_score": 64,
       "priority": "Normal",
@@ -723,12 +619,12 @@
       "needs_second_source": true
     },
     {
-      "external_id": "76d5bd806fc9508aa605c9cc",
+      "external_id": "370a9fdd71bd42d97c4543f7",
       "mode": "sportdog",
-      "title": "Panathinaikos vs Brighton Live Stream: How to Watch UEFA Conference League (Dec. 17, 2026) - Fubo",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX1JUaVBVTXo1TE91bVNyQkduNFM0a2JCeDktOFg1eHJMckxSSlJ1YVdYXzRVRXlQOWc3LXJHLWtURzgtUUphZWM1SFNUSWRhRWFpVE9WcmlKVWx5Qk5nQWdsbFZrcEFNNWh0emFSOHFFS0ZtTHVBLU1SN3dWU0ZrLVlOeU9yZVU2alB0QnQybTRHY3VuaW5JeFR5WnVCRjJjckpIQ3p0QjNla09KY1NpaFNieVFOX2ZPV2c?oc=5",
+      "title": "England legend's son named on Brighton bench for first time as Seagulls face Panathinaikos in Conference League - The Sun",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1ZCU05ia3RzUXV2VVRlQzBiRmNOQ1Bvd1pPZDhnZVZFRzQ3Sjd2cjhLdGdwX3hOcUdxRzc1QjBRSU5GRERhYnJsTUxIUlJlR193d2dkSGo3ZDJNMy0zaWVDV3lqOWxwSHNLUHlVZDU2blZPSi1udkxjWjBiVjYtOXVGSkYyLS1JYnI5R2lEbUh4cV8tSlhXenlNUFJ3MVNFcnUxVFF6Ym1uVkI5aGFJ?oc=5",
       "source": "Panathinaikos Rumour Watch",
-      "published": "Thu, 17 Dec 2026 15:43:31 GMT",
+      "published": "Thu, 17 Dec 2026 20:42:00 GMT",
       "base_score": 50,
       "candidate_score": 64,
       "priority": "Normal",
@@ -750,7 +646,7 @@
       "source": "PAOK Rumour Watch",
       "published": "Fri, 18 Dec 2026 01:44:36 GMT",
       "base_score": 31,
-      "candidate_score": 54,
+      "candidate_score": 49,
       "priority": "Normal",
       "matched_keywords": [
         "PAOK"
@@ -769,7 +665,7 @@
       "source": "PAOK Rumour Watch",
       "published": "Thu, 17 Dec 2026 21:09:09 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "PAOK"
@@ -788,7 +684,7 @@
       "source": "PAOK Rumour Watch",
       "published": "Thu, 17 Dec 2026 18:48:21 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "PAOK"
@@ -826,7 +722,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Wed, 16 Dec 2026 21:53:56 GMT",
       "base_score": 31,
-      "candidate_score": 42,
+      "candidate_score": 39,
       "priority": "Normal",
       "matched_keywords": [
         "Olympiacos"
@@ -838,56 +734,37 @@
       "needs_second_source": true
     },
     {
-      "external_id": "e4eb2715defe79599a7ef888",
-      "mode": "sportdog",
-      "title": "Atromitos vs. AEK Athens (17 Dec, 2026) Live Score - ESPN Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoeG1OZUVYeEtmaXBTMUstdzJ2MGFqS0F6NE02OGZSVlRabXZ0b0xhSnpSSmN0XzdPd1l3ZHNhcUFWQ1J4NDVPb0xxZEU5dVpGUFlWR29VYmgzUFVrampjenNBV2hKV2lY?oc=5",
-      "source": "AEK Rumour Watch",
-      "published": "Wed, 16 Dec 2026 18:56:36 GMT",
-      "base_score": 31,
-      "candidate_score": 39,
-      "priority": "Normal",
-      "matched_keywords": [
-        "AEK"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "AEK",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "43c9c1e50deaa66c47bab1c2",
+      "external_id": "64c053a5a57ec9f83565c1da",
       "mode": "geopolitico",
-      "title": "Mitsotakis welcomes EU-India trade deal, highlighting opportunities for Greece - The Greek Herald",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTE9LTngteVYwckFaV3RHSU9IZHBoNTE3OHYxUG1DUUFobm5WWmpiM3NrTW9XV09iLWVqZWFlR0NNZDAya0FMUk5ZV0lMNUtIcWxEZjV5NUtlcElScTRHdHpzVXVLVFMwTUFlcjhPMkMyRWN5eU9oYTZwWk50OGJ4aFVjRHFZSm5SdXlKUWlzWERLVWVYVzVIUzlRVUU3Y1RxRVg4VFRmc1ItU21RdjJR?oc=5",
-      "source": "Greece India Strategic Watch",
-      "published": "Wed, 16 Dec 2026 22:47:20 GMT",
+      "title": "Israeli PM Eisenkot discusses bilateral ties with counterparts from Italy, Ukraine, Greece, Cyprus - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOXpZcnNIVldCQ3o5VlJlb29pMFRoY3ExUUx2VmZTN1ZCT2JnQnJzV05LZU9qZ3BTaEpUcDdqYTdwdTJ4Q3psdGo1aTZiOFlOSVRYLWRoSEFEUTFBQWVfSEZhaWNfRkR5OFhjU1h6OEozeGo1dEJnZGNMZWxYWlRzcmJCUUltOEQ4TmMzdXpNYkNUUE9jdDd1NXloWVV2czZjRjdPeGdON1NveGl2MTFDWVN3bEt0TWlqc3RiczFUa0hoYlVTT3FxUFpyZmQteXJUU3B2OWZDWkxubGFONXR2NUZFQWJjbms2Z2NlVg?oc=5",
+      "source": "Greece Israel Strategic Watch",
+      "published": "Fri, 18 Dec 2026 02:48:00 GMT",
       "base_score": 100,
-      "candidate_score": 103,
+      "candidate_score": 110,
       "priority": "URGENT",
       "matched_keywords": [
         "Greece",
-        "India",
-        "Mitsotakis",
-        "trade"
+        "Israel",
+        "Israeli",
+        "Cyprus"
       ],
       "content_type": "news"
     },
     {
-      "external_id": "1f47db5f0c65c42d52f017a3",
+      "external_id": "df2ebba59587db783f31810b",
       "mode": "geopolitico",
-      "title": "PM Mitsotakis: EU-India free trade agreement has particular significance for Greece... A market of 1.3 billion people opens up to Greek products - Hellasjournal.com",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOUhjeGZZV0FWNkVidmhLN0Y4UXAxTV9QNlRKQl91eUdzdDNRVlBTTVVaQWZlbDMxZElWTWlPRFB0dHRtT04yc0E4azhsUy1udWJkMVVadmUyNW5oY2ZqZndGS2hxS1VIS0xIT3B5RDBuV2laUWRYT0wzMWRQZTdMbHUtbUk5WV9PUFNnRFBBNTVXRm9MVHNjTUxDa1ZZbkVpSWNFOUozeWlWRGVvVTNIMXVPTHZ0WDZiU2U0U1JSUDBmMEwtMzVOem5hQVR3bFRVRVFYVFV4X2pjalhwNk1nMktTU2gwXzNGMkZYWk5rX3ZWSGJ5Z3BJRnAxeGFsYmg2S1F6SmRB?oc=5",
+      "title": "Greek PM Mitsotakis Sees India-EU Trade Deal Expanding Greek Agricultural Exports - CEOWORLD magazine",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONE9FMHFnTkd6OTF0Vm1yX0Q5M3M0SW43Tm0yUFRjNExYZkszUWlSQVRpRUNqb3I5Z2xQeFEwV2JrUXpBZngxdUtWa2szZFhNYkxsU0RoeUEtNl93NzZnSTU0aXJ1YUJUamhsa2V4cVEyNkZmeXUyaEU3d2ZBYWZPQWtmNVpjcmtZOEpYcjU1RzM0bU5BazE5blZRSlpGaTMxc2NEV1BDTWpvMjNkVXRoNE1ESVA?oc=5",
       "source": "Greece India Strategic Watch",
-      "published": "Wed, 16 Dec 2026 20:15:31 GMT",
-      "base_score": 100,
-      "candidate_score": 103,
+      "published": "Fri, 18 Dec 2026 05:35:20 GMT",
+      "base_score": 86,
+      "candidate_score": 101,
       "priority": "URGENT",
       "matched_keywords": [
-        "Greece",
         "India",
         "Mitsotakis",
+        "ports",
         "trade"
       ],
       "content_type": "news"
@@ -912,58 +789,6 @@
       "content_type": "news"
     },
     {
-      "external_id": "ee916b3d7bb76b9f4cb84d49",
-      "mode": "geopolitico",
-      "title": "Eisenkot speaks with leaders of Italy, Ukraine, Greece, Cyprus, agrees to meet Zelensky soon - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYzZXbDlMN3EzQ2h2Q0dXM2FOc2tYZzk4SWZvRWQyLUNTak5RV0pHRVU1eDBLbEd1c2dWamhMOXN1QUdUNEhxMWU4OFlqNEdiZHNCZGpvZlRSNXZxSEZMRFZOVVRzT29lQThQLTJfSWU0eE1HVG5MVVVTOXQ3dUx2dDdZRWlZUjc5Sm9hRHZvV2FnSlZsdnI2ZTlRUE44a1BSOEZwY1FseUUyUkx2cW5CUnNYbGxCQWdPY3dxaExvbHUxZ2Q4Y2xSblprZ0trRms?oc=5",
-      "source": "Times of Israel Greece Turkey Cyprus IMEC Watch",
-      "published": "Thu, 17 Dec 2026 20:00:48 GMT",
-      "base_score": 90,
-      "candidate_score": 100,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Greece",
-        "Israel",
-        "Cyprus"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "80658b7fcef44004a83d8c90",
-      "mode": "geopolitico",
-      "title": "Mitsotakis, Eisenkot agree to strengthen Greece-Israel strategic ties - eKathimerini.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVptTXhGTXZkdmxiWjVBWGtQd2pOUm9wWmU5Wm9IMkhRZkl1aGx1cmpEVTcwaVdxekxXVU53TF9nUHlXeXF0YTR0eE02TmprYzdSRnBOOUMyZVc2c1JrbnVNXzcwOC04aURTRGZGczlTX093Y0RxcFNPdExVb2ppaFNZYlU4bjc3RVppc3kxX2NRSWlxeDhHVFk5dlpwZldCQ0xrZjMwWnFqLXJ4OXRBQzhVLVhMeGRMZkN2WFZOOHR5SlczLWdrVnBn?oc=5",
-      "source": "Greece Israel Strategic Watch",
-      "published": "Thu, 17 Dec 2026 19:15:19 GMT",
-      "base_score": 90,
-      "candidate_score": 100,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Greece",
-        "Israel",
-        "Mitsotakis"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "645a240c0cc223db950b315f",
-      "mode": "geopolitico",
-      "title": "İsrail Güney Kıbrıs’taki İHA Üreticisi Swarmly’nin Yüzde 51’ini Satın Alarak Adada Savunma Sanayii Varlığını Büyüttü - Savunma Hattı",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGphdmF4LTVCNkwtaWlReUwyX3lUcWQzYkFYUHpQdDV1cExPNFRsSWxUTHpQaDBCZHdGS0dEY1p6akZxS3ZvSXZyMTZjMHdQdDZlMEdnb21zV0Rmd3hKeUtJWW5UR0pfa1hHWGJDT0dyY2NscExkOXdkaU9fMzhTNGxGM1JOMDdwNElLVTMyeGxSeWdlT1VhOTUxRXoxc2JFZkZTYVVtbERrZ2d4LVF6aEc5NUV5eGV6MkZTa3FDNFpnWWJZU2kxdUZHTEdtUmd4LURHZmNR?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Thu, 17 Dec 2026 10:06:16 GMT",
-      "base_score": 91,
-      "candidate_score": 97,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Kıbrıs",
-        "Güney Kıbrıs",
-        "ada",
-        "savunma"
-      ],
-      "content_type": "turkey_greece"
-    },
-    {
       "external_id": "450bd1b8b16c22a8bffc0bc9",
       "mode": "geopolitico",
       "title": "As China and Pakistan deepen military ties, India bets on nuclear-powered attack submarines, but domestic shipbuilding capacity remains key - Economy.ac",
@@ -982,22 +807,73 @@
       "content_type": "news"
     },
     {
-      "external_id": "edde734d24f529219e6c779d",
+      "external_id": "ee916b3d7bb76b9f4cb84d49",
       "mode": "geopolitico",
-      "title": "Tehreek-e-Taliban Pakistan (TTP) Claims 185 Pakistani Security Personnel Killed In 282 Operations In November 2026 - MEMRI | Middle East Media Research Institute",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2FRT2xCNFFyeG44ekxKSE93c2p6SUE5Y2ZDMmd2bk9wY051SEprY1lRV2xQTTJ1bzVOZUxOU1VYbVd0MDlldWxWM2wwaF96cm1JU0tFWWQ5bzBqa282LWVpc3hHZEoxSTh4cXE4M2V6ZkhpSlk1WkFjVWVqWEJYemhaem5xTW5LalVLSHJ5WnB1VnNhVll5TVdyUGFzVHE3MGNNdVJqUEdQeENZYUlXS3MtaGZQQUczU2VF?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Thu, 17 Dec 2026 21:28:03 GMT",
-      "base_score": 86,
+      "title": "Eisenkot speaks with leaders of Italy, Ukraine, Greece, Cyprus, agrees to meet Zelensky soon - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYzZXbDlMN3EzQ2h2Q0dXM2FOc2tYZzk4SWZvRWQyLUNTak5RV0pHRVU1eDBLbEd1c2dWamhMOXN1QUdUNEhxMWU4OFlqNEdiZHNCZGpvZlRSNXZxSEZMRFZOVVRzT29lQThQLTJfSWU0eE1HVG5MVVVTOXQ3dUx2dDdZRWlZUjc5Sm9hRHZvV2FnSlZsdnI2ZTlRUE44a1BSOEZwY1FseUUyUkx2cW5CUnNYbGxCQWdPY3dxaExvbHUxZ2Q4Y2xSblprZ0trRms?oc=5",
+      "source": "Times of Israel Greece Turkey Cyprus IMEC Watch",
+      "published": "Thu, 17 Dec 2026 20:00:48 GMT",
+      "base_score": 90,
       "candidate_score": 96,
       "priority": "URGENT",
       "matched_keywords": [
-        "Pakistan",
-        "Pakistani",
-        "TTP",
-        "research"
+        "Greece",
+        "Israel",
+        "Cyprus"
       ],
       "content_type": "news"
+    },
+    {
+      "external_id": "80658b7fcef44004a83d8c90",
+      "mode": "geopolitico",
+      "title": "Mitsotakis, Eisenkot agree to strengthen Greece-Israel strategic ties - eKathimerini.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVptTXhGTXZkdmxiWjVBWGtQd2pOUm9wWmU5Wm9IMkhRZkl1aGx1cmpEVTcwaVdxekxXVU53TF9nUHlXeXF0YTR0eE02TmprYzdSRnBOOUMyZVc2c1JrbnVNXzcwOC04aURTRGZGczlTX093Y0RxcFNPdExVb2ppaFNZYlU4bjc3RVppc3kxX2NRSWlxeDhHVFk5dlpwZldCQ0xrZjMwWnFqLXJ4OXRBQzhVLVhMeGRMZkN2WFZOOHR5SlczLWdrVnBn?oc=5",
+      "source": "Greece Israel Strategic Watch",
+      "published": "Thu, 17 Dec 2026 19:15:19 GMT",
+      "base_score": 90,
+      "candidate_score": 96,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Greece",
+        "Israel",
+        "Mitsotakis"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "78898650086c8ad1d4deeec2",
+      "mode": "geopolitico",
+      "title": "S-400'lerin verilmesi ABD'ye yetmedi! Türkiye'den Kıbrıs ve Yunanistan'da taviz talebi - Ulusal Kanal",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHVMaGthV2lod0xOSVdFTkFrWXBDdmZwS1lhTC1TOWsxLXE5cTk5a2NSRFlYNFJEM2F6TnFxNTlncW1fZmsySzBMcEVyUkRmMFZtRFpFbnRYempPb1pYU2ctSW4zX0ZYWHRYaHVVY0JzWWtDaFBxREJBeDV5T2toVGl5SWkxUXVZWDROcVRPSGtWOGYxRzYzcmdMQXNNU25ZV3Rja0RCN1BFTERWUGl3a05acXo5YjZORW1xNUV1X1g?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Thu, 17 Dec 2026 17:17:08 GMT",
+      "base_score": 88,
+      "candidate_score": 94,
+      "priority": "High",
+      "matched_keywords": [
+        "Yunanistan",
+        "S-400",
+        "Kıbrıs"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "645a240c0cc223db950b315f",
+      "mode": "geopolitico",
+      "title": "İsrail Güney Kıbrıs’taki İHA Üreticisi Swarmly’nin Yüzde 51’ini Satın Alarak Adada Savunma Sanayii Varlığını Büyüttü - Savunma Hattı",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGphdmF4LTVCNkwtaWlReUwyX3lUcWQzYkFYUHpQdDV1cExPNFRsSWxUTHpQaDBCZHdGS0dEY1p6akZxS3ZvSXZyMTZjMHdQdDZlMEdnb21zV0Rmd3hKeUtJWW5UR0pfa1hHWGJDT0dyY2NscExkOXdkaU9fMzhTNGxGM1JOMDdwNElLVTMyeGxSeWdlT1VhOTUxRXoxc2JFZkZTYVVtbERrZ2d4LVF6aEc5NUV5eGV6MkZTa3FDNFpnWWJZU2kxdUZHTEdtUmd4LURHZmNR?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Thu, 17 Dec 2026 10:06:16 GMT",
+      "base_score": 91,
+      "candidate_score": 94,
+      "priority": "High",
+      "matched_keywords": [
+        "Kıbrıs",
+        "Güney Kıbrıs",
+        "ada",
+        "savunma"
+      ],
+      "content_type": "turkey_greece"
     },
     {
       "external_id": "59eb339733938fe8ec395370",
@@ -1007,7 +883,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Fri, 18 Dec 2026 00:33:20 GMT",
       "base_score": 100,
-      "candidate_score": 115,
+      "candidate_score": 110,
       "priority": "URGENT",
       "matched_keywords": [
         "ποντιακή",
@@ -1024,7 +900,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Thu, 17 Dec 2026 20:45:55 GMT",
       "base_score": 100,
-      "candidate_score": 110,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
@@ -1036,6 +912,23 @@
       "content_type": "news"
     },
     {
+      "external_id": "83802fe528ebef096772835e",
+      "mode": "pontos_voice",
+      "title": "Πόντος: Σε καθεστώς προστασίας εκκλησία στο χωριό της Χαλδίας με τον άγιο που διεκδικούσαν Έλληνες και Τούρκοι - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNam5kQkVnRUlmLU1MS0YzZjRjeEVmamdSVmRmWUw2UUFHZkRYUXRCdVM3dWdfY0I4MnhCTzRzQ00wZ2tCb1phZ3g3YmNOc0g1eHJyYTV0bDg4c1pGbDBhX01aUk12TjV0NFdvdzQwMGJrRThCbVp6OFMxVTZSSnJGS0pJeWgtRGJhSGhEdWJzZ0hCSlU0cEh1MnZqTDRPR1U0Vm54ck9jdw?oc=5",
+      "source": "Greek Press Pontic Watch",
+      "published": "Fri, 18 Dec 2026 08:04:50 GMT",
+      "base_score": 86,
+      "candidate_score": 101,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Pontos",
+        "Πόντος",
+        "εκκλησία"
+      ],
+      "content_type": "news"
+    },
+    {
       "external_id": "2ed3a92ed1e518ab30a6fafe",
       "mode": "pontos_voice",
       "title": "Μονή Βαζελώνα: Ένα ακόμη βήμα για την αποκατάσταση του ιστορικού μοναστηριού του Πόντου - pontosnews.gr",
@@ -1043,28 +936,12 @@
       "source": "Pontos News Watch",
       "published": "Thu, 17 Dec 2026 09:26:28 GMT",
       "base_score": 90,
-      "candidate_score": 96,
-      "priority": "URGENT",
+      "candidate_score": 93,
+      "priority": "High",
       "matched_keywords": [
         "Pontos",
         "Βαζελώνα",
         "αποκατάσταση"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "7adc74b6ff350110d0189b4d",
-      "mode": "pontos_voice",
-      "title": "Ρωμαίικα, αρμενικά και κουρδικά θα αρχίσει να «μιλάει» ο δήμος της Κωνσταντινούπολης - pontosnews.gr",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHR6clBCRk8xN2ItUU0zMDJaUkR2anhGUEtFMVBRSlBROHpSUlRyNUhVM3V2Rk9EdG1pVVp2STZaa05BZk5aejFRTmlHYTF2b0JRMk1qbDhPMVVybWszei0weWJhaDFaM3ByRXRKRTNIbmVXVjJ5RGY2dGM3UFZLT0RvVXZzdG9xWm9vUy1oZWNwSzZOeVZoLW16NllIcUt4dlhraWE2c2h4eHRIYWdTMjRNSGM5bU13?oc=5",
-      "source": "Pontos News Watch",
-      "published": "Wed, 16 Dec 2026 08:02:58 GMT",
-      "base_score": 84,
-      "candidate_score": 84,
-      "priority": "High",
-      "matched_keywords": [
-        "Pontos",
-        "Ρωμαίικα"
       ],
       "content_type": "news"
     },
@@ -1086,20 +963,19 @@
       "content_type": "news"
     },
     {
-      "external_id": "67a27bf78d7384423cf968d6",
+      "external_id": "3b9f1ef6021ee79d6ef27142",
       "mode": "pontos_voice",
-      "title": "Trabzon ekibinden sert tepki! Ayrıcalık değil adalet istiyoruz",
-      "url": "https://www.61saat.com/trabzon-ekibinden-sert-tepki-ayricalik-degil-adalet-istiyoruz",
-      "source": "61Saat Trabzon",
-      "published": "Thu, 17 Dec 2026 23:40:00 +0300",
-      "base_score": 64,
-      "candidate_score": 74,
-      "priority": "High",
+      "title": "Trabzon, Rize ve Giresun’da 66 yılın yağış rekoru! Meteoroloji verileri açıkladı - Haber61",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR0pIbkhmM0pBVkZSYm9hVVZmdkRsdTdINENGNWQwTm5TcDJzdmx5WDFZLWdhYTVGcWRWbWxfajFkZHc0RzlDT1hIWFM3UnBaWmhrc0pyWUJEMVYtM1FGcTlKUzBqLUcxYTEwaGljY0w3Q0VIb2J4amtWb0NheHEtbm1tQ1JaellHQ0o0bkhIVmNLV0hPQTAyT3V6X2VRRkJvSGpOcGdxQmF2N253alhndFVGWnowYWdz?oc=5",
+      "source": "Haber61 Trabzon",
+      "published": "Fri, 18 Dec 2026 08:05:43 GMT",
+      "base_score": 51,
+      "candidate_score": 66,
+      "priority": "Normal",
       "matched_keywords": [
         "Trabzon",
-        "Maçka",
-        "Çaykara",
-        "tepki",
+        "Giresun",
+        "Rize",
         "Trabzon"
       ],
       "content_type": "news"
