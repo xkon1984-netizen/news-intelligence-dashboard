@@ -1,52 +1,12 @@
 {
-  "generated_at": "2026-12-19T02:23:04.339426+00:00",
+  "generated_at": "2026-12-19T08:16:36.959369+00:00",
   "counts": {
-    "sportdog": 13,
+    "sportdog": 12,
     "geopolitico": 8,
     "pontos_voice": 6
   },
   "modes": {
     "sportdog": [
-      {
-        "external_id": "53b99fc8dce5e14ad9b8ec0f",
-        "mode": "sportdog",
-        "title": "Stavros Pilios Transfer from AEK Athens to SC Freiburg - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFRBdnJwR3I5RkN6T1BKSVZoRGNyTG01bU4ycWZaSE96OFI2WE9DandvVjhtY2NqUXRKbjQ4dUU4cmFySGg1RVptZlU4dy1Na29LREdqUUxvS09rSGU4LU1tdXBXQzdZZUloN3dUaHg1VFZLX2lGRzNNTWNDSnFBdFJfbTlTZTNuR2ZqOTZn?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Fri, 18 Dec 2026 18:29:03 GMT",
-        "base_score": 58,
-        "candidate_score": 88,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "AEK",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "36a24094b1eb2fcfd195a169",
-        "mode": "sportdog",
-        "title": "Stavros Pilios Transfer from AEK Athens to Eintracht Frankfurt - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNHFrNk4xYURmcGFwMHV6NWdMcG9CbU1oMmE1U0FLVWZkWW5DWV9HMGFIRzFEMDJLT0lXZm9mV1VHZ19jclhEX2RGbllicU55V0VtWFZlUkR5emIyaU5kVWttOTdGRkc4VnB0VXd6aDA4X1lXZ1lJZzBJS1cwU2ZreDBxb3B1SE9qcnY1OVB1c19ZdExrMDREUw?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Fri, 18 Dec 2026 18:13:17 GMT",
-        "base_score": 58,
-        "candidate_score": 84,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "AEK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
       {
         "external_id": "ad5bd08a5cb79c51223ec174",
         "mode": "sportdog",
@@ -75,7 +35,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Thu, 17 Dec 2026 20:42:00 GMT",
         "base_score": 50,
-        "candidate_score": 61,
+        "candidate_score": 58,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos",
@@ -84,44 +44,25 @@
         "content_type": "news",
         "editorial_type": "Team News",
         "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "7190e24a05f5f9bcd97cec39",
-        "mode": "sportdog",
-        "title": "Partizan Complains to EuroLeague Over Olympiacos Officiating - KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUlDSVVCZXZqU3ByYzFTWjZlQmdPM1JESHJIdzNCWktGY3FDWHY5eW9FS1V3bjBkLUd1R29aUGhwX2Y3ODF0RXkyVUQ5YW4xbE90TG84UnRJZkl5RHpVelMySm9jbG96XzMwZVNTMFFzbEw2cEFiekJUVUU0UWgyVWRubXowUzlHZWxrcDdjWTBvbktyTjZKa2RhbnVJb09FWXZ4UU5FejFzVkx1eTNsYWpVZHZhT3dW?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Sat, 19 Dec 2026 01:27:53 GMT",
-        "base_score": 31,
-        "candidate_score": 54,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
         "readiness": "WATCH",
         "needs_second_source": true
       },
       {
-        "external_id": "053b06191d199482064c1663",
+        "external_id": "f303704f90f45abb8da98b25",
         "mode": "sportdog",
-        "title": "Panathinaikos 1-1 Brighton (18 Dec, 2026) Team Stats - ESPN India",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EY3Z6R3JUSktwbDlTSGFxa3JxR1F4N3VEVEhTck5hS1BtTUNTbDk5V3JXWEVjYUdXUVcyMjFSaU4xSUpZM2hsRi1YYkFBTmd4QjFfMVhNc2phNU5GREMzQXRGYlRUb2tGbGc?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Fri, 18 Dec 2026 23:25:28 GMT",
+        "title": "PAOK unveil spectacular €200 million stadium plans with an 8,700-capacity stand for their loudest fans - Nogomania",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc19uR3JacTJmekZYUDZSOEIzelo1TUFNZXpjYVpmbkJTOUIyT0xQdGtzTlYtaHdoODdjQjZ1UXNWakIyRVFSczZSek5NMUVDbkFvZ2tWeTIwWjAtRk9fYlQ5OEdlQWEzQ2JWdGN4RVZGdmQzaXlOZTBCTWZtdnlPUlpFdC1VOGRSU0RwZkxmT0RYbjdXLUNEYUZNaUNsX2FvSEllemJWVzZ0Z21QYzZCLXFRVVRjU1VHY3lEMVNXXzNhY1NsSWIxbGlXaw?oc=5",
+        "source": "PAOK Rumour Watch",
+        "published": "Sat, 19 Dec 2026 06:56:23 GMT",
         "base_score": 31,
         "candidate_score": 54,
         "priority": "Normal",
         "matched_keywords": [
-          "Panathinaikos"
+          "PAOK"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
-        "team": "Panathinaikos",
+        "team": "PAOK",
         "readiness": "WATCH",
         "needs_second_source": true
       },
@@ -141,6 +82,64 @@
         ],
         "content_type": "news",
         "editorial_type": "Team News",
+        "team": "Panathinaikos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "b6a0b30c45c4c402717f4f7e",
+        "mode": "sportdog",
+        "title": "Olympiacos suspends Tyler Dorsey after clash with fans - KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWElOa3V6VlY3ekZKZ1RiSnMzT0dtSi00SHNYbS1KVVY5ampPVWhtTXo3Q2JCcEtZNUpfekVPOGJMTk5uV3pBX2dhdmRYQkpDd3lYUUJRUkp2b003bG5mcHhWY00yNnpGOUhXRnoxR3o2Mkxwa05UdkpLaEhfdmFlX0RMUUNnek5fLVVsb1o2azdNNXUtSnNNQXJDcXBCTjFfNXJfV0hyLWhPUXVkZmdOYXRHNllEaG54?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Sat, 19 Dec 2026 03:29:41 GMT",
+        "base_score": 31,
+        "candidate_score": 49,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Olympiacos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Olympiacos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "7190e24a05f5f9bcd97cec39",
+        "mode": "sportdog",
+        "title": "Partizan Complains to EuroLeague Over Olympiacos Officiating - KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUlDSVVCZXZqU3ByYzFTWjZlQmdPM1JESHJIdzNCWktGY3FDWHY5eW9FS1V3bjBkLUd1R29aUGhwX2Y3ODF0RXkyVUQ5YW4xbE90TG84UnRJZkl5RHpVelMySm9jbG96XzMwZVNTMFFzbEw2cEFiekJUVUU0UWgyVWRubXowUzlHZWxrcDdjWTBvbktyTjZKa2RhbnVJb09FWXZ4UU5FejFzVkx1eTNsYWpVZHZhT3dW?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Sat, 19 Dec 2026 01:27:53 GMT",
+        "base_score": 31,
+        "candidate_score": 49,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Olympiacos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Olympiacos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "e2e1642022acb1c2385eadc3",
+        "mode": "sportdog",
+        "title": "Panathinaikos 1-1 Brighton: Pellistri Earns a Draw - Football.com",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iMkhJbHlPUzVnVlJJU1RtNmNKaC1JRnB5TkFmU3V5OEtqdjR5V3lxaFFXX0Foci1mZHNmMXlaTkg3SmtLWkk4ckIwWUpzNndL?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Thu, 17 Dec 2026 22:17:59 GMT",
+        "base_score": 41,
+        "candidate_score": 49,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Panathinaikos",
+          "football"
+        ],
+        "content_type": "news",
+        "editorial_type": "Match / Analysis",
         "team": "Panathinaikos",
         "readiness": "WATCH",
         "needs_second_source": true
@@ -191,7 +190,7 @@
         "source": "PAOK Rumour Watch",
         "published": "Fri, 18 Dec 2026 09:06:21 GMT",
         "base_score": 31,
-        "candidate_score": 45,
+        "candidate_score": 42,
         "priority": "Normal",
         "matched_keywords": [
           "PAOK"
@@ -222,25 +221,6 @@
         "needs_second_source": true
       },
       {
-        "external_id": "a2c18cbf53e8df4ace7f7df3",
-        "mode": "sportdog",
-        "title": "Asteras Tripolis vs PAOK Prediction, Betting Tips, Lineups & Odds | 19 Dec 2026 - Sportsgambler",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0hraG9TWEx5TzVxVnRjWThhRjZiektPb1REaF9TSHBtcV8xOVN1QmNUdVdBZkFzSmN2SVpRX3lNc0lsZHhtQnFfa2VmVHlIdUV1S1NrQm1LM2IxM3E4XzRRZzN1UkhSWkRKb2R0SEd4YWZhYUhqUVgzWFZGU2tGMjBWMG93ck5tTVp0dTN2SlJNRTFRdXV1U2hmWDE5M0tEeHdpMUNmbmJIbUZxQ1BoNTNB?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Fri, 18 Dec 2026 01:44:36 GMT",
-        "base_score": 31,
-        "candidate_score": 42,
-        "priority": "Normal",
-        "matched_keywords": [
-          "PAOK"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "PAOK",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
         "external_id": "8a2a913e836f0403ff8ef2c2",
         "mode": "sportdog",
         "title": "PAOK Stats: Goals, Corners, Cards, Fouls & Shots - Andy's Bet Club",
@@ -248,7 +228,7 @@
         "source": "PAOK Rumour Watch",
         "published": "Thu, 17 Dec 2026 21:09:09 GMT",
         "base_score": 31,
-        "candidate_score": 42,
+        "candidate_score": 39,
         "priority": "Normal",
         "matched_keywords": [
           "PAOK"
@@ -262,6 +242,42 @@
     ],
     "geopolitico": [
       {
+        "external_id": "34c0d8b01795b02dbf9a3d92",
+        "mode": "geopolitico",
+        "title": "Kıbrıs-Yunanistan elektrik kablosu projesinde yeni hamle: İkinci araştırma gemisi gündemde - Bugün Kıbrıs",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGU2dDJIc0VsLTlJdXdwRkdNTG9nMkt0UERNRWdlYTZvNHZQQkVLM3VPRDE0UUtGSXBoSEt0VE5Hdl92MmZRV2ZCS3hjcU9ZR0tvRXNqaUd3WVlIazZsUlFHNGxBTjVwQVJwa19tc3YzOGZnME45U2g3TFNlUXhldXpLV2NPZXhSRzBFemtUMmQzWVp4cGRPOFdPSnhQUFdXVG5ITS1Pdk0zZ3RFOGgzaHRYRUE?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Sat, 19 Dec 2026 05:28:06 GMT",
+        "base_score": 100,
+        "candidate_score": 115,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Yunanistan",
+          "Kıbrıs",
+          "araştırma gemisi",
+          "kablo"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "0fc2b6d6cf3c31f3d90713d3",
+        "mode": "geopolitico",
+        "title": "Türkiye’de Doğu Akdeniz endişesi: S-400’ler giderken Kıbrıs’ın askeri önemi artıyor - Bugün Kıbrıs",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkt5M0RPTEIydnZZN0dEbThjX1pIaXNTWTBISkJJVjVnWFl5YUc2aloxTHM5NkRiNEt2Wm5ubjBIVkZpRDBGY3VBSUhXeERpUk5LOEtSZ21mOEl6NjEtV0QzQThHT3VBM3BqOVdLM0hmNXlmcm5CS3FQaW5MOWx2eVlJWmtQSmJiU2tRV0RmMmdSSlVQSzY5cVFLRDZhYThVMDM2TTVMdw?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Sat, 19 Dec 2026 05:12:52 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "S-400",
+          "Doğu Akdeniz",
+          "Kıbrıs",
+          "askeri"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
         "external_id": "4e2c601e1db30ca0b1af0dcd",
         "mode": "geopolitico",
         "title": "ABD’nin Doğu Akdeniz planında Güney Kıbrıs ve Yunanistan’a stratejik rol - Bağımsız Gazete",
@@ -269,7 +285,7 @@
         "source": "Turkey Greece Breaking Watch",
         "published": "Fri, 18 Dec 2026 10:50:00 GMT",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Yunanistan",
@@ -280,20 +296,20 @@
         "content_type": "turkey_greece"
       },
       {
-        "external_id": "b1820feeabcf3d122a4d8603",
+        "external_id": "52167bb7a6d5efbc69e0985c",
         "mode": "geopolitico",
-        "title": "İsrail ve Yunanistan Donanmaları Doğu Akdeniz Bölgesinde Ortak Askeri Tatbikat Düzenlemektedir - habermetraj.com",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3lfUTIzZEVuS05HVGxBbHI4M2FCSGxxNUJmZkdzM3FYanlzUkZ6dzMyMEVjaFNKcHIwbWphSnptbGdRcEM2X3dSLWZQZjN6V20xQWgyS2FPaG9MYVlrblFMaVB0Qk1FdDdwbnJQanZFemw2eTZsaEVsLTlrWHQ3ckIzLWE5V0xVRHB5N2xFY1RWYnF2eFktRXVXU3BnVlo3SV9yRUR2MllmNllhLVZvc3pOb2JkWWo2S3EwYlNCWDhjbXdrYVozUk5sQkhlb3Q3?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Fri, 18 Dec 2026 09:00:50 GMT",
-        "base_score": 100,
-        "candidate_score": 106,
+        "title": "Yunanistan panikte! ABD'nin F-35 açıklaması hayal kırıklığı yarattı: \"Türkiye’yi engelleme politikası çıkmaz sokak\" - tv100 Haber",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGRQTlppNWJiVUFnazR6bXpKcUtlQkhkZmdjdTM3TGZBNXlHOElsWWZYVTBlcXZEdHRKZFRCWTItWXQtanZaZExZazRiVUhOZ2tNUnJEU3hERWhDdnpsbC1BZ0V1RTVhaHU3LWkxbGRQTVh0T3pqYWFuYnhUazNGbTlWcFl5TVFiRW9DNDA0bVNWdGZSUUhCSUNsTHdVcUJEaWExeEFYbGtvMWVTcHdPdDhvU2EwSGV2SzkyYkl1TjdITjRYY21qWVB2MFJ1dzA5WkVadE1WYUItb3Ey?oc=5",
+        "source": "Turkish Greek Defence Watch",
+        "published": "Sat, 19 Dec 2026 06:00:00 GMT",
+        "base_score": 81,
+        "candidate_score": 96,
         "priority": "URGENT",
         "matched_keywords": [
           "Yunanistan",
-          "Doğu Akdeniz",
-          "askeri",
-          "tatbikat"
+          "F-35",
+          "açıklama",
+          "F-35"
         ],
         "content_type": "turkey_greece"
       },
@@ -305,13 +321,30 @@
         "source": "Pakistan Security Watch",
         "published": "Fri, 18 Dec 2026 12:08:00 GMT",
         "base_score": 91,
-        "candidate_score": 97,
-        "priority": "URGENT",
+        "candidate_score": 94,
+        "priority": "High",
         "matched_keywords": [
           "India",
           "Pakistan",
           "China",
           "ada"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "92042a7cff8b03d938ed01ef",
+        "mode": "geopolitico",
+        "title": "Strategic Compute Controls Can Coexist with U.S.-China AI Cooperation - CSIS | Center for Strategic and International Studies",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklYa29iMXdodlZYSWRhaWVZZkY1bnJ1Wkc5V0ZZaVRXVjUzei1TQ2JQVTRwTzFUU3lZOGpWc19HdDRsU1VlZlBCNGFRWWRzaEQyRTJjUDdma2M3OTRNbHdlTkxqZ1UwWnJOSTdUQkxHZ1pqOVhrSVZzZUkyZG1HVWw1d25SM1pRd0tPNDZ1U0pCeHlNMy04?oc=5",
+        "source": "CSIS Watch",
+        "published": "Fri, 18 Dec 2026 15:31:16 GMT",
+        "base_score": 86,
+        "candidate_score": 92,
+        "priority": "High",
+        "matched_keywords": [
+          "China",
+          "China AI",
+          "AI cooperation"
         ],
         "content_type": "news"
       },
@@ -334,30 +367,12 @@
         "content_type": "news"
       },
       {
-        "external_id": "edde734d24f529219e6c779d",
+        "external_id": "ec271af478a520d37569cb70",
         "mode": "geopolitico",
-        "title": "Tehreek-e-Taliban Pakistan (TTP) Claims 185 Pakistani Security Personnel Killed In 282 Operations In November 2026 - MEMRI | Middle East Media Research Institute",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2FRT2xCNFFyeG44ekxKSE93c2p6SUE5Y2ZDMmd2bk9wY051SEprY1lRV2xQTTJ1bzVOZUxOU1VYbVd0MDlldWxWM2wwaF96cm1JU0tFWWQ5bzBqa282LWVpc3hHZEoxSTh4cXE4M2V6ZkhpSlk1WkFjVWVqWEJYemhaem5xTW5LalVLSHJ5WnB1VnNhVll5TVdyUGFzVHE3MGNNdVJqUEdQeENZYUlXS3MtaGZQQUczU2VF?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Thu, 17 Dec 2026 22:53:09 GMT",
-        "base_score": 86,
-        "candidate_score": 89,
-        "priority": "High",
-        "matched_keywords": [
-          "Pakistan",
-          "Pakistani",
-          "TTP",
-          "research"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "6d5360cec8d8f7557c07ae17",
-        "mode": "geopolitico",
-        "title": "Türkiye'nin F-35 planı Yunanistan ve İsrail'de endişe yarattı - Haberhergün",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRDJyU0tBRS1TS3QtN25MdURqOEtmdUlHUWlqTXVCS2FRZzdwYjZhWjhtTVRzZ0E3NjdzQmQxSjdLcXh5YVFpcEZpQWdQa04zc2x0bGNNYTNoV0tRRmRRSW9oMGFOODFiR3hHM3R1S3dwaFRjZE5lWHBCUE1Tb1RRMF9jZng4YzN1VE5ZSktFeTlGNHA1XzRCS2E2U1lXcVpROU8wMA?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Sat, 19 Dec 2026 00:47:00 GMT",
+        "title": "Yunanistan'da F-35 tartışması büyüyor: Türkiye'nin ABD açısından vazgeçilmez bir güç olduğu vurgulandı - Haberet",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMGRmcHNGM0VNMldZcTBPaXhyY1puT3g5LURqTmhOM2pjTnRzMld3TkRBODkycTQ2QVg1NlRURVN5ekVHYy1sZHFzU2h3N3VaWGpvaFpfemZqejdWMHJXMlkxeVZPdmhPRFl2UG1BOXhyanVUVnRJNWJuMHY5TkNtcEZmX1I5SFFlakg3TlhHd1BWLXlRbHduOWtHM0dmYmlXRHJvWUpWV1NhMld0ZEIyd3NpMU9jd3pTQVBXelY3VHJ4LVRuMnB1WlJSMjY0dFZMU3hn?oc=5",
+        "source": "Turkish Greek Defence Watch",
+        "published": "Sat, 19 Dec 2026 07:09:29 GMT",
         "base_score": 71,
         "candidate_score": 86,
         "priority": "High",
@@ -367,43 +382,28 @@
           "F-35"
         ],
         "content_type": "turkey_greece"
-      },
-      {
-        "external_id": "906baed65b9d289a94dd19fd",
-        "mode": "geopolitico",
-        "title": "Pakistan's Balochistan violence spreads to the Makran coast near China's Gwadar port - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHJqaG5MamtIWlBRX2ZhR0MtcGxEanI4VFZIWHU0ancxTTV5Q2RNSk9peUl0TDk0VG5wWWVQbEhFM2VncEJwVzQtaXVpd1RMUkFhTGZIU0VpeVBOMnJ2dFBwWmNhQTktVWctT0VTQjdTWWJpaGgzenFhWldrMnFQSU1qTGtJb2lYTEpVTTdZZXhTcjZZTTJYNUNGS2hyS2huaEJ6eA?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Fri, 18 Dec 2026 00:06:00 GMT",
-        "base_score": 80,
-        "candidate_score": 83,
-        "priority": "High",
-        "matched_keywords": [
-          "Pakistan",
-          "China",
-          "Balochistan",
-          "ada"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "a3cb4aee07b019b71a09a628",
-        "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Cihat Yaycı — Cihat Yaycı’dan İstanbul için Vatikan uyarısı! Mesele sadece bir kilise değil - İstiklal Gazetesi",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUZBUEVUcjdncWpxMXczNVZ0NnNGQkJQYzk1Z2VxQnQ3amxxUUI4dXhWRlpDS2pBWEM0dWpjNGNKYWJNTWVzQUJOMEFwcF9LdlprMmNlazVsNUNXam9zeUlrb2JobXo4eU5QYkJESFExRlNpcXF6ZVlPYW1vNlpHbFNieTJfZ3RwR2hRM1J1VndUUG1WMS1GUU94UzZTX2NtUHh1XzNCeGR5a19INTBrSnJrZm5mYzlINkHSAb8BQVVfeXFMTmt6R3Bma0hmYkprZjZHTXV6cW9LRHpoVGpwODh2OFp0OEdtdFB4ZldPMWZHY1I4TUpoeWlERnNSVzJhSUhhUThWaXpNc0JvalEtb2Utb3JnRC13eXZHemhoblZfaG9GWEJtNDhENlRGVl9lMkljQlpOanZFN1hBYjFsWk9BT0FHZWZZX3JrZTA5VnRPY3NYVFBZdWpmQ2RDUDFwNXkxU3RqM1NTQ0JLblhrMHBhNHgtTGNpdkpuUWs?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Fri, 18 Dec 2026 17:11:11 GMT",
-        "base_score": 75,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "Cihat Yaycı",
-          "Cihat Yaycı"
-        ],
-        "content_type": "analyst"
       }
     ],
     "pontos_voice": [
+      {
+        "external_id": "b9516f089ff29d837314a50c",
+        "mode": "pontos_voice",
+        "title": "Με ποντιακή λύρα, τραγούδι και χορό το Pre-Christmas γλέντι στο Πανόραμα - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUXBnZzE1UmUwS092Szl2V3RPS25USW1qOUV4VEF5bS01Yzh4LWxSdlYzcGh3U3pqWVhraXdwYlNfbHhvMXdWLWhqYldWSDliYnhQLV9yTkk3SndCa3pyVlJSbDgwbE9tMlp6TUljSHBBX1hTY1hCWldsZGU5N3NsZzFOVGdNNElSaW5HUFY0aFNJSk5HMHBFTkFiZEZMYTJaRHc?oc=5",
+        "source": "Greek Press Pontic Culture Watch",
+        "published": "Sat, 19 Dec 2026 06:33:55 GMT",
+        "base_score": 100,
+        "candidate_score": 115,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Pontos",
+          "ποντιακή",
+          "ποντιακή λύρα",
+          "λύρα",
+          "τραγούδι"
+        ],
+        "content_type": "news"
+      },
       {
         "external_id": "896e6d49ace8d9759a6b8204",
         "mode": "pontos_voice",
@@ -412,7 +412,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Fri, 18 Dec 2026 18:58:16 GMT",
         "base_score": 100,
-        "candidate_score": 110,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
@@ -429,7 +429,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Fri, 18 Dec 2026 00:33:20 GMT",
         "base_score": 100,
-        "candidate_score": 103,
+        "candidate_score": 100,
         "priority": "URGENT",
         "matched_keywords": [
           "ποντιακή",
@@ -446,7 +446,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Fri, 18 Dec 2026 13:07:46 GMT",
         "base_score": 78,
-        "candidate_score": 84,
+        "candidate_score": 81,
         "priority": "High",
         "matched_keywords": [
           "Pontos",
@@ -463,7 +463,7 @@
         "source": "Pontos News Watch",
         "published": "Fri, 18 Dec 2026 19:23:57 GMT",
         "base_score": 72,
-        "candidate_score": 82,
+        "candidate_score": 78,
         "priority": "High",
         "matched_keywords": [
           "Pontos",
@@ -472,84 +472,26 @@
         "content_type": "news"
       },
       {
-        "external_id": "64b86ea9b71022aec1bd6863",
+        "external_id": "4c07fbfd2aaea22ee363b407",
         "mode": "pontos_voice",
-        "title": "Trabzon Sürmene'de 683 Öğrenciye 123.623 Öğün Sıcak Öğle Yemeği Alımı",
-        "url": "https://www.61saat.com/trabzon-surmenede-683-ogrenciye-123623-ogun-sicak-ogle-yemegi-alimi",
-        "source": "61Saat Trabzon",
-        "published": "Sat, 19 Dec 2026 00:00:00 +0300",
-        "base_score": 53,
-        "candidate_score": 63,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Trabzon",
-          "Sürmene",
-          "Trabzon",
-          "dil"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "10ed0055a9665f54e4effe57",
-        "mode": "pontos_voice",
-        "title": "Karadeniz’in sanatçılarını unutmadı! Levent Özdilek’ten Trabzon mesajı - Haber61",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0FRdm1NbzYyNll1RkVNOGZmSlJ0V0NMUVFzX1RJaXlQSHRMLV9qUTdScmd6V3dNd1hOS3JHUG9vRDh1XzVsR1RmS0pfa2xZbExBUkRoaGZVNTg2ZmNRN2RLVFNzVzlIYzgybS1vS2huOUttUEJVUm5MWGlKZEdTTWV6eTZmeGhfTEdtXzNoTjExdGZNMlBzMmxBZVg5Wk00eXRhQkx2bDBDSkFE?oc=5",
+        "title": "Fatih Erbakan Rize için Trabzon'a gelecek! Kongreye katılacak - Haber61",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczVXZFdHbzJ4Q0tjaVZzMWNITl9hbkpBNjhua0U0Y1BNV2lXcG9pUTZrNjJfME1iRTBaVGdDT0tqRHlTMTMxX1RfM09PaFNwcHQ5cW02Nk5CbXdReGFHazF0Y2xFNXg2TlFvZHZmWGotR3FOYTk2ZTY1NTdCVDFHbWxKUGg2eHV5cUduOVNORzRnTENac3ppa1o2MXNfUUVt?oc=5",
         "source": "Haber61 Trabzon",
-        "published": "Fri, 18 Dec 2026 17:46:12 GMT",
-        "base_score": 53,
-        "candidate_score": 59,
+        "published": "Sat, 19 Dec 2026 06:08:39 GMT",
+        "base_score": 51,
+        "candidate_score": 66,
         "priority": "Normal",
         "matched_keywords": [
           "Trabzon",
-          "Trabzon",
-          "Karadeniz",
-          "dil"
+          "Rize",
+          "bakan",
+          "Trabzon"
         ],
         "content_type": "news"
       }
     ]
   },
   "items": [
-    {
-      "external_id": "53b99fc8dce5e14ad9b8ec0f",
-      "mode": "sportdog",
-      "title": "Stavros Pilios Transfer from AEK Athens to SC Freiburg - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFRBdnJwR3I5RkN6T1BKSVZoRGNyTG01bU4ycWZaSE96OFI2WE9DandvVjhtY2NqUXRKbjQ4dUU4cmFySGg1RVptZlU4dy1Na29LREdqUUxvS09rSGU4LU1tdXBXQzdZZUloN3dUaHg1VFZLX2lGRzNNTWNDSnFBdFJfbTlTZTNuR2ZqOTZn?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Fri, 18 Dec 2026 18:29:03 GMT",
-      "base_score": 58,
-      "candidate_score": 88,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "AEK",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "36a24094b1eb2fcfd195a169",
-      "mode": "sportdog",
-      "title": "Stavros Pilios Transfer from AEK Athens to Eintracht Frankfurt - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNHFrNk4xYURmcGFwMHV6NWdMcG9CbU1oMmE1U0FLVWZkWW5DWV9HMGFIRzFEMDJLT0lXZm9mV1VHZ19jclhEX2RGbllicU55V0VtWFZlUkR5emIyaU5kVWttOTdGRkc4VnB0VXd6aDA4X1lXZ1lJZzBJS1cwU2ZreDBxb3B1SE9qcnY1OVB1c19ZdExrMDREUw?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Fri, 18 Dec 2026 18:13:17 GMT",
-      "base_score": 58,
-      "candidate_score": 84,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "AEK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
     {
       "external_id": "ad5bd08a5cb79c51223ec174",
       "mode": "sportdog",
@@ -578,7 +520,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Thu, 17 Dec 2026 20:42:00 GMT",
       "base_score": 50,
-      "candidate_score": 61,
+      "candidate_score": 58,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos",
@@ -587,44 +529,25 @@
       "content_type": "news",
       "editorial_type": "Team News",
       "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "7190e24a05f5f9bcd97cec39",
-      "mode": "sportdog",
-      "title": "Partizan Complains to EuroLeague Over Olympiacos Officiating - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUlDSVVCZXZqU3ByYzFTWjZlQmdPM1JESHJIdzNCWktGY3FDWHY5eW9FS1V3bjBkLUd1R29aUGhwX2Y3ODF0RXkyVUQ5YW4xbE90TG84UnRJZkl5RHpVelMySm9jbG96XzMwZVNTMFFzbEw2cEFiekJUVUU0UWgyVWRubXowUzlHZWxrcDdjWTBvbktyTjZKa2RhbnVJb09FWXZ4UU5FejFzVkx1eTNsYWpVZHZhT3dW?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Sat, 19 Dec 2026 01:27:53 GMT",
-      "base_score": 31,
-      "candidate_score": 54,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
       "readiness": "WATCH",
       "needs_second_source": true
     },
     {
-      "external_id": "053b06191d199482064c1663",
+      "external_id": "f303704f90f45abb8da98b25",
       "mode": "sportdog",
-      "title": "Panathinaikos 1-1 Brighton (18 Dec, 2026) Team Stats - ESPN India",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EY3Z6R3JUSktwbDlTSGFxa3JxR1F4N3VEVEhTck5hS1BtTUNTbDk5V3JXWEVjYUdXUVcyMjFSaU4xSUpZM2hsRi1YYkFBTmd4QjFfMVhNc2phNU5GREMzQXRGYlRUb2tGbGc?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Fri, 18 Dec 2026 23:25:28 GMT",
+      "title": "PAOK unveil spectacular €200 million stadium plans with an 8,700-capacity stand for their loudest fans - Nogomania",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc19uR3JacTJmekZYUDZSOEIzelo1TUFNZXpjYVpmbkJTOUIyT0xQdGtzTlYtaHdoODdjQjZ1UXNWakIyRVFSczZSek5NMUVDbkFvZ2tWeTIwWjAtRk9fYlQ5OEdlQWEzQ2JWdGN4RVZGdmQzaXlOZTBCTWZtdnlPUlpFdC1VOGRSU0RwZkxmT0RYbjdXLUNEYUZNaUNsX2FvSEllemJWVzZ0Z21QYzZCLXFRVVRjU1VHY3lEMVNXXzNhY1NsSWIxbGlXaw?oc=5",
+      "source": "PAOK Rumour Watch",
+      "published": "Sat, 19 Dec 2026 06:56:23 GMT",
       "base_score": 31,
       "candidate_score": 54,
       "priority": "Normal",
       "matched_keywords": [
-        "Panathinaikos"
+        "PAOK"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
-      "team": "Panathinaikos",
+      "team": "PAOK",
       "readiness": "WATCH",
       "needs_second_source": true
     },
@@ -644,6 +567,64 @@
       ],
       "content_type": "news",
       "editorial_type": "Team News",
+      "team": "Panathinaikos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "b6a0b30c45c4c402717f4f7e",
+      "mode": "sportdog",
+      "title": "Olympiacos suspends Tyler Dorsey after clash with fans - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWElOa3V6VlY3ekZKZ1RiSnMzT0dtSi00SHNYbS1KVVY5ampPVWhtTXo3Q2JCcEtZNUpfekVPOGJMTk5uV3pBX2dhdmRYQkpDd3lYUUJRUkp2b003bG5mcHhWY00yNnpGOUhXRnoxR3o2Mkxwa05UdkpLaEhfdmFlX0RMUUNnek5fLVVsb1o2azdNNXUtSnNNQXJDcXBCTjFfNXJfV0hyLWhPUXVkZmdOYXRHNllEaG54?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Sat, 19 Dec 2026 03:29:41 GMT",
+      "base_score": 31,
+      "candidate_score": 49,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Olympiacos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Olympiacos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "7190e24a05f5f9bcd97cec39",
+      "mode": "sportdog",
+      "title": "Partizan Complains to EuroLeague Over Olympiacos Officiating - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUlDSVVCZXZqU3ByYzFTWjZlQmdPM1JESHJIdzNCWktGY3FDWHY5eW9FS1V3bjBkLUd1R29aUGhwX2Y3ODF0RXkyVUQ5YW4xbE90TG84UnRJZkl5RHpVelMySm9jbG96XzMwZVNTMFFzbEw2cEFiekJUVUU0UWgyVWRubXowUzlHZWxrcDdjWTBvbktyTjZKa2RhbnVJb09FWXZ4UU5FejFzVkx1eTNsYWpVZHZhT3dW?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Sat, 19 Dec 2026 01:27:53 GMT",
+      "base_score": 31,
+      "candidate_score": 49,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Olympiacos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Olympiacos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "e2e1642022acb1c2385eadc3",
+      "mode": "sportdog",
+      "title": "Panathinaikos 1-1 Brighton: Pellistri Earns a Draw - Football.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iMkhJbHlPUzVnVlJJU1RtNmNKaC1JRnB5TkFmU3V5OEtqdjR5V3lxaFFXX0Foci1mZHNmMXlaTkg3SmtLWkk4ckIwWUpzNndL?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Thu, 17 Dec 2026 22:17:59 GMT",
+      "base_score": 41,
+      "candidate_score": 49,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Panathinaikos",
+        "football"
+      ],
+      "content_type": "news",
+      "editorial_type": "Match / Analysis",
       "team": "Panathinaikos",
       "readiness": "WATCH",
       "needs_second_source": true
@@ -694,7 +675,7 @@
       "source": "PAOK Rumour Watch",
       "published": "Fri, 18 Dec 2026 09:06:21 GMT",
       "base_score": 31,
-      "candidate_score": 45,
+      "candidate_score": 42,
       "priority": "Normal",
       "matched_keywords": [
         "PAOK"
@@ -725,25 +706,6 @@
       "needs_second_source": true
     },
     {
-      "external_id": "a2c18cbf53e8df4ace7f7df3",
-      "mode": "sportdog",
-      "title": "Asteras Tripolis vs PAOK Prediction, Betting Tips, Lineups & Odds | 19 Dec 2026 - Sportsgambler",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0hraG9TWEx5TzVxVnRjWThhRjZiektPb1REaF9TSHBtcV8xOVN1QmNUdVdBZkFzSmN2SVpRX3lNc0lsZHhtQnFfa2VmVHlIdUV1S1NrQm1LM2IxM3E4XzRRZzN1UkhSWkRKb2R0SEd4YWZhYUhqUVgzWFZGU2tGMjBWMG93ck5tTVp0dTN2SlJNRTFRdXV1U2hmWDE5M0tEeHdpMUNmbmJIbUZxQ1BoNTNB?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Fri, 18 Dec 2026 01:44:36 GMT",
-      "base_score": 31,
-      "candidate_score": 42,
-      "priority": "Normal",
-      "matched_keywords": [
-        "PAOK"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "PAOK",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
       "external_id": "8a2a913e836f0403ff8ef2c2",
       "mode": "sportdog",
       "title": "PAOK Stats: Goals, Corners, Cards, Fouls & Shots - Andy's Bet Club",
@@ -751,7 +713,7 @@
       "source": "PAOK Rumour Watch",
       "published": "Thu, 17 Dec 2026 21:09:09 GMT",
       "base_score": 31,
-      "candidate_score": 42,
+      "candidate_score": 39,
       "priority": "Normal",
       "matched_keywords": [
         "PAOK"
@@ -763,6 +725,42 @@
       "needs_second_source": true
     },
     {
+      "external_id": "34c0d8b01795b02dbf9a3d92",
+      "mode": "geopolitico",
+      "title": "Kıbrıs-Yunanistan elektrik kablosu projesinde yeni hamle: İkinci araştırma gemisi gündemde - Bugün Kıbrıs",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGU2dDJIc0VsLTlJdXdwRkdNTG9nMkt0UERNRWdlYTZvNHZQQkVLM3VPRDE0UUtGSXBoSEt0VE5Hdl92MmZRV2ZCS3hjcU9ZR0tvRXNqaUd3WVlIazZsUlFHNGxBTjVwQVJwa19tc3YzOGZnME45U2g3TFNlUXhldXpLV2NPZXhSRzBFemtUMmQzWVp4cGRPOFdPSnhQUFdXVG5ITS1Pdk0zZ3RFOGgzaHRYRUE?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Sat, 19 Dec 2026 05:28:06 GMT",
+      "base_score": 100,
+      "candidate_score": 115,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Yunanistan",
+        "Kıbrıs",
+        "araştırma gemisi",
+        "kablo"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "0fc2b6d6cf3c31f3d90713d3",
+      "mode": "geopolitico",
+      "title": "Türkiye’de Doğu Akdeniz endişesi: S-400’ler giderken Kıbrıs’ın askeri önemi artıyor - Bugün Kıbrıs",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkt5M0RPTEIydnZZN0dEbThjX1pIaXNTWTBISkJJVjVnWFl5YUc2aloxTHM5NkRiNEt2Wm5ubjBIVkZpRDBGY3VBSUhXeERpUk5LOEtSZ21mOEl6NjEtV0QzQThHT3VBM3BqOVdLM0hmNXlmcm5CS3FQaW5MOWx2eVlJWmtQSmJiU2tRV0RmMmdSSlVQSzY5cVFLRDZhYThVMDM2TTVMdw?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Sat, 19 Dec 2026 05:12:52 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "S-400",
+        "Doğu Akdeniz",
+        "Kıbrıs",
+        "askeri"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
       "external_id": "4e2c601e1db30ca0b1af0dcd",
       "mode": "geopolitico",
       "title": "ABD’nin Doğu Akdeniz planında Güney Kıbrıs ve Yunanistan’a stratejik rol - Bağımsız Gazete",
@@ -770,7 +768,7 @@
       "source": "Turkey Greece Breaking Watch",
       "published": "Fri, 18 Dec 2026 10:50:00 GMT",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Yunanistan",
@@ -781,20 +779,20 @@
       "content_type": "turkey_greece"
     },
     {
-      "external_id": "b1820feeabcf3d122a4d8603",
+      "external_id": "52167bb7a6d5efbc69e0985c",
       "mode": "geopolitico",
-      "title": "İsrail ve Yunanistan Donanmaları Doğu Akdeniz Bölgesinde Ortak Askeri Tatbikat Düzenlemektedir - habermetraj.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3lfUTIzZEVuS05HVGxBbHI4M2FCSGxxNUJmZkdzM3FYanlzUkZ6dzMyMEVjaFNKcHIwbWphSnptbGdRcEM2X3dSLWZQZjN6V20xQWgyS2FPaG9MYVlrblFMaVB0Qk1FdDdwbnJQanZFemw2eTZsaEVsLTlrWHQ3ckIzLWE5V0xVRHB5N2xFY1RWYnF2eFktRXVXU3BnVlo3SV9yRUR2MllmNllhLVZvc3pOb2JkWWo2S3EwYlNCWDhjbXdrYVozUk5sQkhlb3Q3?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Fri, 18 Dec 2026 09:00:50 GMT",
-      "base_score": 100,
-      "candidate_score": 106,
+      "title": "Yunanistan panikte! ABD'nin F-35 açıklaması hayal kırıklığı yarattı: \"Türkiye’yi engelleme politikası çıkmaz sokak\" - tv100 Haber",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGRQTlppNWJiVUFnazR6bXpKcUtlQkhkZmdjdTM3TGZBNXlHOElsWWZYVTBlcXZEdHRKZFRCWTItWXQtanZaZExZazRiVUhOZ2tNUnJEU3hERWhDdnpsbC1BZ0V1RTVhaHU3LWkxbGRQTVh0T3pqYWFuYnhUazNGbTlWcFl5TVFiRW9DNDA0bVNWdGZSUUhCSUNsTHdVcUJEaWExeEFYbGtvMWVTcHdPdDhvU2EwSGV2SzkyYkl1TjdITjRYY21qWVB2MFJ1dzA5WkVadE1WYUItb3Ey?oc=5",
+      "source": "Turkish Greek Defence Watch",
+      "published": "Sat, 19 Dec 2026 06:00:00 GMT",
+      "base_score": 81,
+      "candidate_score": 96,
       "priority": "URGENT",
       "matched_keywords": [
         "Yunanistan",
-        "Doğu Akdeniz",
-        "askeri",
-        "tatbikat"
+        "F-35",
+        "açıklama",
+        "F-35"
       ],
       "content_type": "turkey_greece"
     },
@@ -806,13 +804,30 @@
       "source": "Pakistan Security Watch",
       "published": "Fri, 18 Dec 2026 12:08:00 GMT",
       "base_score": 91,
-      "candidate_score": 97,
-      "priority": "URGENT",
+      "candidate_score": 94,
+      "priority": "High",
       "matched_keywords": [
         "India",
         "Pakistan",
         "China",
         "ada"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "92042a7cff8b03d938ed01ef",
+      "mode": "geopolitico",
+      "title": "Strategic Compute Controls Can Coexist with U.S.-China AI Cooperation - CSIS | Center for Strategic and International Studies",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklYa29iMXdodlZYSWRhaWVZZkY1bnJ1Wkc5V0ZZaVRXVjUzei1TQ2JQVTRwTzFUU3lZOGpWc19HdDRsU1VlZlBCNGFRWWRzaEQyRTJjUDdma2M3OTRNbHdlTkxqZ1UwWnJOSTdUQkxHZ1pqOVhrSVZzZUkyZG1HVWw1d25SM1pRd0tPNDZ1U0pCeHlNMy04?oc=5",
+      "source": "CSIS Watch",
+      "published": "Fri, 18 Dec 2026 15:31:16 GMT",
+      "base_score": 86,
+      "candidate_score": 92,
+      "priority": "High",
+      "matched_keywords": [
+        "China",
+        "China AI",
+        "AI cooperation"
       ],
       "content_type": "news"
     },
@@ -835,30 +850,12 @@
       "content_type": "news"
     },
     {
-      "external_id": "edde734d24f529219e6c779d",
+      "external_id": "ec271af478a520d37569cb70",
       "mode": "geopolitico",
-      "title": "Tehreek-e-Taliban Pakistan (TTP) Claims 185 Pakistani Security Personnel Killed In 282 Operations In November 2026 - MEMRI | Middle East Media Research Institute",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2FRT2xCNFFyeG44ekxKSE93c2p6SUE5Y2ZDMmd2bk9wY051SEprY1lRV2xQTTJ1bzVOZUxOU1VYbVd0MDlldWxWM2wwaF96cm1JU0tFWWQ5bzBqa282LWVpc3hHZEoxSTh4cXE4M2V6ZkhpSlk1WkFjVWVqWEJYemhaem5xTW5LalVLSHJ5WnB1VnNhVll5TVdyUGFzVHE3MGNNdVJqUEdQeENZYUlXS3MtaGZQQUczU2VF?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Thu, 17 Dec 2026 22:53:09 GMT",
-      "base_score": 86,
-      "candidate_score": 89,
-      "priority": "High",
-      "matched_keywords": [
-        "Pakistan",
-        "Pakistani",
-        "TTP",
-        "research"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "6d5360cec8d8f7557c07ae17",
-      "mode": "geopolitico",
-      "title": "Türkiye'nin F-35 planı Yunanistan ve İsrail'de endişe yarattı - Haberhergün",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRDJyU0tBRS1TS3QtN25MdURqOEtmdUlHUWlqTXVCS2FRZzdwYjZhWjhtTVRzZ0E3NjdzQmQxSjdLcXh5YVFpcEZpQWdQa04zc2x0bGNNYTNoV0tRRmRRSW9oMGFOODFiR3hHM3R1S3dwaFRjZE5lWHBCUE1Tb1RRMF9jZng4YzN1VE5ZSktFeTlGNHA1XzRCS2E2U1lXcVpROU8wMA?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Sat, 19 Dec 2026 00:47:00 GMT",
+      "title": "Yunanistan'da F-35 tartışması büyüyor: Türkiye'nin ABD açısından vazgeçilmez bir güç olduğu vurgulandı - Haberet",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMGRmcHNGM0VNMldZcTBPaXhyY1puT3g5LURqTmhOM2pjTnRzMld3TkRBODkycTQ2QVg1NlRURVN5ekVHYy1sZHFzU2h3N3VaWGpvaFpfemZqejdWMHJXMlkxeVZPdmhPRFl2UG1BOXhyanVUVnRJNWJuMHY5TkNtcEZmX1I5SFFlakg3TlhHd1BWLXlRbHduOWtHM0dmYmlXRHJvWUpWV1NhMld0ZEIyd3NpMU9jd3pTQVBXelY3VHJ4LVRuMnB1WlJSMjY0dFZMU3hn?oc=5",
+      "source": "Turkish Greek Defence Watch",
+      "published": "Sat, 19 Dec 2026 07:09:29 GMT",
       "base_score": 71,
       "candidate_score": 86,
       "priority": "High",
@@ -870,38 +867,23 @@
       "content_type": "turkey_greece"
     },
     {
-      "external_id": "906baed65b9d289a94dd19fd",
-      "mode": "geopolitico",
-      "title": "Pakistan's Balochistan violence spreads to the Makran coast near China's Gwadar port - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMHJqaG5MamtIWlBRX2ZhR0MtcGxEanI4VFZIWHU0ancxTTV5Q2RNSk9peUl0TDk0VG5wWWVQbEhFM2VncEJwVzQtaXVpd1RMUkFhTGZIU0VpeVBOMnJ2dFBwWmNhQTktVWctT0VTQjdTWWJpaGgzenFhWldrMnFQSU1qTGtJb2lYTEpVTTdZZXhTcjZZTTJYNUNGS2hyS2huaEJ6eA?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Fri, 18 Dec 2026 00:06:00 GMT",
-      "base_score": 80,
-      "candidate_score": 83,
-      "priority": "High",
+      "external_id": "b9516f089ff29d837314a50c",
+      "mode": "pontos_voice",
+      "title": "Με ποντιακή λύρα, τραγούδι και χορό το Pre-Christmas γλέντι στο Πανόραμα - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUXBnZzE1UmUwS092Szl2V3RPS25USW1qOUV4VEF5bS01Yzh4LWxSdlYzcGh3U3pqWVhraXdwYlNfbHhvMXdWLWhqYldWSDliYnhQLV9yTkk3SndCa3pyVlJSbDgwbE9tMlp6TUljSHBBX1hTY1hCWldsZGU5N3NsZzFOVGdNNElSaW5HUFY0aFNJSk5HMHBFTkFiZEZMYTJaRHc?oc=5",
+      "source": "Greek Press Pontic Culture Watch",
+      "published": "Sat, 19 Dec 2026 06:33:55 GMT",
+      "base_score": 100,
+      "candidate_score": 115,
+      "priority": "URGENT",
       "matched_keywords": [
-        "Pakistan",
-        "China",
-        "Balochistan",
-        "ada"
+        "Pontos",
+        "ποντιακή",
+        "ποντιακή λύρα",
+        "λύρα",
+        "τραγούδι"
       ],
       "content_type": "news"
-    },
-    {
-      "external_id": "a3cb4aee07b019b71a09a628",
-      "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Cihat Yaycı — Cihat Yaycı’dan İstanbul için Vatikan uyarısı! Mesele sadece bir kilise değil - İstiklal Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUZBUEVUcjdncWpxMXczNVZ0NnNGQkJQYzk1Z2VxQnQ3amxxUUI4dXhWRlpDS2pBWEM0dWpjNGNKYWJNTWVzQUJOMEFwcF9LdlprMmNlazVsNUNXam9zeUlrb2JobXo4eU5QYkJESFExRlNpcXF6ZVlPYW1vNlpHbFNieTJfZ3RwR2hRM1J1VndUUG1WMS1GUU94UzZTX2NtUHh1XzNCeGR5a19INTBrSnJrZm5mYzlINkHSAb8BQVVfeXFMTmt6R3Bma0hmYkprZjZHTXV6cW9LRHpoVGpwODh2OFp0OEdtdFB4ZldPMWZHY1I4TUpoeWlERnNSVzJhSUhhUThWaXpNc0JvalEtb2Utb3JnRC13eXZHemhoblZfaG9GWEJtNDhENlRGVl9lMkljQlpOanZFN1hBYjFsWk9BT0FHZWZZX3JrZTA5VnRPY3NYVFBZdWpmQ2RDUDFwNXkxU3RqM1NTQ0JLblhrMHBhNHgtTGNpdkpuUWs?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Fri, 18 Dec 2026 17:11:11 GMT",
-      "base_score": 75,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "Cihat Yaycı",
-        "Cihat Yaycı"
-      ],
-      "content_type": "analyst"
     },
     {
       "external_id": "896e6d49ace8d9759a6b8204",
@@ -911,7 +893,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Fri, 18 Dec 2026 18:58:16 GMT",
       "base_score": 100,
-      "candidate_score": 110,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
@@ -928,7 +910,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Fri, 18 Dec 2026 00:33:20 GMT",
       "base_score": 100,
-      "candidate_score": 103,
+      "candidate_score": 100,
       "priority": "URGENT",
       "matched_keywords": [
         "ποντιακή",
@@ -945,7 +927,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Fri, 18 Dec 2026 13:07:46 GMT",
       "base_score": 78,
-      "candidate_score": 84,
+      "candidate_score": 81,
       "priority": "High",
       "matched_keywords": [
         "Pontos",
@@ -962,7 +944,7 @@
       "source": "Pontos News Watch",
       "published": "Fri, 18 Dec 2026 19:23:57 GMT",
       "base_score": 72,
-      "candidate_score": 82,
+      "candidate_score": 78,
       "priority": "High",
       "matched_keywords": [
         "Pontos",
@@ -971,38 +953,20 @@
       "content_type": "news"
     },
     {
-      "external_id": "64b86ea9b71022aec1bd6863",
+      "external_id": "4c07fbfd2aaea22ee363b407",
       "mode": "pontos_voice",
-      "title": "Trabzon Sürmene'de 683 Öğrenciye 123.623 Öğün Sıcak Öğle Yemeği Alımı",
-      "url": "https://www.61saat.com/trabzon-surmenede-683-ogrenciye-123623-ogun-sicak-ogle-yemegi-alimi",
-      "source": "61Saat Trabzon",
-      "published": "Sat, 19 Dec 2026 00:00:00 +0300",
-      "base_score": 53,
-      "candidate_score": 63,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Trabzon",
-        "Sürmene",
-        "Trabzon",
-        "dil"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "10ed0055a9665f54e4effe57",
-      "mode": "pontos_voice",
-      "title": "Karadeniz’in sanatçılarını unutmadı! Levent Özdilek’ten Trabzon mesajı - Haber61",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0FRdm1NbzYyNll1RkVNOGZmSlJ0V0NMUVFzX1RJaXlQSHRMLV9qUTdScmd6V3dNd1hOS3JHUG9vRDh1XzVsR1RmS0pfa2xZbExBUkRoaGZVNTg2ZmNRN2RLVFNzVzlIYzgybS1vS2huOUttUEJVUm5MWGlKZEdTTWV6eTZmeGhfTEdtXzNoTjExdGZNMlBzMmxBZVg5Wk00eXRhQkx2bDBDSkFE?oc=5",
+      "title": "Fatih Erbakan Rize için Trabzon'a gelecek! Kongreye katılacak - Haber61",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczVXZFdHbzJ4Q0tjaVZzMWNITl9hbkpBNjhua0U0Y1BNV2lXcG9pUTZrNjJfME1iRTBaVGdDT0tqRHlTMTMxX1RfM09PaFNwcHQ5cW02Nk5CbXdReGFHazF0Y2xFNXg2TlFvZHZmWGotR3FOYTk2ZTY1NTdCVDFHbWxKUGg2eHV5cUduOVNORzRnTENac3ppa1o2MXNfUUVt?oc=5",
       "source": "Haber61 Trabzon",
-      "published": "Fri, 18 Dec 2026 17:46:12 GMT",
-      "base_score": 53,
-      "candidate_score": 59,
+      "published": "Sat, 19 Dec 2026 06:08:39 GMT",
+      "base_score": 51,
+      "candidate_score": 66,
       "priority": "Normal",
       "matched_keywords": [
         "Trabzon",
-        "Trabzon",
-        "Karadeniz",
-        "dil"
+        "Rize",
+        "bakan",
+        "Trabzon"
       ],
       "content_type": "news"
     }
