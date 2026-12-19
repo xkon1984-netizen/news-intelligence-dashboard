@@ -1,0 +1,242 @@
+# Deterministic noise rules. The collector applies these without AI.
+# Substring matching is used, so terms are long enough to avoid
+# accidental hits ("Rum" matches "Trump" and "yorum"; it is not used).
+
+profiles:
+  # City wires for Trabzon and nearby provinces. The city name alone
+  # used to clear the Pontos Voice threshold, so municipal politics
+  # filled the daily slate. A heritage term keeps the item.
+  pontos_local:
+    exclude_any:
+      - belediye
+      - büyükşehir
+      - buyuksehir
+      - tünel
+      - tunel
+      - ihale
+      - milletvekili
+      - emniyet
+      - asayiş
+      - asayis
+      - trafik kazası
+      - trafik kazasi
+    exclude_unless_any:
+      - Pontus
+      - Pontos
+      - Pontic
+      - ποντ
+      - πόντ
+      - ποντιακ
+      - σουμελ
+      - σουμέλ
+      - τραπεζ
+      - γενοκτον
+      - βαζελ
+      - Sümela
+      - Sumela
+      - Vazelon
+      - Rumca
+      - Rumce
+      - Romeika
+      - Romeyka
+      - ρωμέικ
+      - ρωμείικ
+      - Rumlar
+      - Rum Ortodoks
+      - Rum kilise
+      - Rum manast
+      - Trabzon Rum
+      - Pontus Rum
+      - Karadeniz Rum
+      - manastır
+      - manastir
+      - kilise
+      - Ayasofya
+      - Komnen
+      - mübadele
+      - mubadele
+      - diaspora
+      - διασπορ
+      - Theoskepastos
+      - Peristera
+      - Kızlar Manast
+      - Kizlar Manast
+      - Santa Harabe
+      - fresk
+      - Ortodoks
+      - Bizans
+      - Black Sea Greek
+
+  # Betting-tip and prediction-coupon pages were taking Sportdog slots.
+  sportdog:
+    exclude_any:
+      - betting tips
+      - betting tip
+      - both sides to score
+      - btts
+      - correct score
+      - asian handicap
+      - over/under
+      - tips & live stream
+      - tips and live stream
+      - prediction, stats
+      - prediction & lineups
+      - προγνωστικ
+      - στοίχημα
+      - στοιχήμα
+      - αποδόσεις
+      - iddaa
+      - bahis
+      - freetips
+      - stoixima
+      - novibet
+      - pamestoixima
+
+# Turkey-Greece desk. A core regional/defense term is enough.
+# Otherwise a Greece actor must sit next to a policy/security term,
+# so a sports headline that only says "Yunanistan" stays out.
+# One core hit is floored to the Geopolitico threshold: several real
+# headlines (Ege, Kıbrıs, a single "Yunanistan" security warning)
+# were scoring 26-34 and being dropped.
+turkey_greece:
+  noise_any:
+    - derbi
+    - puan durumu
+    - basketbol
+    - şampiyonlar ligi
+    - sampiyonlar ligi
+    - avrupa ligi
+    - euroleague
+    - taraftar
+    - süper lig
+    - super lig
+    - ligi
+    - tarifi
+    - mutfağ
+    - mutfak
+    - yağış
+    - yagis
+    - su baskın
+    - su baskin
+    - deprem
+    - kök sal
+    - kok sal
+    - sağanak
+    - saganak
+    - kar uyar
+    - hikayesi
+    - hikâyesi
+    - facia
+    - cenaze
+    - mezar
+  core_any:
+    - Ege
+    - Doğu Akdeniz
+    - Dogu Akdeniz
+    - Eastern Mediterranean
+    - EastMed
+    - Kıbrıs
+    - Kibris
+    - Güney Kıbrıs
+    - KKTC
+    - Kuzey Kıbrıs
+    - NAVTEX
+    - karasuları
+    - kıta sahanlığı
+    - kita sahanligi
+    - deniz yetki
+    - münhasır ekonomik
+    - munhasir ekonomik
+    - Miçotakis
+    - Mitsotakis
+    - Dendias
+    - Meis
+    - Kasos
+    - Kastellorizo
+    - Girit
+    - F-35
+    - S-400
+    - tatbikat
+    - FIR
+    - silahlandır
+    - Oruç Reis
+    - Oruc Reis
+    - sondaj
+    - araştırma gemisi
+    - arastirma gemisi
+    - Great Sea Interconnector
+    - GSI
+    - Nexans
+    - Meridiam
+  actor_any:
+    - Yunanistan
+    - Yunan
+    - Atina
+    - Miçotakis
+    - Mitsotakis
+    - Dendias
+    - Rumlar
+    - Rum yönetimi
+    - Rum yonetimi
+  policy_any:
+    - Türkiye
+    - Turkiye
+    - Turkey
+    - Ankara
+    - gerilim
+    - kriz
+    - endişe
+    - endise
+    - paniğ
+    - panik
+    - uyarı
+    - uyari
+    - dışişleri
+    - disisleri
+    - diplomasi
+    - savunma
+    - işbirliğ
+    - isbirlig
+    - iş birliği
+    - terör
+    - teror
+    - sınır
+    - sinir
+    - müzakere
+    - muzakere
+    - Fidan
+    - Erdoğan
+    - Erdogan
+    - tatbikat
+    - hava sahası
+    - hava sahasi
+    - NATO
+    - F-35
+    - S-400
+    - NAVTEX
+    - Ege
+    - Kıbrıs
+    - KKTC
+  # Turkish security principals plus a defense/alliance term. Bare "NATO"
+  # is not enough: it was pulling Poland/Russia briefs and education-ministry
+  # "MEB" stories (MEB is Milli Eğitim, not an EEZ).
+  security_any:
+    - Fidan
+    - Erdoğan
+    - Erdogan
+    - MSB
+    - Milli Savunma
+    - Genelkurmay
+    - Bahçeli
+    - Bahceli
+  defense_any:
+    - NATO
+    - F-35
+    - S-400
+    - tatbikat
+    - savunma
+    - Yunanistan
+    - Ege
+    - Kıbrıs
+    - KKTC
+    - NAVTEX
