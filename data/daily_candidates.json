@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T23:17:00.736974+00:00",
+  "generated_at": "2026-12-19T02:23:04.339426+00:00",
   "counts": {
-    "sportdog": 12,
+    "sportdog": 13,
     "geopolitico": 8,
     "pontos_voice": 6
   },
@@ -35,7 +35,7 @@
         "source": "TransferFeed Greek Super League",
         "published": "Fri, 18 Dec 2026 18:13:17 GMT",
         "base_score": 58,
-        "candidate_score": 88,
+        "candidate_score": 84,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -44,8 +44,8 @@
         "content_type": "news",
         "editorial_type": "Transfer Report",
         "team": "AEK",
-        "readiness": "READY",
-        "needs_second_source": false
+        "readiness": "VERIFY",
+        "needs_second_source": true
       },
       {
         "external_id": "ad5bd08a5cb79c51223ec174",
@@ -55,7 +55,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Fri, 18 Dec 2026 16:19:38 GMT",
         "base_score": 56,
-        "candidate_score": 86,
+        "candidate_score": 82,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
@@ -63,26 +63,6 @@
         ],
         "content_type": "news",
         "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "b8d1ef09d16c285408f0bad3",
-        "mode": "sportdog",
-        "title": "Draw at Panathinaikos enough for Brighton to scrape through to Conference League last 16 - Irish Independent",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B0Y2h4bFIwX25KWE1JRF8yZG9SRndxeUsxTkFjVjd1YmJoU01zYklRQWdnS1Z3LUU1dFJSTTd3TGtrdHUxcFJJN1BXUEVlbHo5MUcyR25MMmtEUzY4Q3N1Q1FPcFhYLVNkVUp4LVBWWFVrbi1nZ1prM09DczR3cGdSc0hudnMwRjlCZkhoTUkzZ1B0UFdMREdaUjYxbXJOYXlTV3VkaURRMGZ4QVFqblhmUi1OM05LbTVPT0UwZlJYM0RGRGlFR29HNk85Uy1IZHlJbHFFNzR1YzZtWFE?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Thu, 17 Dec 2026 23:00:00 GMT",
-        "base_score": 50,
-        "candidate_score": 61,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos",
-          "Conference League"
-        ],
-        "content_type": "news",
-        "editorial_type": "Match / Analysis",
         "team": "Panathinaikos",
         "readiness": "VERIFY",
         "needs_second_source": true
@@ -108,18 +88,56 @@
         "needs_second_source": true
       },
       {
-        "external_id": "76d5bd806fc9508aa605c9cc",
+        "external_id": "7190e24a05f5f9bcd97cec39",
         "mode": "sportdog",
-        "title": "Panathinaikos vs Brighton Live Stream: How to Watch UEFA Conference League (Dec. 17, 2026) - Fubo",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX1JUaVBVTXo1TE91bVNyQkduNFM0a2JCeDktOFg1eHJMckxSSlJ1YVdYXzRVRXlQOWc3LXJHLWtURzgtUUphZWM1SFNUSWRhRWFpVE9WcmlKVWx5Qk5nQWdsbFZrcEFNNWh0emFSOHFFS0ZtTHVBLU1SN3dWU0ZrLVlOeU9yZVU2alB0QnQybTRHY3VuaW5JeFR5WnVCRjJjckpIQ3p0QjNla09KY1NpaFNieVFOX2ZPV2c?oc=5",
+        "title": "Partizan Complains to EuroLeague Over Olympiacos Officiating - KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUlDSVVCZXZqU3ByYzFTWjZlQmdPM1JESHJIdzNCWktGY3FDWHY5eW9FS1V3bjBkLUd1R29aUGhwX2Y3ODF0RXkyVUQ5YW4xbE90TG84UnRJZkl5RHpVelMySm9jbG96XzMwZVNTMFFzbEw2cEFiekJUVUU0UWgyVWRubXowUzlHZWxrcDdjWTBvbktyTjZKa2RhbnVJb09FWXZ4UU5FejFzVkx1eTNsYWpVZHZhT3dW?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Sat, 19 Dec 2026 01:27:53 GMT",
+        "base_score": 31,
+        "candidate_score": 54,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Olympiacos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Olympiacos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "053b06191d199482064c1663",
+        "mode": "sportdog",
+        "title": "Panathinaikos 1-1 Brighton (18 Dec, 2026) Team Stats - ESPN India",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EY3Z6R3JUSktwbDlTSGFxa3JxR1F4N3VEVEhTck5hS1BtTUNTbDk5V3JXWEVjYUdXUVcyMjFSaU4xSUpZM2hsRi1YYkFBTmd4QjFfMVhNc2phNU5GREMzQXRGYlRUb2tGbGc?oc=5",
         "source": "Panathinaikos Rumour Watch",
-        "published": "Thu, 17 Dec 2026 15:43:31 GMT",
-        "base_score": 50,
-        "candidate_score": 58,
+        "published": "Fri, 18 Dec 2026 23:25:28 GMT",
+        "base_score": 31,
+        "candidate_score": 54,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Panathinaikos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Panathinaikos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "67eec6fd90d4df6c8befdbd7",
+        "mode": "sportdog",
+        "title": "Ex-PGMOL chief reveals how Premier League refs would have responded to Brighton 'winner' vs Panathinaikos - Football Insider",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObkROWlBIZlp0V2lDd2g0OGlONVVRcVM0WFhZNFB0YThzaWtUYzg0N3NMTHY0VGFnUEJ5YlI2dGtCUFNHSzJnREhLNWhUWTg4ZDhMZW5WRGdHQ2gyWG5ZWjB4eWFzVjI1clJiTkVheE1uTy1NeV91QThWY1I5YjBGMEw4Tk5WRXZMN3BFc2k5SWZ4eENEc0hBWEd4S1VIWmtjbkIyMDVrWUhDeVRycVZoSXdrWkF6bjdnMGdVcGlQSUpSNmpSODFNM25oWFIwaFBOcjFvVk1qbU5DREF1UlNoZDF0ZWdrX0tBS29Odmx3LTM?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Fri, 18 Dec 2026 07:54:39 GMT",
+        "base_score": 41,
+        "candidate_score": 52,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos",
-          "Conference League"
+          "football"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
@@ -135,7 +153,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Fri, 18 Dec 2026 17:21:02 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "Olympiacos"
@@ -154,7 +172,7 @@
         "source": "PAOK Rumour Watch",
         "published": "Fri, 18 Dec 2026 15:39:57 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "PAOK"
@@ -192,7 +210,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Fri, 18 Dec 2026 07:57:55 GMT",
         "base_score": 31,
-        "candidate_score": 45,
+        "candidate_score": 42,
         "priority": "Normal",
         "matched_keywords": [
           "Olympiacos"
@@ -262,6 +280,24 @@
         "content_type": "turkey_greece"
       },
       {
+        "external_id": "b1820feeabcf3d122a4d8603",
+        "mode": "geopolitico",
+        "title": "İsrail ve Yunanistan Donanmaları Doğu Akdeniz Bölgesinde Ortak Askeri Tatbikat Düzenlemektedir - habermetraj.com",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3lfUTIzZEVuS05HVGxBbHI4M2FCSGxxNUJmZkdzM3FYanlzUkZ6dzMyMEVjaFNKcHIwbWphSnptbGdRcEM2X3dSLWZQZjN6V20xQWgyS2FPaG9MYVlrblFMaVB0Qk1FdDdwbnJQanZFemw2eTZsaEVsLTlrWHQ3ckIzLWE5V0xVRHB5N2xFY1RWYnF2eFktRXVXU3BnVlo3SV9yRUR2MllmNllhLVZvc3pOb2JkWWo2S3EwYlNCWDhjbXdrYVozUk5sQkhlb3Q3?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Fri, 18 Dec 2026 09:00:50 GMT",
+        "base_score": 100,
+        "candidate_score": 106,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Yunanistan",
+          "Doğu Akdeniz",
+          "askeri",
+          "tatbikat"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
         "external_id": "edb82bc7f599e27902593cb0",
         "mode": "geopolitico",
         "title": "Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back - The Times of India",
@@ -280,23 +316,6 @@
         "content_type": "news"
       },
       {
-        "external_id": "80658b7fcef44004a83d8c90",
-        "mode": "geopolitico",
-        "title": "Mitsotakis, Eisenkot agree to strengthen Greece-Israel strategic ties - eKathimerini.com",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVptTXhGTXZkdmxiWjVBWGtQd2pOUm9wWmU5Wm9IMkhRZkl1aGx1cmpEVTcwaVdxekxXVU53TF9nUHlXeXF0YTR0eE02TmprYzdSRnBOOUMyZVc2c1JrbnVNXzcwOC04aURTRGZGczlTX093Y0RxcFNPdExVb2ppaFNZYlU4bjc3RVppc3kxX2NRSWlxeDhHVFk5dlpwZldCQ0xrZjMwWnFqLXJ4OXRBQzhVLVhMeGRMZkN2WFZOOHR5SlczLWdrVnBn?oc=5",
-        "source": "Greece Israel Strategic Watch",
-        "published": "Thu, 17 Dec 2026 19:15:19 GMT",
-        "base_score": 90,
-        "candidate_score": 93,
-        "priority": "High",
-        "matched_keywords": [
-          "Greece",
-          "Israel",
-          "Mitsotakis"
-        ],
-        "content_type": "news"
-      },
-      {
         "external_id": "df2ebba59587db783f31810b",
         "mode": "geopolitico",
         "title": "Greek PM Mitsotakis Sees India-EU Trade Deal Expanding Greek Agricultural Exports - CEOWORLD magazine",
@@ -304,7 +323,7 @@
         "source": "Greece India Strategic Watch",
         "published": "Fri, 18 Dec 2026 07:28:23 GMT",
         "base_score": 86,
-        "candidate_score": 92,
+        "candidate_score": 89,
         "priority": "High",
         "matched_keywords": [
           "India",
@@ -333,36 +352,21 @@
         "content_type": "news"
       },
       {
-        "external_id": "a3cb4aee07b019b71a09a628",
+        "external_id": "6d5360cec8d8f7557c07ae17",
         "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Cihat Yaycı — Cihat Yaycı’dan İstanbul için Vatikan uyarısı! Mesele sadece bir kilise değil - İstiklal Gazetesi",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUZBUEVUcjdncWpxMXczNVZ0NnNGQkJQYzk1Z2VxQnQ3amxxUUI4dXhWRlpDS2pBWEM0dWpjNGNKYWJNTWVzQUJOMEFwcF9LdlprMmNlazVsNUNXam9zeUlrb2JobXo4eU5QYkJESFExRlNpcXF6ZVlPYW1vNlpHbFNieTJfZ3RwR2hRM1J1VndUUG1WMS1GUU94UzZTX2NtUHh1XzNCeGR5a19INTBrSnJrZm5mYzlINkHSAb8BQVVfeXFMTmt6R3Bma0hmYkprZjZHTXV6cW9LRHpoVGpwODh2OFp0OEdtdFB4ZldPMWZHY1I4TUpoeWlERnNSVzJhSUhhUThWaXpNc0JvalEtb2Utb3JnRC13eXZHemhoblZfaG9GWEJtNDhENlRGVl9lMkljQlpOanZFN1hBYjFsWk9BT0FHZWZZX3JrZTA5VnRPY3NYVFBZdWpmQ2RDUDFwNXkxU3RqM1NTQ0JLblhrMHBhNHgtTGNpdkpuUWs?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Fri, 18 Dec 2026 17:11:11 GMT",
-        "base_score": 75,
-        "candidate_score": 85,
+        "title": "Türkiye'nin F-35 planı Yunanistan ve İsrail'de endişe yarattı - Haberhergün",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRDJyU0tBRS1TS3QtN25MdURqOEtmdUlHUWlqTXVCS2FRZzdwYjZhWjhtTVRzZ0E3NjdzQmQxSjdLcXh5YVFpcEZpQWdQa04zc2x0bGNNYTNoV0tRRmRRSW9oMGFOODFiR3hHM3R1S3dwaFRjZE5lWHBCUE1Tb1RRMF9jZng4YzN1VE5ZSktFeTlGNHA1XzRCS2E2U1lXcVpROU8wMA?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Sat, 19 Dec 2026 00:47:00 GMT",
+        "base_score": 71,
+        "candidate_score": 86,
         "priority": "High",
         "matched_keywords": [
-          "Cihat Yaycı",
-          "Cihat Yaycı"
+          "Yunanistan",
+          "F-35",
+          "F-35"
         ],
-        "content_type": "analyst"
-      },
-      {
-        "external_id": "62fe06fa4ff2ff8f0e92b532",
-        "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Cihat Yaycı — Cihat Yaycı’dan kiliselerin yeniden inşasına tepki: “Türkiye’nin hoşgörüsü, egemenlik haklarından taviz vermek değildir” - Yeni Akit Gazetesi",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZXFYSmZmamJUY0lvdmtOVjF2cEM2c0xlRDQyVkZNM1dCSkd0VkYxc0Q4Z180WFk3bTBzU2JtWXp5ZElZSnlwLW42dGRsVzQ3ZUM5VXFFVHVZQWNydnBSMW85clozNkNLdzBJY1hicF9LUDJpdUdNbU5wMENLNVY2ZnVLWTNnUXNBQU5NZmk5dVJHaWVXNk85YkdMOGsxc1k4LWJsSHdPbTNfYTVXTHFISWFsUkJkSlczZWJiZXo1YUFtNWFGNUFYX0RDZHBBYWhLOVRPMXhxeFBqcEpJMVpQbGF2ZDJhTHRTZ1NLUm91dmU1S2vSAe8BQVVfeXFMUG50Z2dBc25UaXZYeDR6Qk9ZSlZEbTJyVjhqcnlRVlFreVByX1RyYkJaZHVrcnhrckJUbW5raXVMUEtOWEc4bjBlczBUeWJObGxQN2g1eWVicXFMZ3ZtT3hCOXRBMEFFOGFFeFI0d2l3aWNOcjZMQVA5Q21zeEZia0VnSlprcWxfaFN3Um9CWDctRVBxdnlqajdLWVNCbWlYX242Zk5JQy1QWFJDU1ZsMUJlNnFLM1QwZGYxdjJJWjFQS1VOWWtOU1FYRTAzUGNzUnR1RG9OMUZXclZOdEZTampxLTYzdzFPazN3ZVNEZ2M?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Fri, 18 Dec 2026 15:42:43 GMT",
-        "base_score": 75,
-        "candidate_score": 85,
-        "priority": "High",
-        "matched_keywords": [
-          "Cihat Yaycı",
-          "Cihat Yaycı"
-        ],
-        "content_type": "analyst"
+        "content_type": "turkey_greece"
       },
       {
         "external_id": "906baed65b9d289a94dd19fd",
@@ -381,6 +385,22 @@
           "ada"
         ],
         "content_type": "news"
+      },
+      {
+        "external_id": "a3cb4aee07b019b71a09a628",
+        "mode": "geopolitico",
+        "title": "[ANALYST WATCH] Cihat Yaycı — Cihat Yaycı’dan İstanbul için Vatikan uyarısı! Mesele sadece bir kilise değil - İstiklal Gazetesi",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUZBUEVUcjdncWpxMXczNVZ0NnNGQkJQYzk1Z2VxQnQ3amxxUUI4dXhWRlpDS2pBWEM0dWpjNGNKYWJNTWVzQUJOMEFwcF9LdlprMmNlazVsNUNXam9zeUlrb2JobXo4eU5QYkJESFExRlNpcXF6ZVlPYW1vNlpHbFNieTJfZ3RwR2hRM1J1VndUUG1WMS1GUU94UzZTX2NtUHh1XzNCeGR5a19INTBrSnJrZm5mYzlINkHSAb8BQVVfeXFMTmt6R3Bma0hmYkprZjZHTXV6cW9LRHpoVGpwODh2OFp0OEdtdFB4ZldPMWZHY1I4TUpoeWlERnNSVzJhSUhhUThWaXpNc0JvalEtb2Utb3JnRC13eXZHemhoblZfaG9GWEJtNDhENlRGVl9lMkljQlpOanZFN1hBYjFsWk9BT0FHZWZZX3JrZTA5VnRPY3NYVFBZdWpmQ2RDUDFwNXkxU3RqM1NTQ0JLblhrMHBhNHgtTGNpdkpuUWs?oc=5",
+        "source": "Analysts Watch · Turkey",
+        "published": "Fri, 18 Dec 2026 17:11:11 GMT",
+        "base_score": 75,
+        "candidate_score": 81,
+        "priority": "High",
+        "matched_keywords": [
+          "Cihat Yaycı",
+          "Cihat Yaycı"
+        ],
+        "content_type": "analyst"
       }
     ],
     "pontos_voice": [
@@ -419,21 +439,19 @@
         "content_type": "news"
       },
       {
-        "external_id": "cf3fb641aabfbcce15a50565",
+        "external_id": "a3bee7d487a67a821c44dd56",
         "mode": "pontos_voice",
-        "title": "The Voice: Ο γιος του Στέλιου Χαλκίδη εντυπωσίασε με την ποντιακή λύρα – Η ιστορία της Παπαρίζου με τους Πόντιους - pontosnews.gr",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWVIQWxHS3B3OGhUTzM0Q0hYbktpM1N5bHlpZnBHTkZiUElTLXFKajNBWFdkaDhWLVhwMm9UMW80clRrZ3RPU1N2b2hCUVJhT3lGUVdDMHdnUy1VbkhFYUVEaDlBUVh5emlBMlp0dXFMbjQ0MHZMaklUNEh0NXg0amR6ZjlCLVhhVnY2SDJoVERZcUdqdklqT2Z3QzN1Zw?oc=5",
+        "title": "Σέρρες: Η Αυστριακή που ερωτεύτηκε την ποντιακή παράδοση και έδωσε νέα πνοή σε ένα χωριό - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzNxSkVhbktXT0hXZjhLX2tTQnZEbUM5LV9rZ0hWckJfUUY4dm5LUXlDTXhZTUE3TVRUbGVPT0xYdE5HS0pOalZ1U0huLUFBc1lUR3RwNVQ4N21CeHNEZ09ROEtGRExjaEtTeVIxWmI2aDJCMFJzSkxaYmZHX3hrT0E5MnhpOXlXTjF4SndQOGVxU1FUNG5hMndGZkY?oc=5",
         "source": "Greek Press Pontic Watch",
-        "published": "Thu, 17 Dec 2026 20:45:55 GMT",
-        "base_score": 100,
-        "candidate_score": 103,
-        "priority": "URGENT",
+        "published": "Fri, 18 Dec 2026 13:07:46 GMT",
+        "base_score": 78,
+        "candidate_score": 84,
+        "priority": "High",
         "matched_keywords": [
           "Pontos",
           "ποντιακή",
-          "ποντιακή λύρα",
-          "λύρα",
-          "ιστορία"
+          "παράδοση"
         ],
         "content_type": "news"
       },
@@ -461,7 +479,7 @@
         "source": "61Saat Trabzon",
         "published": "Sat, 19 Dec 2026 00:00:00 +0300",
         "base_score": 53,
-        "candidate_score": 68,
+        "candidate_score": 63,
         "priority": "Normal",
         "matched_keywords": [
           "Trabzon",
@@ -479,7 +497,7 @@
         "source": "Haber61 Trabzon",
         "published": "Fri, 18 Dec 2026 17:46:12 GMT",
         "base_score": 53,
-        "candidate_score": 63,
+        "candidate_score": 59,
         "priority": "Normal",
         "matched_keywords": [
           "Trabzon",
@@ -520,7 +538,7 @@
       "source": "TransferFeed Greek Super League",
       "published": "Fri, 18 Dec 2026 18:13:17 GMT",
       "base_score": 58,
-      "candidate_score": 88,
+      "candidate_score": 84,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -529,8 +547,8 @@
       "content_type": "news",
       "editorial_type": "Transfer Report",
       "team": "AEK",
-      "readiness": "READY",
-      "needs_second_source": false
+      "readiness": "VERIFY",
+      "needs_second_source": true
     },
     {
       "external_id": "ad5bd08a5cb79c51223ec174",
@@ -540,7 +558,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Fri, 18 Dec 2026 16:19:38 GMT",
       "base_score": 56,
-      "candidate_score": 86,
+      "candidate_score": 82,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
@@ -548,26 +566,6 @@
       ],
       "content_type": "news",
       "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "b8d1ef09d16c285408f0bad3",
-      "mode": "sportdog",
-      "title": "Draw at Panathinaikos enough for Brighton to scrape through to Conference League last 16 - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd3B0Y2h4bFIwX25KWE1JRF8yZG9SRndxeUsxTkFjVjd1YmJoU01zYklRQWdnS1Z3LUU1dFJSTTd3TGtrdHUxcFJJN1BXUEVlbHo5MUcyR25MMmtEUzY4Q3N1Q1FPcFhYLVNkVUp4LVBWWFVrbi1nZ1prM09DczR3cGdSc0hudnMwRjlCZkhoTUkzZ1B0UFdMREdaUjYxbXJOYXlTV3VkaURRMGZ4QVFqblhmUi1OM05LbTVPT0UwZlJYM0RGRGlFR29HNk85Uy1IZHlJbHFFNzR1YzZtWFE?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Thu, 17 Dec 2026 23:00:00 GMT",
-      "base_score": 50,
-      "candidate_score": 61,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos",
-        "Conference League"
-      ],
-      "content_type": "news",
-      "editorial_type": "Match / Analysis",
       "team": "Panathinaikos",
       "readiness": "VERIFY",
       "needs_second_source": true
@@ -593,18 +591,56 @@
       "needs_second_source": true
     },
     {
-      "external_id": "76d5bd806fc9508aa605c9cc",
+      "external_id": "7190e24a05f5f9bcd97cec39",
       "mode": "sportdog",
-      "title": "Panathinaikos vs Brighton Live Stream: How to Watch UEFA Conference League (Dec. 17, 2026) - Fubo",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX1JUaVBVTXo1TE91bVNyQkduNFM0a2JCeDktOFg1eHJMckxSSlJ1YVdYXzRVRXlQOWc3LXJHLWtURzgtUUphZWM1SFNUSWRhRWFpVE9WcmlKVWx5Qk5nQWdsbFZrcEFNNWh0emFSOHFFS0ZtTHVBLU1SN3dWU0ZrLVlOeU9yZVU2alB0QnQybTRHY3VuaW5JeFR5WnVCRjJjckpIQ3p0QjNla09KY1NpaFNieVFOX2ZPV2c?oc=5",
+      "title": "Partizan Complains to EuroLeague Over Olympiacos Officiating - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUlDSVVCZXZqU3ByYzFTWjZlQmdPM1JESHJIdzNCWktGY3FDWHY5eW9FS1V3bjBkLUd1R29aUGhwX2Y3ODF0RXkyVUQ5YW4xbE90TG84UnRJZkl5RHpVelMySm9jbG96XzMwZVNTMFFzbEw2cEFiekJUVUU0UWgyVWRubXowUzlHZWxrcDdjWTBvbktyTjZKa2RhbnVJb09FWXZ4UU5FejFzVkx1eTNsYWpVZHZhT3dW?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Sat, 19 Dec 2026 01:27:53 GMT",
+      "base_score": 31,
+      "candidate_score": 54,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Olympiacos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Olympiacos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "053b06191d199482064c1663",
+      "mode": "sportdog",
+      "title": "Panathinaikos 1-1 Brighton (18 Dec, 2026) Team Stats - ESPN India",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EY3Z6R3JUSktwbDlTSGFxa3JxR1F4N3VEVEhTck5hS1BtTUNTbDk5V3JXWEVjYUdXUVcyMjFSaU4xSUpZM2hsRi1YYkFBTmd4QjFfMVhNc2phNU5GREMzQXRGYlRUb2tGbGc?oc=5",
       "source": "Panathinaikos Rumour Watch",
-      "published": "Thu, 17 Dec 2026 15:43:31 GMT",
-      "base_score": 50,
-      "candidate_score": 58,
+      "published": "Fri, 18 Dec 2026 23:25:28 GMT",
+      "base_score": 31,
+      "candidate_score": 54,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Panathinaikos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Panathinaikos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "67eec6fd90d4df6c8befdbd7",
+      "mode": "sportdog",
+      "title": "Ex-PGMOL chief reveals how Premier League refs would have responded to Brighton 'winner' vs Panathinaikos - Football Insider",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObkROWlBIZlp0V2lDd2g0OGlONVVRcVM0WFhZNFB0YThzaWtUYzg0N3NMTHY0VGFnUEJ5YlI2dGtCUFNHSzJnREhLNWhUWTg4ZDhMZW5WRGdHQ2gyWG5ZWjB4eWFzVjI1clJiTkVheE1uTy1NeV91QThWY1I5YjBGMEw4Tk5WRXZMN3BFc2k5SWZ4eENEc0hBWEd4S1VIWmtjbkIyMDVrWUhDeVRycVZoSXdrWkF6bjdnMGdVcGlQSUpSNmpSODFNM25oWFIwaFBOcjFvVk1qbU5DREF1UlNoZDF0ZWdrX0tBS29Odmx3LTM?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Fri, 18 Dec 2026 07:54:39 GMT",
+      "base_score": 41,
+      "candidate_score": 52,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos",
-        "Conference League"
+        "football"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
@@ -620,7 +656,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Fri, 18 Dec 2026 17:21:02 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "Olympiacos"
@@ -639,7 +675,7 @@
       "source": "PAOK Rumour Watch",
       "published": "Fri, 18 Dec 2026 15:39:57 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "PAOK"
@@ -677,7 +713,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Fri, 18 Dec 2026 07:57:55 GMT",
       "base_score": 31,
-      "candidate_score": 45,
+      "candidate_score": 42,
       "priority": "Normal",
       "matched_keywords": [
         "Olympiacos"
@@ -745,6 +781,24 @@
       "content_type": "turkey_greece"
     },
     {
+      "external_id": "b1820feeabcf3d122a4d8603",
+      "mode": "geopolitico",
+      "title": "İsrail ve Yunanistan Donanmaları Doğu Akdeniz Bölgesinde Ortak Askeri Tatbikat Düzenlemektedir - habermetraj.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3lfUTIzZEVuS05HVGxBbHI4M2FCSGxxNUJmZkdzM3FYanlzUkZ6dzMyMEVjaFNKcHIwbWphSnptbGdRcEM2X3dSLWZQZjN6V20xQWgyS2FPaG9MYVlrblFMaVB0Qk1FdDdwbnJQanZFemw2eTZsaEVsLTlrWHQ3ckIzLWE5V0xVRHB5N2xFY1RWYnF2eFktRXVXU3BnVlo3SV9yRUR2MllmNllhLVZvc3pOb2JkWWo2S3EwYlNCWDhjbXdrYVozUk5sQkhlb3Q3?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Fri, 18 Dec 2026 09:00:50 GMT",
+      "base_score": 100,
+      "candidate_score": 106,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Yunanistan",
+        "Doğu Akdeniz",
+        "askeri",
+        "tatbikat"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
       "external_id": "edb82bc7f599e27902593cb0",
       "mode": "geopolitico",
       "title": "Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back - The Times of India",
@@ -763,23 +817,6 @@
       "content_type": "news"
     },
     {
-      "external_id": "80658b7fcef44004a83d8c90",
-      "mode": "geopolitico",
-      "title": "Mitsotakis, Eisenkot agree to strengthen Greece-Israel strategic ties - eKathimerini.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVptTXhGTXZkdmxiWjVBWGtQd2pOUm9wWmU5Wm9IMkhRZkl1aGx1cmpEVTcwaVdxekxXVU53TF9nUHlXeXF0YTR0eE02TmprYzdSRnBOOUMyZVc2c1JrbnVNXzcwOC04aURTRGZGczlTX093Y0RxcFNPdExVb2ppaFNZYlU4bjc3RVppc3kxX2NRSWlxeDhHVFk5dlpwZldCQ0xrZjMwWnFqLXJ4OXRBQzhVLVhMeGRMZkN2WFZOOHR5SlczLWdrVnBn?oc=5",
-      "source": "Greece Israel Strategic Watch",
-      "published": "Thu, 17 Dec 2026 19:15:19 GMT",
-      "base_score": 90,
-      "candidate_score": 93,
-      "priority": "High",
-      "matched_keywords": [
-        "Greece",
-        "Israel",
-        "Mitsotakis"
-      ],
-      "content_type": "news"
-    },
-    {
       "external_id": "df2ebba59587db783f31810b",
       "mode": "geopolitico",
       "title": "Greek PM Mitsotakis Sees India-EU Trade Deal Expanding Greek Agricultural Exports - CEOWORLD magazine",
@@ -787,7 +824,7 @@
       "source": "Greece India Strategic Watch",
       "published": "Fri, 18 Dec 2026 07:28:23 GMT",
       "base_score": 86,
-      "candidate_score": 92,
+      "candidate_score": 89,
       "priority": "High",
       "matched_keywords": [
         "India",
@@ -816,36 +853,21 @@
       "content_type": "news"
     },
     {
-      "external_id": "a3cb4aee07b019b71a09a628",
+      "external_id": "6d5360cec8d8f7557c07ae17",
       "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Cihat Yaycı — Cihat Yaycı’dan İstanbul için Vatikan uyarısı! Mesele sadece bir kilise değil - İstiklal Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUZBUEVUcjdncWpxMXczNVZ0NnNGQkJQYzk1Z2VxQnQ3amxxUUI4dXhWRlpDS2pBWEM0dWpjNGNKYWJNTWVzQUJOMEFwcF9LdlprMmNlazVsNUNXam9zeUlrb2JobXo4eU5QYkJESFExRlNpcXF6ZVlPYW1vNlpHbFNieTJfZ3RwR2hRM1J1VndUUG1WMS1GUU94UzZTX2NtUHh1XzNCeGR5a19INTBrSnJrZm5mYzlINkHSAb8BQVVfeXFMTmt6R3Bma0hmYkprZjZHTXV6cW9LRHpoVGpwODh2OFp0OEdtdFB4ZldPMWZHY1I4TUpoeWlERnNSVzJhSUhhUThWaXpNc0JvalEtb2Utb3JnRC13eXZHemhoblZfaG9GWEJtNDhENlRGVl9lMkljQlpOanZFN1hBYjFsWk9BT0FHZWZZX3JrZTA5VnRPY3NYVFBZdWpmQ2RDUDFwNXkxU3RqM1NTQ0JLblhrMHBhNHgtTGNpdkpuUWs?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Fri, 18 Dec 2026 17:11:11 GMT",
-      "base_score": 75,
-      "candidate_score": 85,
+      "title": "Türkiye'nin F-35 planı Yunanistan ve İsrail'de endişe yarattı - Haberhergün",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRDJyU0tBRS1TS3QtN25MdURqOEtmdUlHUWlqTXVCS2FRZzdwYjZhWjhtTVRzZ0E3NjdzQmQxSjdLcXh5YVFpcEZpQWdQa04zc2x0bGNNYTNoV0tRRmRRSW9oMGFOODFiR3hHM3R1S3dwaFRjZE5lWHBCUE1Tb1RRMF9jZng4YzN1VE5ZSktFeTlGNHA1XzRCS2E2U1lXcVpROU8wMA?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Sat, 19 Dec 2026 00:47:00 GMT",
+      "base_score": 71,
+      "candidate_score": 86,
       "priority": "High",
       "matched_keywords": [
-        "Cihat Yaycı",
-        "Cihat Yaycı"
+        "Yunanistan",
+        "F-35",
+        "F-35"
       ],
-      "content_type": "analyst"
-    },
-    {
-      "external_id": "62fe06fa4ff2ff8f0e92b532",
-      "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Cihat Yaycı — Cihat Yaycı’dan kiliselerin yeniden inşasına tepki: “Türkiye’nin hoşgörüsü, egemenlik haklarından taviz vermek değildir” - Yeni Akit Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZXFYSmZmamJUY0lvdmtOVjF2cEM2c0xlRDQyVkZNM1dCSkd0VkYxc0Q4Z180WFk3bTBzU2JtWXp5ZElZSnlwLW42dGRsVzQ3ZUM5VXFFVHVZQWNydnBSMW85clozNkNLdzBJY1hicF9LUDJpdUdNbU5wMENLNVY2ZnVLWTNnUXNBQU5NZmk5dVJHaWVXNk85YkdMOGsxc1k4LWJsSHdPbTNfYTVXTHFISWFsUkJkSlczZWJiZXo1YUFtNWFGNUFYX0RDZHBBYWhLOVRPMXhxeFBqcEpJMVpQbGF2ZDJhTHRTZ1NLUm91dmU1S2vSAe8BQVVfeXFMUG50Z2dBc25UaXZYeDR6Qk9ZSlZEbTJyVjhqcnlRVlFreVByX1RyYkJaZHVrcnhrckJUbW5raXVMUEtOWEc4bjBlczBUeWJObGxQN2g1eWVicXFMZ3ZtT3hCOXRBMEFFOGFFeFI0d2l3aWNOcjZMQVA5Q21zeEZia0VnSlprcWxfaFN3Um9CWDctRVBxdnlqajdLWVNCbWlYX242Zk5JQy1QWFJDU1ZsMUJlNnFLM1QwZGYxdjJJWjFQS1VOWWtOU1FYRTAzUGNzUnR1RG9OMUZXclZOdEZTampxLTYzdzFPazN3ZVNEZ2M?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Fri, 18 Dec 2026 15:42:43 GMT",
-      "base_score": 75,
-      "candidate_score": 85,
-      "priority": "High",
-      "matched_keywords": [
-        "Cihat Yaycı",
-        "Cihat Yaycı"
-      ],
-      "content_type": "analyst"
+      "content_type": "turkey_greece"
     },
     {
       "external_id": "906baed65b9d289a94dd19fd",
@@ -864,6 +886,22 @@
         "ada"
       ],
       "content_type": "news"
+    },
+    {
+      "external_id": "a3cb4aee07b019b71a09a628",
+      "mode": "geopolitico",
+      "title": "[ANALYST WATCH] Cihat Yaycı — Cihat Yaycı’dan İstanbul için Vatikan uyarısı! Mesele sadece bir kilise değil - İstiklal Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUZBUEVUcjdncWpxMXczNVZ0NnNGQkJQYzk1Z2VxQnQ3amxxUUI4dXhWRlpDS2pBWEM0dWpjNGNKYWJNTWVzQUJOMEFwcF9LdlprMmNlazVsNUNXam9zeUlrb2JobXo4eU5QYkJESFExRlNpcXF6ZVlPYW1vNlpHbFNieTJfZ3RwR2hRM1J1VndUUG1WMS1GUU94UzZTX2NtUHh1XzNCeGR5a19INTBrSnJrZm5mYzlINkHSAb8BQVVfeXFMTmt6R3Bma0hmYkprZjZHTXV6cW9LRHpoVGpwODh2OFp0OEdtdFB4ZldPMWZHY1I4TUpoeWlERnNSVzJhSUhhUThWaXpNc0JvalEtb2Utb3JnRC13eXZHemhoblZfaG9GWEJtNDhENlRGVl9lMkljQlpOanZFN1hBYjFsWk9BT0FHZWZZX3JrZTA5VnRPY3NYVFBZdWpmQ2RDUDFwNXkxU3RqM1NTQ0JLblhrMHBhNHgtTGNpdkpuUWs?oc=5",
+      "source": "Analysts Watch · Turkey",
+      "published": "Fri, 18 Dec 2026 17:11:11 GMT",
+      "base_score": 75,
+      "candidate_score": 81,
+      "priority": "High",
+      "matched_keywords": [
+        "Cihat Yaycı",
+        "Cihat Yaycı"
+      ],
+      "content_type": "analyst"
     },
     {
       "external_id": "896e6d49ace8d9759a6b8204",
@@ -900,21 +938,19 @@
       "content_type": "news"
     },
     {
-      "external_id": "cf3fb641aabfbcce15a50565",
+      "external_id": "a3bee7d487a67a821c44dd56",
       "mode": "pontos_voice",
-      "title": "The Voice: Ο γιος του Στέλιου Χαλκίδη εντυπωσίασε με την ποντιακή λύρα – Η ιστορία της Παπαρίζου με τους Πόντιους - pontosnews.gr",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWVIQWxHS3B3OGhUTzM0Q0hYbktpM1N5bHlpZnBHTkZiUElTLXFKajNBWFdkaDhWLVhwMm9UMW80clRrZ3RPU1N2b2hCUVJhT3lGUVdDMHdnUy1VbkhFYUVEaDlBUVh5emlBMlp0dXFMbjQ0MHZMaklUNEh0NXg0amR6ZjlCLVhhVnY2SDJoVERZcUdqdklqT2Z3QzN1Zw?oc=5",
+      "title": "Σέρρες: Η Αυστριακή που ερωτεύτηκε την ποντιακή παράδοση και έδωσε νέα πνοή σε ένα χωριό - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzNxSkVhbktXT0hXZjhLX2tTQnZEbUM5LV9rZ0hWckJfUUY4dm5LUXlDTXhZTUE3TVRUbGVPT0xYdE5HS0pOalZ1U0huLUFBc1lUR3RwNVQ4N21CeHNEZ09ROEtGRExjaEtTeVIxWmI2aDJCMFJzSkxaYmZHX3hrT0E5MnhpOXlXTjF4SndQOGVxU1FUNG5hMndGZkY?oc=5",
       "source": "Greek Press Pontic Watch",
-      "published": "Thu, 17 Dec 2026 20:45:55 GMT",
-      "base_score": 100,
-      "candidate_score": 103,
-      "priority": "URGENT",
+      "published": "Fri, 18 Dec 2026 13:07:46 GMT",
+      "base_score": 78,
+      "candidate_score": 84,
+      "priority": "High",
       "matched_keywords": [
         "Pontos",
         "ποντιακή",
-        "ποντιακή λύρα",
-        "λύρα",
-        "ιστορία"
+        "παράδοση"
       ],
       "content_type": "news"
     },
@@ -942,7 +978,7 @@
       "source": "61Saat Trabzon",
       "published": "Sat, 19 Dec 2026 00:00:00 +0300",
       "base_score": 53,
-      "candidate_score": 68,
+      "candidate_score": 63,
       "priority": "Normal",
       "matched_keywords": [
         "Trabzon",
@@ -960,7 +996,7 @@
       "source": "Haber61 Trabzon",
       "published": "Fri, 18 Dec 2026 17:46:12 GMT",
       "base_score": 53,
-      "candidate_score": 63,
+      "candidate_score": 59,
       "priority": "Normal",
       "matched_keywords": [
         "Trabzon",
