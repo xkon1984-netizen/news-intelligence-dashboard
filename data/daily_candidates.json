@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T01:44:34.810813+00:00",
+  "generated_at": "2026-12-23T07:57:42.490973+00:00",
   "counts": {
-    "sportdog": 13,
+    "sportdog": 12,
     "geopolitico": 8,
     "pontos_voice": 6
   },
@@ -36,7 +36,7 @@
         "source": "AEK Rumour Watch",
         "published": "Mon, 21 Dec 2026 21:25:11 GMT",
         "base_score": 70,
-        "candidate_score": 89,
+        "candidate_score": 86,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -57,7 +57,7 @@
         "source": "TransferFeed Greek Super League",
         "published": "Tue, 22 Dec 2026 22:05:10 GMT",
         "base_score": 58,
-        "candidate_score": 88,
+        "candidate_score": 84,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
@@ -66,8 +66,8 @@
         "content_type": "news",
         "editorial_type": "Transfer Report",
         "team": "Panathinaikos",
-        "readiness": "READY",
-        "needs_second_source": false
+        "readiness": "VERIFY",
+        "needs_second_source": true
       },
       {
         "external_id": "1e59893d33940a8a05798bec",
@@ -97,7 +97,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Tue, 22 Dec 2026 13:21:33 GMT",
         "base_score": 56,
-        "candidate_score": 82,
+        "candidate_score": 79,
         "priority": "High",
         "matched_keywords": [
           "Olympiacos",
@@ -117,7 +117,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Tue, 22 Dec 2026 09:42:53 GMT",
         "base_score": 56,
-        "candidate_score": 82,
+        "candidate_score": 79,
         "priority": "High",
         "matched_keywords": [
           "Olympiacos",
@@ -137,7 +137,7 @@
         "source": "TransferFeed Greek Super League",
         "published": "Mon, 21 Dec 2026 20:27:41 GMT",
         "base_score": 58,
-        "candidate_score": 81,
+        "candidate_score": 78,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -150,26 +150,6 @@
         "needs_second_source": true
       },
       {
-        "external_id": "271f4a63f901ad4687f59299",
-        "mode": "sportdog",
-        "title": "Prediction: Olympiacos vs AEK Athens - Soccer News",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44b3BsTU92UUR0S3pTX1VwTTVRVFR1UVowaWJEa1VrNVZaM0NieDBQUXBVNjRnYzlLQzMyQ1lNdXI0ZGVNWXFqSldHdGVYMHhzbHVnam5Td001UWV6bHI3bjk0Rmxzc3Nxc3hfOUNWYmNrQ0ZHbDJ1ekpn?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Mon, 21 Dec 2026 19:57:02 GMT",
-        "base_score": 62,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "Olympiacos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "AEK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
         "external_id": "8ec0bc524099a2f2b5abc9ba",
         "mode": "sportdog",
         "title": "Alexandros Paschalakis Seeks 18-Month Deal Amid Olympiacos Return Links - roundtable.io",
@@ -177,7 +157,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Tue, 22 Dec 2026 09:27:10 GMT",
         "base_score": 56,
-        "candidate_score": 80,
+        "candidate_score": 77,
         "priority": "High",
         "matched_keywords": [
           "Olympiacos",
@@ -209,6 +189,25 @@
         "needs_second_source": true
       },
       {
+        "external_id": "79448695f734644fd4eaa860",
+        "mode": "sportdog",
+        "title": "Mexicans Abroad: 'Hormiga' González Sets the Record Straight on Chivas Comeback After Olympiacos Stint - Al Bat",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORnRuM2VKdFk5MDBIUHZlSlhacjAwVHBvd094YXVvUURydkl2blZkNS01RFZ6MnVKNFBpZ2hPREpvZ1J6V2xWWndSWFpUeFNWZktJVlA4NzVCcWwweXFmN0RONlhaNFhwd2d1Yjdwb2dZU3g1M2E4LTlZcGttNXZuY2JIT1A2MVY5SzhqNkpqdmZqczFSczE4UjRrSjlOdGV6LXItZzdvd2JwS3hDU0lSUFJVTnpMMl9EXzh5UVZoYVRzTk5ZM0Y4dDF3Uy01eGNodWpNcXk2UFhZUGlpUXR3TFp30gHnAUFVX3lxTFBmQ01MLW50elc1aC0zcjBkYVltRGNKSHZRY2Vodm5QdlBnY3RVNFJuRThZbTYwLXFES0tlNVdNYjRCdW4ybTdrQkVSaENfMWtCQkhralpNUjluUVBucHR5UHg0aEtwZ3dRdTh0Q0laVkJ5ZmxBY3loWHVEOU1iNHJNTm9PSXNfcW5wc2FpNEk5M3U0VzRWa00yZjhDOWc1dW1EQ2JtWWtldEVZRFUtdjBDaGxsWXUydm04ZDZmcVpBN0FPcmFFVUlyUi1QcGVzNVJzdkZmM2pMNV9hRkgyZXpQRk14MWkxcw?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Wed, 23 Dec 2026 03:31:53 GMT",
+        "base_score": 31,
+        "candidate_score": 49,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Olympiacos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Olympiacos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
         "external_id": "76f5c3bd3cc3ca93de21a131",
         "mode": "sportdog",
         "title": "Ulm - PAOK - Flashscore.com",
@@ -235,25 +234,6 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Tue, 22 Dec 2026 08:03:07 GMT",
         "base_score": 31,
-        "candidate_score": 45,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "63bf0d092e3a9c276c1f4d4d",
-        "mode": "sportdog",
-        "title": "Panathinaikos vs Bayern Tickets for the EuroLeague at Telekom Center Athens - KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3VfRVZVcHFvN3YwNGFxand2bGdfenk1R2FVS2Nmd3VRWl91LVYxQjYyVmhNNmVjZ2JIZnhjRnZ5b2k4TkhYSlVyWnJyNGMwZVBuY3lxOXdsU1BVQ0hCYldTSmdkRG1KN0xjNjZDNllfQVR5NzN6X2lVaXl6Rmhlb09IdVpDdjRxMzdXMWl4MUxRZWRyZWc?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Mon, 21 Dec 2026 21:00:44 GMT",
-        "base_score": 31,
         "candidate_score": 42,
         "priority": "Normal",
         "matched_keywords": [
@@ -268,6 +248,24 @@
     ],
     "geopolitico": [
       {
+        "external_id": "cbe76e2a4b86732dfa7d99f2",
+        "mode": "geopolitico",
+        "title": "Taliban Will Face Consequences Over Alleged Support for Terrorism, Says Pakistan Army - Afghanistan International",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NSlowN2pfVnB2Zzh5Yk4yVTlHM0N2azhaeWlFZXBLdlZUdk9NQTdCeGRyb19MOENGQTgzRzF1UmlOUWYwQVNUdzRnT3BLLUE?oc=5",
+        "source": "Pakistan Security Watch",
+        "published": "Tue, 22 Dec 2026 14:25:12 GMT",
+        "base_score": 99,
+        "candidate_score": 105,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Pakistan",
+          "Ege",
+          "Pakistan Army",
+          "terrorism"
+        ],
+        "content_type": "news"
+      },
+      {
         "external_id": "09054cd640e9c66c8cf853f8",
         "mode": "geopolitico",
         "title": "İsrail'den Yunanistan ve Güney Kıbrıs'a Türkiye mesajı: İttifak çağrısı yaptı - Avaz Türk",
@@ -275,7 +273,7 @@
         "source": "Turkey Greece Breaking Watch",
         "published": "Tue, 22 Dec 2026 09:46:00 GMT",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Yunanistan",
@@ -292,7 +290,7 @@
         "source": "Greece Israel Strategic Watch",
         "published": "Tue, 22 Dec 2026 09:30:14 GMT",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Israel",
@@ -313,7 +311,7 @@
         "source": "Turkey Greece Breaking Watch",
         "published": "Tue, 22 Dec 2026 08:16:00 GMT",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Yunanistan",
@@ -322,24 +320,6 @@
           "Güney Kıbrıs"
         ],
         "content_type": "turkey_greece"
-      },
-      {
-        "external_id": "cbe76e2a4b86732dfa7d99f2",
-        "mode": "geopolitico",
-        "title": "Taliban Will Face Consequences Over Alleged Support for Terrorism, Says Pakistan Army - Afghanistan International",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NSlowN2pfVnB2Zzh5Yk4yVTlHM0N2azhaeWlFZXBLdlZUdk9NQTdCeGRyb19MOENGQTgzRzF1UmlOUWYwQVNUdzRnT3BLLUE?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Tue, 22 Dec 2026 14:25:12 GMT",
-        "base_score": 99,
-        "candidate_score": 105,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Pakistan",
-          "Ege",
-          "Pakistan Army",
-          "terrorism"
-        ],
-        "content_type": "news"
       },
       {
         "external_id": "751ae7c6e7ba4adcfcb96bf9",
@@ -381,37 +361,38 @@
         "content_type": "news"
       },
       {
-        "external_id": "411eee4fd41b9c44fd12c366",
+        "external_id": "cd02304a016695db5d7221bc",
         "mode": "geopolitico",
-        "title": "İsrail Dışişleri Bakanı Lapid, Yunanistan ve Güney Kıbrıs ile ittifak çağrısı yaptı - Haber TR",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTI2ZEp0R1lHa1FqSzhOX2tnelp5aDBjVnA3MlFOdWFGU2Y1REl5ZmhJWTdmb1FYSEZjbHRSSjFqQ3NWcEljaTYtdHpLaGtLNC0wNHA3Q1BfeG9VQ1FYU2l6Y0Etd3Z5ZnRkdkxkeVlYTmdWRWltWWwtWkEwR1p6blJQM0xTZHhDUGhRSDlDdGNsa1NDMGRQamF1cUN0MndhZWpibE9n?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Tue, 22 Dec 2026 06:42:44 GMT",
-        "base_score": 100,
-        "candidate_score": 103,
+        "title": "China’s CPEC infrastructure serves mineral extraction, not Baloch people: Pakistani Scholar Dr Pervez Hoodbhoy - Organiser",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdEYzT0JBWk9hTXNlOVNyRW5XU2NHdHJvcmNYVHJ3SUtrdGJyWkJtZmNIVUd0RFB1NlVpOFZGQ2ZaZF9oOF9MUXNhZmZGZWNFSmdfVmVlVHEyZ0xmbk5FMks0ZTZMVEZ3ZlpQcDctUHJ3WVZVZmZGVW5KM0FhTXVRclVSbkdrc0pfVVFSYlpNZ0dPcWI3X2xvX25hdWQ2eXozSk8tRXdocHBjS21EX09rZGpjTDRhTG1UYW02N2VoZ3Qzcmd6UERBZWh6SlA2TWZhY2tUZm9uSG5ubXFnQlJsWkRJdVNyWU9XOTFudlI1aHlVZFlX0gH6AUFVX3lxTE9rdXNCcGxSa3hSOHBYQmxuNk53a184TmZUZzdybEltVVRCOHNqbTJEMW1aako2Tkdsay1BWGRuTV9ReHNGRjVwMV96YXlVTEpVMDFBd2ZlRnVUd3pOY1RQTW5RaHVKdjI5TzdWNldiQ3RJVGVuV0MzUV90TmVhVnJ5M0NKNkc3dElwTThBdGVJVWJsem1Wd2lwVDJTQWY1V1NlcFZOMmVQSjhuMEE3NU1hZHYyOUtzeWxNdGFkREZULTQxZG5rNDQ2X2FoTVNoNXJxMUNwakNsZkxTWGNzQ0FzUms5d1N4MVZJV2pOMl93SzM2YTh6anZ2dWc?oc=5",
+        "source": "Pakistan Security Watch",
+        "published": "Wed, 23 Dec 2026 03:06:11 GMT",
+        "base_score": 88,
+        "candidate_score": 98,
         "priority": "URGENT",
         "matched_keywords": [
-          "Yunanistan",
-          "Kıbrıs",
-          "Güney Kıbrıs"
+          "Pakistan",
+          "Pakistani",
+          "China",
+          "infrastructure"
         ],
-        "content_type": "turkey_greece"
+        "content_type": "news"
       },
       {
-        "external_id": "81e864ecb35bc5aa8e33f9d3",
+        "external_id": "07264c9e78ca3aa1b1fa5787",
         "mode": "geopolitico",
-        "title": "Congress Backs a Role for Greece and Cyprus in Trade Route From India to Europe - Pappas Post",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb3F6U2NSVGYzNDRaWXFJa0pkYzBiZmUtNGdRVE1STXNZdFdPUDV6ZE15OWkyaWVzb0c5RFRrUlhabjlpUnVET19rajhGc2h3QlFlelN6bThEb1NOdC11X1RyQk1vRXMtTWI0Z3I1MGItbUwtSzJ2VmxQdUVXckN5RlVlOW9NYllmN0kzT25GcFhQYkkzSHJMNEhKZTdyWldCZkQ2d1h3?oc=5",
-        "source": "Greece India Strategic Watch",
-        "published": "Mon, 21 Dec 2026 21:53:49 GMT",
-        "base_score": 100,
-        "candidate_score": 103,
-        "priority": "URGENT",
+        "title": "MEA rejects Pakistan's allegations on links to Balochistan mine attack, asks Islamabad to introspect - The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGNLaGVFbDJXbjFJLVY2UkdoY1YyUDNZYlplS1R3VHh6OEFVTmhnVnRhbVRWbEYtY2pIWnZNeGI0SlVJYXdKX0dSUUotSjZYVm14ajdoZ2MwZldaZ0RINWhVM3JJcVRZZ01PeHF5cW9kX0RQQzVJZzJlNGdMd1FpOVAzb2tram42NXVoVV9JTDhVSVhMZTc3VC12QlNMaVpVQmpsMUFPdHhxa05JY3BNTG9DSjEzbDRZbUsxdlZGMktfcGdMS0xRdEVWRWR1N2hFclpvX1AxZFN6MjRZQ19zblUzUdIB8AFBVV95cUxOZnlFWWpmYTkyaWpfWHhxY1BtdzdvVURacFd4RnB1bC05QnVJRDBldHdRMktVTFFhcENodE9VMGd6X29jNms4YkdvZnFxQ2NkbHpSTnFEZGp3dGE5VjJydEJGUU83V1laZzlqRWJqSzFYT1JnVXBJRk5DcGoyMEd2REZ6Z1B2QzF4UGNwcHlJRWhPYTAxcjNCYmJDOFM4MHlqYjVRMzlOLXl0a0hYZDctZGJZSGQzOElSbm95WjBYdnRBdTlRejJrTWZZdmg5d001XzRxQjQtdWRmbE9ldDB1amhIMG5XMm9jTVZTQk9MUEI?oc=5",
+        "source": "Pakistan Security Watch",
+        "published": "Tue, 22 Dec 2026 18:07:35 GMT",
+        "base_score": 88,
+        "candidate_score": 94,
+        "priority": "High",
         "matched_keywords": [
-          "Greece",
           "India",
-          "Cyprus",
-          "trade"
+          "Pakistan",
+          "Islamabad",
+          "Balochistan"
         ],
         "content_type": "news"
       }
@@ -425,7 +406,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Tue, 22 Dec 2026 19:29:08 GMT",
         "base_score": 100,
-        "candidate_score": 110,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
@@ -436,20 +417,19 @@
         "content_type": "news"
       },
       {
-        "external_id": "ff0574b16f7a12e13ede240f",
+        "external_id": "c75896aec4c840d671a9b01b",
         "mode": "pontos_voice",
-        "title": "Ο «Εύξεινος Πόντος» Κορυδαλλού μοίρασε χαμόγελα στη «Φλόγα» – Μια συνάντηση γεμάτη συγκίνηση και παράδοση - pontosnews.gr",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeXZ2MEE1bzBGQ0Jqenk0cGs3RzMtU1FrQVZWOXlyNXpiNTktTGdwUC1Nanh4TERYc1NwTnl2YUt3cmx4MGU0b09nMjlqTzR5VVZXWWpMQTA3NkVwaHVQaHcyNGoyRl9PaFd6OEQtRlFpV3p3eDVIUXM1c0RXUVNHOXdMcXROSzN3M0Q0YkJCTGFjUGVmUk9YeUxubUlVaUh2d0dB?oc=5",
-        "source": "Greek Press Pontic Watch",
-        "published": "Mon, 21 Dec 2026 19:34:36 GMT",
-        "base_score": 100,
-        "candidate_score": 100,
-        "priority": "URGENT",
+        "title": "Adrenaline Explosion: Εντυπωσιακή νίκη του Κοχλιαρίδη επί του Τούρκου Τσελίκνταλ υπό τους ήχους ποντιακής λύρας - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXpuZkRhZS1iRFBXLU5LcW5HMHY4cFpLaWhRSmplbkZFajhZR2g4TGREUE4ydF9YSkduckE5QVJROWYxLWVqNUpZb0h2SWFmeWxoUkFzc0kwV25RRUJOSXhUUlNsSjZqdGlUMlBxdmZRODI4a19ybTRXb3QtaU0yak81RGdsMXZ4NDIyVEd3SHVPUWFPZjVXQkNSSndqNDNIYXBhOUxDbmIyWGRfbEtkMHJBNklIQUNIQkhEMzVQYzh4Y0RQ?oc=5",
+        "source": "Pontos News Watch",
+        "published": "Tue, 22 Dec 2026 20:46:22 GMT",
+        "base_score": 84,
+        "candidate_score": 90,
+        "priority": "High",
         "matched_keywords": [
           "Pontos",
-          "Πόντος",
-          "παράδοση",
-          "Εύξεινος Πόντος"
+          "ποντιακή",
+          "λύρα"
         ],
         "content_type": "news"
       },
@@ -461,7 +441,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Tue, 22 Dec 2026 13:20:47 GMT",
         "base_score": 86,
-        "candidate_score": 92,
+        "candidate_score": 89,
         "priority": "High",
         "matched_keywords": [
           "ποντιακή",
@@ -471,22 +451,20 @@
         "content_type": "news"
       },
       {
-        "external_id": "40930e1333d5b0f2f8775380",
+        "external_id": "2ffacb90c698ef034960ed1a",
         "mode": "pontos_voice",
-        "title": "Trabzon’un tarihi camisi restore edilecek! 117 milyonluk ihaleye 11 teklif",
-        "url": "https://www.61saat.com/trabzonun-tarihi-camisi-restore-edilecek-117-milyonluk-ihaleye-11-teklif",
-        "source": "61Saat Trabzon",
-        "published": "Tue, 22 Dec 2026 22:16:00 +0300",
-        "base_score": 78,
-        "candidate_score": 88,
+        "title": "Trabzon'da kültürel miras sergisi! El emeği ürünler satışa sunuldu - Haber61",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkptemJRc3ZaTUVCWWgxSUFwV3puWGsyS2RpV0pqcnZHVnBwN19qMENEXzN2d0sxQlAxWlV0cmZwZjVQZ29PYXM5RUJMVVZBa2luN1EwbHBVdUNoT3AyUVBzNHBxcGpWVXVmVU5Xa3BlbkR0djIwaGI0TklCVjAwTThwUWVzTUpmSTNhOGhRbjROZlZGSDVLc3p4WUEtYzZ0b3Rmcm1zSQ?oc=5",
+        "source": "Haber61 Trabzon",
+        "published": "Wed, 23 Dec 2026 05:59:37 GMT",
+        "base_score": 64,
+        "candidate_score": 79,
         "priority": "High",
         "matched_keywords": [
           "Trabzon",
-          "restorasyon",
-          "restore",
-          "vakıflar",
-          "Trabzon",
-          "dil"
+          "kültür",
+          "kültürel miras",
+          "Trabzon"
         ],
         "content_type": "news"
       },
@@ -498,7 +476,7 @@
         "source": "Pontos News Watch",
         "published": "Tue, 22 Dec 2026 08:37:25 GMT",
         "base_score": 72,
-        "candidate_score": 78,
+        "candidate_score": 75,
         "priority": "High",
         "matched_keywords": [
           "Pontos",
@@ -507,19 +485,20 @@
         "content_type": "news"
       },
       {
-        "external_id": "add7cc9b4580be4022eb1010",
+        "external_id": "e1fb2d1ef9657a3e07685c30",
         "mode": "pontos_voice",
-        "title": "Trabzon Şehir Hastanesinde 702 kişilik kadro tartışması! Kalan 798 kişi ne olacak?",
-        "url": "https://www.61saat.com/trabzon-sehir-hastanesinde-702-kisilik-kadro-tartismasi-kalan-798-kisi-ne-olacak",
+        "title": "Yavuz Aydın’dan asgari ücret açıklaması! İktidarı eleştirdi",
+        "url": "https://www.61saat.com/yavuz-aydindan-asgari-ucret-aciklamasi-iktidari-elestirdi",
         "source": "61Saat Trabzon",
-        "published": "Tue, 22 Dec 2026 17:43:00 +0300",
-        "base_score": 53,
-        "candidate_score": 59,
-        "priority": "Normal",
+        "published": "Wed, 23 Dec 2026 10:34:00 +0300",
+        "base_score": 59,
+        "candidate_score": 74,
+        "priority": "High",
         "matched_keywords": [
           "Trabzon",
+          "milletvekili",
+          "açıklama",
           "tepki",
-          "tartışma",
           "Trabzon"
         ],
         "content_type": "news"
@@ -556,7 +535,7 @@
       "source": "AEK Rumour Watch",
       "published": "Mon, 21 Dec 2026 21:25:11 GMT",
       "base_score": 70,
-      "candidate_score": 89,
+      "candidate_score": 86,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -577,7 +556,7 @@
       "source": "TransferFeed Greek Super League",
       "published": "Tue, 22 Dec 2026 22:05:10 GMT",
       "base_score": 58,
-      "candidate_score": 88,
+      "candidate_score": 84,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
@@ -586,8 +565,8 @@
       "content_type": "news",
       "editorial_type": "Transfer Report",
       "team": "Panathinaikos",
-      "readiness": "READY",
-      "needs_second_source": false
+      "readiness": "VERIFY",
+      "needs_second_source": true
     },
     {
       "external_id": "1e59893d33940a8a05798bec",
@@ -617,7 +596,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Tue, 22 Dec 2026 13:21:33 GMT",
       "base_score": 56,
-      "candidate_score": 82,
+      "candidate_score": 79,
       "priority": "High",
       "matched_keywords": [
         "Olympiacos",
@@ -637,7 +616,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Tue, 22 Dec 2026 09:42:53 GMT",
       "base_score": 56,
-      "candidate_score": 82,
+      "candidate_score": 79,
       "priority": "High",
       "matched_keywords": [
         "Olympiacos",
@@ -657,7 +636,7 @@
       "source": "TransferFeed Greek Super League",
       "published": "Mon, 21 Dec 2026 20:27:41 GMT",
       "base_score": 58,
-      "candidate_score": 81,
+      "candidate_score": 78,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -670,26 +649,6 @@
       "needs_second_source": true
     },
     {
-      "external_id": "271f4a63f901ad4687f59299",
-      "mode": "sportdog",
-      "title": "Prediction: Olympiacos vs AEK Athens - Soccer News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44b3BsTU92UUR0S3pTX1VwTTVRVFR1UVowaWJEa1VrNVZaM0NieDBQUXBVNjRnYzlLQzMyQ1lNdXI0ZGVNWXFqSldHdGVYMHhzbHVnam5Td001UWV6bHI3bjk0Rmxzc3Nxc3hfOUNWYmNrQ0ZHbDJ1ekpn?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Mon, 21 Dec 2026 19:57:02 GMT",
-      "base_score": 62,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "Olympiacos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "AEK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
       "external_id": "8ec0bc524099a2f2b5abc9ba",
       "mode": "sportdog",
       "title": "Alexandros Paschalakis Seeks 18-Month Deal Amid Olympiacos Return Links - roundtable.io",
@@ -697,7 +656,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Tue, 22 Dec 2026 09:27:10 GMT",
       "base_score": 56,
-      "candidate_score": 80,
+      "candidate_score": 77,
       "priority": "High",
       "matched_keywords": [
         "Olympiacos",
@@ -729,6 +688,25 @@
       "needs_second_source": true
     },
     {
+      "external_id": "79448695f734644fd4eaa860",
+      "mode": "sportdog",
+      "title": "Mexicans Abroad: 'Hormiga' González Sets the Record Straight on Chivas Comeback After Olympiacos Stint - Al Bat",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORnRuM2VKdFk5MDBIUHZlSlhacjAwVHBvd094YXVvUURydkl2blZkNS01RFZ6MnVKNFBpZ2hPREpvZ1J6V2xWWndSWFpUeFNWZktJVlA4NzVCcWwweXFmN0RONlhaNFhwd2d1Yjdwb2dZU3g1M2E4LTlZcGttNXZuY2JIT1A2MVY5SzhqNkpqdmZqczFSczE4UjRrSjlOdGV6LXItZzdvd2JwS3hDU0lSUFJVTnpMMl9EXzh5UVZoYVRzTk5ZM0Y4dDF3Uy01eGNodWpNcXk2UFhZUGlpUXR3TFp30gHnAUFVX3lxTFBmQ01MLW50elc1aC0zcjBkYVltRGNKSHZRY2Vodm5QdlBnY3RVNFJuRThZbTYwLXFES0tlNVdNYjRCdW4ybTdrQkVSaENfMWtCQkhralpNUjluUVBucHR5UHg0aEtwZ3dRdTh0Q0laVkJ5ZmxBY3loWHVEOU1iNHJNTm9PSXNfcW5wc2FpNEk5M3U0VzRWa00yZjhDOWc1dW1EQ2JtWWtldEVZRFUtdjBDaGxsWXUydm04ZDZmcVpBN0FPcmFFVUlyUi1QcGVzNVJzdkZmM2pMNV9hRkgyZXpQRk14MWkxcw?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Wed, 23 Dec 2026 03:31:53 GMT",
+      "base_score": 31,
+      "candidate_score": 49,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Olympiacos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Olympiacos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
       "external_id": "76f5c3bd3cc3ca93de21a131",
       "mode": "sportdog",
       "title": "Ulm - PAOK - Flashscore.com",
@@ -755,25 +733,6 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Tue, 22 Dec 2026 08:03:07 GMT",
       "base_score": 31,
-      "candidate_score": 45,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "63bf0d092e3a9c276c1f4d4d",
-      "mode": "sportdog",
-      "title": "Panathinaikos vs Bayern Tickets for the EuroLeague at Telekom Center Athens - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3VfRVZVcHFvN3YwNGFxand2bGdfenk1R2FVS2Nmd3VRWl91LVYxQjYyVmhNNmVjZ2JIZnhjRnZ5b2k4TkhYSlVyWnJyNGMwZVBuY3lxOXdsU1BVQ0hCYldTSmdkRG1KN0xjNjZDNllfQVR5NzN6X2lVaXl6Rmhlb09IdVpDdjRxMzdXMWl4MUxRZWRyZWc?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Mon, 21 Dec 2026 21:00:44 GMT",
-      "base_score": 31,
       "candidate_score": 42,
       "priority": "Normal",
       "matched_keywords": [
@@ -786,6 +745,24 @@
       "needs_second_source": true
     },
     {
+      "external_id": "cbe76e2a4b86732dfa7d99f2",
+      "mode": "geopolitico",
+      "title": "Taliban Will Face Consequences Over Alleged Support for Terrorism, Says Pakistan Army - Afghanistan International",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NSlowN2pfVnB2Zzh5Yk4yVTlHM0N2azhaeWlFZXBLdlZUdk9NQTdCeGRyb19MOENGQTgzRzF1UmlOUWYwQVNUdzRnT3BLLUE?oc=5",
+      "source": "Pakistan Security Watch",
+      "published": "Tue, 22 Dec 2026 14:25:12 GMT",
+      "base_score": 99,
+      "candidate_score": 105,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Pakistan",
+        "Ege",
+        "Pakistan Army",
+        "terrorism"
+      ],
+      "content_type": "news"
+    },
+    {
       "external_id": "09054cd640e9c66c8cf853f8",
       "mode": "geopolitico",
       "title": "İsrail'den Yunanistan ve Güney Kıbrıs'a Türkiye mesajı: İttifak çağrısı yaptı - Avaz Türk",
@@ -793,7 +770,7 @@
       "source": "Turkey Greece Breaking Watch",
       "published": "Tue, 22 Dec 2026 09:46:00 GMT",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Yunanistan",
@@ -810,7 +787,7 @@
       "source": "Greece Israel Strategic Watch",
       "published": "Tue, 22 Dec 2026 09:30:14 GMT",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Israel",
@@ -831,7 +808,7 @@
       "source": "Turkey Greece Breaking Watch",
       "published": "Tue, 22 Dec 2026 08:16:00 GMT",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Yunanistan",
@@ -840,24 +817,6 @@
         "Güney Kıbrıs"
       ],
       "content_type": "turkey_greece"
-    },
-    {
-      "external_id": "cbe76e2a4b86732dfa7d99f2",
-      "mode": "geopolitico",
-      "title": "Taliban Will Face Consequences Over Alleged Support for Terrorism, Says Pakistan Army - Afghanistan International",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NSlowN2pfVnB2Zzh5Yk4yVTlHM0N2azhaeWlFZXBLdlZUdk9NQTdCeGRyb19MOENGQTgzRzF1UmlOUWYwQVNUdzRnT3BLLUE?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Tue, 22 Dec 2026 14:25:12 GMT",
-      "base_score": 99,
-      "candidate_score": 105,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Pakistan",
-        "Ege",
-        "Pakistan Army",
-        "terrorism"
-      ],
-      "content_type": "news"
     },
     {
       "external_id": "751ae7c6e7ba4adcfcb96bf9",
@@ -899,37 +858,38 @@
       "content_type": "news"
     },
     {
-      "external_id": "411eee4fd41b9c44fd12c366",
+      "external_id": "cd02304a016695db5d7221bc",
       "mode": "geopolitico",
-      "title": "İsrail Dışişleri Bakanı Lapid, Yunanistan ve Güney Kıbrıs ile ittifak çağrısı yaptı - Haber TR",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTI2ZEp0R1lHa1FqSzhOX2tnelp5aDBjVnA3MlFOdWFGU2Y1REl5ZmhJWTdmb1FYSEZjbHRSSjFqQ3NWcEljaTYtdHpLaGtLNC0wNHA3Q1BfeG9VQ1FYU2l6Y0Etd3Z5ZnRkdkxkeVlYTmdWRWltWWwtWkEwR1p6blJQM0xTZHhDUGhRSDlDdGNsa1NDMGRQamF1cUN0MndhZWpibE9n?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Tue, 22 Dec 2026 06:42:44 GMT",
-      "base_score": 100,
-      "candidate_score": 103,
+      "title": "China’s CPEC infrastructure serves mineral extraction, not Baloch people: Pakistani Scholar Dr Pervez Hoodbhoy - Organiser",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdEYzT0JBWk9hTXNlOVNyRW5XU2NHdHJvcmNYVHJ3SUtrdGJyWkJtZmNIVUd0RFB1NlVpOFZGQ2ZaZF9oOF9MUXNhZmZGZWNFSmdfVmVlVHEyZ0xmbk5FMks0ZTZMVEZ3ZlpQcDctUHJ3WVZVZmZGVW5KM0FhTXVRclVSbkdrc0pfVVFSYlpNZ0dPcWI3X2xvX25hdWQ2eXozSk8tRXdocHBjS21EX09rZGpjTDRhTG1UYW02N2VoZ3Qzcmd6UERBZWh6SlA2TWZhY2tUZm9uSG5ubXFnQlJsWkRJdVNyWU9XOTFudlI1aHlVZFlX0gH6AUFVX3lxTE9rdXNCcGxSa3hSOHBYQmxuNk53a184TmZUZzdybEltVVRCOHNqbTJEMW1aako2Tkdsay1BWGRuTV9ReHNGRjVwMV96YXlVTEpVMDFBd2ZlRnVUd3pOY1RQTW5RaHVKdjI5TzdWNldiQ3RJVGVuV0MzUV90TmVhVnJ5M0NKNkc3dElwTThBdGVJVWJsem1Wd2lwVDJTQWY1V1NlcFZOMmVQSjhuMEE3NU1hZHYyOUtzeWxNdGFkREZULTQxZG5rNDQ2X2FoTVNoNXJxMUNwakNsZkxTWGNzQ0FzUms5d1N4MVZJV2pOMl93SzM2YTh6anZ2dWc?oc=5",
+      "source": "Pakistan Security Watch",
+      "published": "Wed, 23 Dec 2026 03:06:11 GMT",
+      "base_score": 88,
+      "candidate_score": 98,
       "priority": "URGENT",
       "matched_keywords": [
-        "Yunanistan",
-        "Kıbrıs",
-        "Güney Kıbrıs"
+        "Pakistan",
+        "Pakistani",
+        "China",
+        "infrastructure"
       ],
-      "content_type": "turkey_greece"
+      "content_type": "news"
     },
     {
-      "external_id": "81e864ecb35bc5aa8e33f9d3",
+      "external_id": "07264c9e78ca3aa1b1fa5787",
       "mode": "geopolitico",
-      "title": "Congress Backs a Role for Greece and Cyprus in Trade Route From India to Europe - Pappas Post",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb3F6U2NSVGYzNDRaWXFJa0pkYzBiZmUtNGdRVE1STXNZdFdPUDV6ZE15OWkyaWVzb0c5RFRrUlhabjlpUnVET19rajhGc2h3QlFlelN6bThEb1NOdC11X1RyQk1vRXMtTWI0Z3I1MGItbUwtSzJ2VmxQdUVXckN5RlVlOW9NYllmN0kzT25GcFhQYkkzSHJMNEhKZTdyWldCZkQ2d1h3?oc=5",
-      "source": "Greece India Strategic Watch",
-      "published": "Mon, 21 Dec 2026 21:53:49 GMT",
-      "base_score": 100,
-      "candidate_score": 103,
-      "priority": "URGENT",
+      "title": "MEA rejects Pakistan's allegations on links to Balochistan mine attack, asks Islamabad to introspect - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGNLaGVFbDJXbjFJLVY2UkdoY1YyUDNZYlplS1R3VHh6OEFVTmhnVnRhbVRWbEYtY2pIWnZNeGI0SlVJYXdKX0dSUUotSjZYVm14ajdoZ2MwZldaZ0RINWhVM3JJcVRZZ01PeHF5cW9kX0RQQzVJZzJlNGdMd1FpOVAzb2tram42NXVoVV9JTDhVSVhMZTc3VC12QlNMaVpVQmpsMUFPdHhxa05JY3BNTG9DSjEzbDRZbUsxdlZGMktfcGdMS0xRdEVWRWR1N2hFclpvX1AxZFN6MjRZQ19zblUzUdIB8AFBVV95cUxOZnlFWWpmYTkyaWpfWHhxY1BtdzdvVURacFd4RnB1bC05QnVJRDBldHdRMktVTFFhcENodE9VMGd6X29jNms4YkdvZnFxQ2NkbHpSTnFEZGp3dGE5VjJydEJGUU83V1laZzlqRWJqSzFYT1JnVXBJRk5DcGoyMEd2REZ6Z1B2QzF4UGNwcHlJRWhPYTAxcjNCYmJDOFM4MHlqYjVRMzlOLXl0a0hYZDctZGJZSGQzOElSbm95WjBYdnRBdTlRejJrTWZZdmg5d001XzRxQjQtdWRmbE9ldDB1amhIMG5XMm9jTVZTQk9MUEI?oc=5",
+      "source": "Pakistan Security Watch",
+      "published": "Tue, 22 Dec 2026 18:07:35 GMT",
+      "base_score": 88,
+      "candidate_score": 94,
+      "priority": "High",
       "matched_keywords": [
-        "Greece",
         "India",
-        "Cyprus",
-        "trade"
+        "Pakistan",
+        "Islamabad",
+        "Balochistan"
       ],
       "content_type": "news"
     },
@@ -941,7 +901,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Tue, 22 Dec 2026 19:29:08 GMT",
       "base_score": 100,
-      "candidate_score": 110,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
@@ -952,20 +912,19 @@
       "content_type": "news"
     },
     {
-      "external_id": "ff0574b16f7a12e13ede240f",
+      "external_id": "c75896aec4c840d671a9b01b",
       "mode": "pontos_voice",
-      "title": "Ο «Εύξεινος Πόντος» Κορυδαλλού μοίρασε χαμόγελα στη «Φλόγα» – Μια συνάντηση γεμάτη συγκίνηση και παράδοση - pontosnews.gr",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeXZ2MEE1bzBGQ0Jqenk0cGs3RzMtU1FrQVZWOXlyNXpiNTktTGdwUC1Nanh4TERYc1NwTnl2YUt3cmx4MGU0b09nMjlqTzR5VVZXWWpMQTA3NkVwaHVQaHcyNGoyRl9PaFd6OEQtRlFpV3p3eDVIUXM1c0RXUVNHOXdMcXROSzN3M0Q0YkJCTGFjUGVmUk9YeUxubUlVaUh2d0dB?oc=5",
-      "source": "Greek Press Pontic Watch",
-      "published": "Mon, 21 Dec 2026 19:34:36 GMT",
-      "base_score": 100,
-      "candidate_score": 100,
-      "priority": "URGENT",
+      "title": "Adrenaline Explosion: Εντυπωσιακή νίκη του Κοχλιαρίδη επί του Τούρκου Τσελίκνταλ υπό τους ήχους ποντιακής λύρας - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXpuZkRhZS1iRFBXLU5LcW5HMHY4cFpLaWhRSmplbkZFajhZR2g4TGREUE4ydF9YSkduckE5QVJROWYxLWVqNUpZb0h2SWFmeWxoUkFzc0kwV25RRUJOSXhUUlNsSjZqdGlUMlBxdmZRODI4a19ybTRXb3QtaU0yak81RGdsMXZ4NDIyVEd3SHVPUWFPZjVXQkNSSndqNDNIYXBhOUxDbmIyWGRfbEtkMHJBNklIQUNIQkhEMzVQYzh4Y0RQ?oc=5",
+      "source": "Pontos News Watch",
+      "published": "Tue, 22 Dec 2026 20:46:22 GMT",
+      "base_score": 84,
+      "candidate_score": 90,
+      "priority": "High",
       "matched_keywords": [
         "Pontos",
-        "Πόντος",
-        "παράδοση",
-        "Εύξεινος Πόντος"
+        "ποντιακή",
+        "λύρα"
       ],
       "content_type": "news"
     },
@@ -977,7 +936,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Tue, 22 Dec 2026 13:20:47 GMT",
       "base_score": 86,
-      "candidate_score": 92,
+      "candidate_score": 89,
       "priority": "High",
       "matched_keywords": [
         "ποντιακή",
@@ -987,22 +946,20 @@
       "content_type": "news"
     },
     {
-      "external_id": "40930e1333d5b0f2f8775380",
+      "external_id": "2ffacb90c698ef034960ed1a",
       "mode": "pontos_voice",
-      "title": "Trabzon’un tarihi camisi restore edilecek! 117 milyonluk ihaleye 11 teklif",
-      "url": "https://www.61saat.com/trabzonun-tarihi-camisi-restore-edilecek-117-milyonluk-ihaleye-11-teklif",
-      "source": "61Saat Trabzon",
-      "published": "Tue, 22 Dec 2026 22:16:00 +0300",
-      "base_score": 78,
-      "candidate_score": 88,
+      "title": "Trabzon'da kültürel miras sergisi! El emeği ürünler satışa sunuldu - Haber61",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkptemJRc3ZaTUVCWWgxSUFwV3puWGsyS2RpV0pqcnZHVnBwN19qMENEXzN2d0sxQlAxWlV0cmZwZjVQZ29PYXM5RUJMVVZBa2luN1EwbHBVdUNoT3AyUVBzNHBxcGpWVXVmVU5Xa3BlbkR0djIwaGI0TklCVjAwTThwUWVzTUpmSTNhOGhRbjROZlZGSDVLc3p4WUEtYzZ0b3Rmcm1zSQ?oc=5",
+      "source": "Haber61 Trabzon",
+      "published": "Wed, 23 Dec 2026 05:59:37 GMT",
+      "base_score": 64,
+      "candidate_score": 79,
       "priority": "High",
       "matched_keywords": [
         "Trabzon",
-        "restorasyon",
-        "restore",
-        "vakıflar",
-        "Trabzon",
-        "dil"
+        "kültür",
+        "kültürel miras",
+        "Trabzon"
       ],
       "content_type": "news"
     },
@@ -1014,7 +971,7 @@
       "source": "Pontos News Watch",
       "published": "Tue, 22 Dec 2026 08:37:25 GMT",
       "base_score": 72,
-      "candidate_score": 78,
+      "candidate_score": 75,
       "priority": "High",
       "matched_keywords": [
         "Pontos",
@@ -1023,19 +980,20 @@
       "content_type": "news"
     },
     {
-      "external_id": "add7cc9b4580be4022eb1010",
+      "external_id": "e1fb2d1ef9657a3e07685c30",
       "mode": "pontos_voice",
-      "title": "Trabzon Şehir Hastanesinde 702 kişilik kadro tartışması! Kalan 798 kişi ne olacak?",
-      "url": "https://www.61saat.com/trabzon-sehir-hastanesinde-702-kisilik-kadro-tartismasi-kalan-798-kisi-ne-olacak",
+      "title": "Yavuz Aydın’dan asgari ücret açıklaması! İktidarı eleştirdi",
+      "url": "https://www.61saat.com/yavuz-aydindan-asgari-ucret-aciklamasi-iktidari-elestirdi",
       "source": "61Saat Trabzon",
-      "published": "Tue, 22 Dec 2026 17:43:00 +0300",
-      "base_score": 53,
-      "candidate_score": 59,
-      "priority": "Normal",
+      "published": "Wed, 23 Dec 2026 10:34:00 +0300",
+      "base_score": 59,
+      "candidate_score": 74,
+      "priority": "High",
       "matched_keywords": [
         "Trabzon",
+        "milletvekili",
+        "açıklama",
         "tepki",
-        "tartışma",
         "Trabzon"
       ],
       "content_type": "news"
