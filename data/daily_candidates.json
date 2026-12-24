@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:24:12.992750+00:00",
+  "generated_at": "2026-12-24T07:52:15.149278+00:00",
   "counts": {
     "sportdog": 15,
     "geopolitico": 8,
@@ -8,6 +8,27 @@
   "modes": {
     "sportdog": [
       {
+        "external_id": "5d42fed5721f288ee6b7fd4f",
+        "mode": "sportdog",
+        "title": "Olympiacos Reportedly Opens Transfer Talks for Newell’s Captain Luca Regiardo - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUlMeGRvN2h0cnZKSU0xWmRwbHdWNUVsdEpuTXQwQzdhZUZuX0hHMmlMQVotdGhQLVVWdUNGMGZtUm02ZUdSOWdxU3hUTEJlekk1RGs3WmpTem1JOFpqczRIR0h5SVpIc1JDT1Nlbmc2OUtfMU9OeHFxVC1tRjdLVlI4N3puOWtBSVRab1o4cDhwa1A2ckVYZnJwUWMxeEk?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Thu, 24 Dec 2026 03:52:00 GMT",
+        "base_score": 69,
+        "candidate_score": 99,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Olympiacos",
+          "transfer",
+          "talks"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "Olympiacos",
+        "readiness": "READY",
+        "needs_second_source": false
+      },
+      {
         "external_id": "654ff553a44bd3f6692fdca5",
         "mode": "sportdog",
         "title": "Armando Gonzalez Pushes for Olympiacos Start Against AEK - cwibc.co.id",
@@ -15,7 +36,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Wed, 23 Dec 2026 18:08:00 GMT",
         "base_score": 62,
-        "candidate_score": 88,
+        "candidate_score": 84,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -24,29 +45,8 @@
         "content_type": "news",
         "editorial_type": "Team News",
         "team": "AEK",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "8730488e46bc3f0ebd23c646",
-        "mode": "sportdog",
-        "title": "Ali Ávila, Querétaro's Striker, Catches the Eye of Greek Giants AEK Athens and Panathinaikos - Soy Futbol",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZVROMFBvQjRnSWhnTlBLc05yZ2podHFkUXVELVZOWnI0ZEJwNENzMTZlMWdUamdhUjZpeS10a2hSUU15Y3VuVmtnQ1J1RjRrQjN3S2pUeHV1elpOOHdZbXcydVhXb0kzdWJHVDlDWkx0eFBmR1VnNU96YnFqSkh6VGc4VEVVVVdrQVRLTEl5R1ZxYlpRYU5XbWZnYnl3OHhBbXRNbXY5S0VNckNFellKdWxHeEJzZzlLd0ZHbUhGODIzZnlkVDk2aVJ1Ukh5ZVpJUzlJMEZaSzMyWVdndkE?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Tue, 22 Dec 2026 17:26:25 GMT",
-        "base_score": 70,
-        "candidate_score": 86,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "Panathinaikos",
-          "striker"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "AEK",
-        "readiness": "READY",
-        "needs_second_source": false
+        "readiness": "VERIFY",
+        "needs_second_source": true
       },
       {
         "external_id": "68e46b710b11649f6679cab2",
@@ -96,7 +96,7 @@
         "source": "TransferFeed Greek Super League",
         "published": "Wed, 23 Dec 2026 12:55:13 GMT",
         "base_score": 58,
-        "candidate_score": 84,
+        "candidate_score": 81,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
@@ -116,7 +116,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Wed, 23 Dec 2026 09:11:31 GMT",
         "base_score": 62,
-        "candidate_score": 84,
+        "candidate_score": 81,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -136,7 +136,7 @@
         "source": "TransferFeed Greek Super League",
         "published": "Wed, 23 Dec 2026 08:58:44 GMT",
         "base_score": 58,
-        "candidate_score": 84,
+        "candidate_score": 81,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -149,34 +149,14 @@
         "needs_second_source": true
       },
       {
-        "external_id": "1e59893d33940a8a05798bec",
-        "mode": "sportdog",
-        "title": "Alí Ávila Transfer from Querétaro to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVmZiVlJqcDZUaVZKZW5vOXA4V2lvQ0F0YW40OFA0RmxKdlBfUDRCU1lTekFma3dhZ3FhNVkwbng1LWR3SFBVNldqcEkxOHVtRzNRR21id1QwQTRqdy1VUV9ZMVRvaVRtN2g2cGJjSktTWHQyeWNGSUFBUl93Z1BqczJCaHJ3R3ZEeDVsWUx1MA?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Tue, 22 Dec 2026 14:41:42 GMT",
-        "base_score": 58,
-        "candidate_score": 78,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
         "external_id": "40d005d91e8023b9a0b57888",
         "mode": "sportdog",
         "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head - BBC",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudFl0QWFxcl9KalNpaDVOaDZlUURvVXY5cUNjS2xUTGRDb2hMeXQwdHZCVU5EN01GdjVhVV9Pc2xDSlhPLWN1b1JHSFpUcGpZalNlc29HSDd5eE1Eb2M1SVBHRTZxUQ?oc=5",
         "source": "AEK Rumour Watch",
-        "published": "Wed, 23 Dec 2026 21:34:33 GMT",
+        "published": "Thu, 24 Dec 2026 06:41:33 GMT",
         "base_score": 56,
-        "candidate_score": 74,
+        "candidate_score": 79,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -189,6 +169,26 @@
         "needs_second_source": true
       },
       {
+        "external_id": "09d2230d9a1db2caadf1896b",
+        "mode": "sportdog",
+        "title": "Panathinaikos Lead Greek Super League Standings After 15 Matches - SSBCrack",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObG50YmlrelBXWDI0ak9hMXJ6Qm5WdkpyRE5oTE9ESzRjdlItajJDUUhnWGVEaFhhc1BTbjktdTNMTjVaemhadDJ5U2ZIZngwMkxMX0FTQXI5ZkY2NHFWSm9pUUJlVkJtZ21wRjNJQU5FSDlKS2VudXlpNHc1OHB6X0pGcDdzZHVZZ004Um1zQVRWblJhS2c?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Wed, 23 Dec 2026 20:40:16 GMT",
+        "base_score": 56,
+        "candidate_score": 70,
+        "priority": "High",
+        "matched_keywords": [
+          "Panathinaikos",
+          "Super League"
+        ],
+        "content_type": "news",
+        "editorial_type": "Match / Analysis",
+        "team": "Panathinaikos",
+        "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
         "external_id": "1e3d3f791eaee896c0a3157d",
         "mode": "sportdog",
         "title": "Olympiakos and AEK Athens Share Points in 1-1 Greek Super League Draw - gadget.qoo10.co.id",
@@ -196,7 +196,7 @@
         "source": "AEK Rumour Watch",
         "published": "Wed, 23 Dec 2026 20:31:34 GMT",
         "base_score": 56,
-        "candidate_score": 74,
+        "candidate_score": 70,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -216,7 +216,7 @@
         "source": "AEK Rumour Watch",
         "published": "Wed, 23 Dec 2026 20:29:00 GMT",
         "base_score": 56,
-        "candidate_score": 74,
+        "candidate_score": 70,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -236,7 +236,7 @@
         "source": "AEK Rumour Watch",
         "published": "Wed, 23 Dec 2026 20:28:00 GMT",
         "base_score": 56,
-        "candidate_score": 74,
+        "candidate_score": 70,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -249,22 +249,21 @@
         "needs_second_source": true
       },
       {
-        "external_id": "8865819f6f328ec7a9a015a3",
+        "external_id": "ead95b746cd401b76702d744",
         "mode": "sportdog",
-        "title": "Why Nottingham Forest Cannot Play Olympiacos Midfielder This Season - roundtable.io",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVpqLUJ1UERvX1ZtWE54elJvUXBPQ3l2U1ItcURyVjBrV1pUQ0xyYkJ4bVpfeTJ2N2EzWjI1Y2N0bVkxY3ZpMzZ5ZXpfVGM4aklHWFhHTmpVV2h3czBrbkxJTjFra2VzdUZmanZ0cS1nN19uX0hoU1JTX3FRb2VyWldINnMwdUhoQmpSVld2UDdEeWU2Rl9DdkdtS0V0MlhtSzVrVHlDcDd0aHlqVi1VLXJISzlaUzk2MF9NaGVaVWNpUQ?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Wed, 23 Dec 2026 13:25:37 GMT",
-        "base_score": 39,
-        "candidate_score": 53,
+        "title": "Dubai stuns Panathinaikos as Okobo and Blossomgame deliver late - TalkBasket.net",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdDRmcGJVOEpmMGJVYzlicko3X1FzZXFpdzNKa1FFZEtDbGttZ25wZDZjdG1sTUI0al9Ud09odG1FWjFiN3htaDNvaVdTQ05BNUZST3RERU9rcUxERlNRTklRUnprSjJLZVR4dWlMVGJybmNsajZfcXU2U2ZGcWZkaE5mTkNxai1PaWdNa3o1TF8tQ2NEVnd1UXJocTdNQQ?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Thu, 24 Dec 2026 05:31:10 GMT",
+        "base_score": 31,
+        "candidate_score": 54,
         "priority": "Normal",
         "matched_keywords": [
-          "Olympiacos",
-          "midfielder"
+          "Panathinaikos"
         ],
         "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
+        "editorial_type": "Match / Analysis",
+        "team": "Panathinaikos",
         "readiness": "WATCH",
         "needs_second_source": true
       },
@@ -276,7 +275,7 @@
         "source": "Sportdog Greek Transfer Scenarios",
         "published": "Tue, 22 Dec 2026 19:59:58 GMT",
         "base_score": 39,
-        "candidate_score": 50,
+        "candidate_score": 47,
         "priority": "Normal",
         "matched_keywords": [
           "Ολυμπιακός"
@@ -295,7 +294,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Wed, 23 Dec 2026 20:00:05 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos"
@@ -308,6 +307,24 @@
       }
     ],
     "geopolitico": [
+      {
+        "external_id": "2920abebf8d8c60266e25ab9",
+        "mode": "geopolitico",
+        "title": "Explained: Why a potential India–Cyprus BrahMos deal has alarmed Turkiye - DD News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFhmTTl4MnVQUGU0NGVFQVhxTkJMcUdiMVllMVBrNzN2QlZ6bTdkdlBBTnJFbTZrUUo0TVZUZnJYTmpCRF9KdUxhamI2VF9Jenk2MGVmOUltUTYwOVJtUXpPMUltbWhSZTFsaHRFSzd0UVprM002SVFtRU13NUpVWnlXNDlnbV9Ra1hocDZpbmpacTFtNDVEVlY5Skl3Zw?oc=5",
+        "source": "Greece India Strategic Watch",
+        "published": "Wed, 23 Dec 2026 19:34:44 GMT",
+        "base_score": 100,
+        "candidate_score": 106,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "India",
+          "Cyprus",
+          "BrahMos",
+          "Turkiye"
+        ],
+        "content_type": "news"
+      },
       {
         "external_id": "ef8970917c1e2c1942c5bde7",
         "mode": "geopolitico",
@@ -329,21 +346,52 @@
         "content_type": "news"
       },
       {
-        "external_id": "cf9c0ef715996e53519fa06b",
+        "external_id": "c36df7c9cbff8b91d11837b5",
         "mode": "geopolitico",
-        "title": "Güney Kıbrıs’tan Girit’e feribot seferi için yeni girişim - Bağımsız Gazete",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjJScW9mQVF2MWRHMm5KZUZzSmJFSmhjU3ZPbVdtOFUwRGwzVE9XUmlCQV9POEVBSjZVODUxTUwzWHZ0T0NrVXNJT3pXbHV1enRLVUJ0WmhPem1uc1Q1TllZMXRIb2ZDU3Zfb0ZpdkNCb0tfUHRVTHQ0ZVJIRklibEpST2FvMXM?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Wed, 23 Dec 2026 07:42:00 GMT",
-        "base_score": 94,
-        "candidate_score": 100,
-        "priority": "URGENT",
+        "title": "[ANALYST WATCH] Abdulkadir Selvi — Abdulkadir Selvi'den Ekrem İmamoğlu ve Özgür Özel hakkında diploma ve adaylık iddiası - Şok Gazetesi",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR3hSdVV3NWVBTUlmaHJuZUFZVE1vQV84bXotcW9kR0F3SHBGOEtOX3ZsQUxwbVNlbU85VVphd3V0aG11QXJrY0dhbGFTTGNpcmZtVExhSDZkalJqWDBhOXBIVU1kWWw4eVQtYmFsbFNnUGV2STdwRm9lUW5GODI2bElZT3JqM2RTTkJaN2N3UFpPdjVIZVhseXZfRGctbXFTeWtXdWxETGlYTWlieXV6N3MtTzJ2S3RtWE5iVXVpNXpZMUVOMWhEZg?oc=5",
+        "source": "Analysts Watch · Turkey",
+        "published": "Thu, 24 Dec 2026 05:32:00 GMT",
+        "base_score": 75,
+        "candidate_score": 90,
+        "priority": "High",
         "matched_keywords": [
-          "Kıbrıs",
-          "Güney Kıbrıs",
-          "Girit"
+          "Abdulkadir Selvi",
+          "Abdulkadir Selvi"
         ],
-        "content_type": "turkey_greece"
+        "content_type": "analyst"
+      },
+      {
+        "external_id": "1644910ae1a7e010d5068072",
+        "mode": "geopolitico",
+        "title": "[ANALYST WATCH] Abdulkadir Selvi — YENİ Parti kulislerinde diploma tartışması! Abdulkadir Selvi: İmamoğlu üç noktada rahatsız oldu - CNN Türk",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmh6Nkx6VHdYOEtPTXhRUUNZV0xsS1ZfaVYwb3luUnE3THR0WmZRUVk2S3BXWnJ2UVJUd185QVNrVzQ0dlBmUjUwNG9nSFJBbHRjSHRCb1pyTE1JLW5Zc0lSdml0NUFjV1dSMlowZnhhUmlHa3d4NnJBUE9jbDZ5dTdJSHp1NFFJTGp0Q3hVWGZjYW5oS3NRNWRLcUVMemJKWnBmSEIyRkd4UHVlUkZlYjJEajc1Qi1QQXp6WWEyaw?oc=5",
+        "source": "Analysts Watch · Turkey",
+        "published": "Thu, 24 Dec 2026 05:20:00 GMT",
+        "base_score": 75,
+        "candidate_score": 90,
+        "priority": "High",
+        "matched_keywords": [
+          "Abdulkadir Selvi",
+          "Abdulkadir Selvi"
+        ],
+        "content_type": "analyst"
+      },
+      {
+        "external_id": "e7137034ad8e6fd8f6289b34",
+        "mode": "geopolitico",
+        "title": "[ANALYST WATCH] Cem Gürdeniz — İsrail, Akdeniz'de Türkiye için çok ciddi rakip | Montrö 90 yaşında | Cem Gürdeniz - Howl.link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpYzdhWWpkZ0I1UzFQQjFwUVRGbjYxYkwtSFJoOXgtTW9VTGU5SFAwRHNrWE84eXlzSUJ3?oc=5",
+        "source": "Analysts Watch · Turkey",
+        "published": "Thu, 24 Dec 2026 05:00:17 GMT",
+        "base_score": 75,
+        "candidate_score": 90,
+        "priority": "High",
+        "matched_keywords": [
+          "Cem Gürdeniz",
+          "Cem Gürdeniz"
+        ],
+        "content_type": "analyst"
       },
       {
         "external_id": "773394dd1ca1d1c79dc1ba8d",
@@ -363,135 +411,41 @@
         "content_type": "news"
       },
       {
-        "external_id": "ca213b03667a41164e3d6712",
+        "external_id": "a8ced33b088eca695f2f4af2",
         "mode": "geopolitico",
-        "title": "Yunanistan Savunma Bakanı Dendias'ın Hürmüz Boğazı gafı gündem oldu: Türkiye örneği yeniden hatırlatıldı - TRHaber",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOXBRdUZ0UUw1ak5MT24zNE1uMnpTRm40VDhQRFgzLWVjYWt2M0JCRmxZQTFWaktOSXdtaFdZeVBEdEVQY2hyTmJnYUJLMjkxWmhYcnM0S091MkpndjFxaG1iRm5hM1ZWZW9idnhiaXplYlJiWUljTWo0d0ZhTWFIZ0FmZXY1UGV2akZiX3l3ZlZVTURtOWJHN0RERzdDRDV4NTlSRGJSRXZXYldzTWtBN0pCQ1Z4VHNfZlBrU2JFWlhEOGdIc3lCZGlReE5qcklkdXEzbE5wQkRHQk01V0JRWA?oc=5",
-        "source": "Turkish Greek Defence Watch",
-        "published": "Wed, 23 Dec 2026 09:22:00 GMT",
-        "base_score": 81,
+        "title": "113 disappearances, railway disruptions expose Balochistan turmoil as Pakistan blames India - The Hans India",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZUt6Nk1jalV1Y0ZPb3l2cEFvRThrVW1XTWw0QVdhellHSWdhM2lzY1NHSzVuenRnU0dVbENBNnhLdkM0NEw2dHMwWm5nc1RNMXJkSVUwazdSa2N3NHBUMHB4VlFQZnRwbjM4NlJwTGVUWDRTaFRmYVhRbXNmbUVQSWo4YkFHYjFOQWVJc0wxUktzNURPZ1ZtMUMxQnJoZENNSFRtVkxKUWJndHM5OHdjY1JEb24zcTNLOThzU292TDFaaFhaQm1RZlJqR2RVTTVOcndBYTljRThmSmF0Zmd4V0ZRVdIB6AFBVV95cUxOMG9Edm9HX0M2Vm9GVF9oTjR5RVhUUzAybzJoa2loNnppdkZtWkI1NVZwYUtrVkRkRjRIYXlZZFVvZFd6ejVvTm9wMDJmVC1aVTc0UkVDdGVmOU93MURqUU40eklLeDJEMmJaZVB1NDlQcFhRZmV0OWFvekFGZExydk1HdFRINHl2UEZKTjFFeVhwSGxDSDR2V1JNVEt1WVNfb2ZGRXhMZk9SbVJEeTB1b3RiZVkyUmN6UzY3S0hsaFlRNER0Z2ZFbGM0aUIzOEN0V0FocXMxWGo3cnhZckk5VzRCRWpWOW1J?oc=5",
+        "source": "Pakistan Security Watch",
+        "published": "Thu, 24 Dec 2026 06:58:34 GMT",
+        "base_score": 72,
         "candidate_score": 87,
         "priority": "High",
         "matched_keywords": [
-          "Yunanistan",
-          "Dendias",
-          "savunma"
-        ],
-        "content_type": "turkey_greece"
-      },
-      {
-        "external_id": "1888d4883d311e0a515df7e5",
-        "mode": "geopolitico",
-        "title": "Pakistan Strikes TTP Training Camps in Afghanistan’s Paktika, over 21 Terrorists Killed - Balochistan Pulse",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDlaQmE4c3djUXlEcEtJSk9pQXQyRDRsNE5PbXRnR1E1b2stTXlCaUgzb1ZwYzB4dnVYVzNJV0cwRk1QWVFiVWJnRnlQUm5pdjRzZ2R3UTBtWld3MWR6WmRZWHcwY0MtVnRVU2ZPTnVETnlPQmlsU0p1emMyek5yX29WYUt5UnlTZUgtamhEaXV1QkJITFdLVTFmWWtXTUIzaXZtVnExNNIBpwFBVV95cUxNSDlaQmE4c3djUXlEcEtJSk9pQXQyRDRsNE5PbXRnR1E1b2stTXlCaUgzb1ZwYzB4dnVYVzNJV0cwRk1QWVFiVWJnRnlQUm5pdjRzZ2R3UTBtWld3MWR6WmRZWHcwY0MtVnRVU2ZPTnVETnlPQmlsU0p1emMyek5yX29WYUt5UnlTZUgtamhEaXV1QkJITFdLVTFmWWtXTUIzaXZtVnExNA?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Wed, 23 Dec 2026 08:05:27 GMT",
-        "base_score": 80,
-        "candidate_score": 86,
-        "priority": "High",
-        "matched_keywords": [
+          "India",
           "Pakistan",
-          "TTP",
-          "Balochistan",
-          "training"
+          "Balochistan"
         ],
         "content_type": "news"
       },
       {
-        "external_id": "f2905e4da850a535559de0a6",
+        "external_id": "daae798ec6d7687ec4a20486",
         "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Cihat Yaycı — Amiral Cihat Yaycı’dan Trablus’ta stratejik temaslar: 'Türkiye ve Libya denizden komşu, tarihten kardeştir' - GZT",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaVZ6Y05idmdBeWg3eFprRjlKMDU0Qms1T3Y2WnJWT0tKaERSbG9XazVpTDk5dUJNS3VQOG9QUjZzTGNMdjN3c0NNdUczVEJOeFZ4ZXd2WE4ya2ItS1g2c3RuWlc2TFVrVzA0Z3M4a0dnNmJrOFJUNG5UdEtTb21TTGN6VFl5WF9yS3FaeHRnYkhQcF9hNmEwamhyd0dGcWNzSHNNeF9wYWI1bnJQNWNUNWVfblpoX2p2NTRqbmZfdHF4Y2xOTkNQLUdZN2dVUUhUSnc?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Wed, 23 Dec 2026 19:02:09 GMT",
-        "base_score": 75,
-        "candidate_score": 85,
+        "title": "Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0tPcmJ5NFdyV2xkdWI3ZFJLbl9HV1VZX1RNNE5lY0YwZ0J6ZVlkRmUxM0RKblM5SE5KQ2VBS1JwUElBbzJzUW1CODBHZXFXcWhYTUdLbmV2VW54ajlnU2lRV1owaFlNYnVmdzVSa0lKR1o1dW9qOVZ6R3ZwMmlVUy01dW5KSzkxUWNWbkRNN3A5bHJGZm1yM2tGWQ?oc=5",
+        "source": "Pakistan Security Watch",
+        "published": "Thu, 24 Dec 2026 06:38:11 GMT",
+        "base_score": 72,
+        "candidate_score": 87,
         "priority": "High",
         "matched_keywords": [
-          "Cihat Yaycı",
-          "Cihat Yaycı"
+          "India",
+          "Pakistan",
+          "Balochistan"
         ],
-        "content_type": "analyst"
-      },
-      {
-        "external_id": "4374aa9153b5b30388d8540e",
-        "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Σάββας Καλεντερίδης — Αγκάθι» οι σχέσεις Ισραήλ - Τουρκίας Ο στρατιωτικός αναλυτής, Σάββας Καλεντερίδης, για τη στάση Τραμπ απέναντι σε... - ANT1 TV",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUkNJRjZOZFN1WFdpTTJrU1ZUOFVBdk9rbU9mVVpPbG1BeGFaQUJuUFZORGxPUXR5VDBRTWhTNk5vR2daNzluT052bHlkeVYybEVoVXYzWkxYTElkV29MMXNRMVhZZVRGRVZ3cmFjWU9QTHpZVVpQdG1iMWxpVnlwWUhvdURrY2NQd1ZZN0lHeVhISVU?oc=5",
-        "source": "Analysts Watch · Greece",
-        "published": "Wed, 23 Dec 2026 17:25:00 GMT",
-        "base_score": 75,
-        "candidate_score": 85,
-        "priority": "High",
-        "matched_keywords": [
-          "Σάββας Καλεντερίδης",
-          "Σάββας Καλεντερίδης"
-        ],
-        "content_type": "analyst"
-      },
-      {
-        "external_id": "b5b8877ce0e3cdd8e0d5c3c7",
-        "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Cihat Yaycı — 'Akdeniz Bizi Ayıran Değil, Birleştiren Bir Denizdir: Türkiye ve Libya'nın Ortak Geleceği' Prof. Dr. Cihat Yaycı - Avrupa Gazete",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0VPallfdTVNSUdYelVRNEQzeGgwenItWE5xMUJlMm5sNmZaQmpfek1tWlRkQlBYeEs2Nzc0VXFJNmswMllNc0ZENzJtZldSXzNLQTlKbUdUN1ZvS0xzaTJZQlM5ODM3T2J5MnVEd01VZktmN1J5UTdJNjBqQ280SEtGcnY3aExQOF93WGtkMHU3U2o2ZE11SExqZnBpRmQycW9iaExXVFhlV1V2R2EyQkVmZkFtXzNwSW1NV2g4RHVFQkdZeHJhVms1SmZBTlhpMEE?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Wed, 23 Dec 2026 08:00:03 GMT",
-        "base_score": 75,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "Cihat Yaycı",
-          "Cihat Yaycı"
-        ],
-        "content_type": "analyst"
+        "content_type": "news"
       }
     ],
     "pontos_voice": [
-      {
-        "external_id": "24c458eb3ca17e35e531531d",
-        "mode": "pontos_voice",
-        "title": "Başkan Koçhan Maçka’nın geleceğini anlattı! Yeni yatırımlar için tarih verdi",
-        "url": "https://www.61saat.com/baskan-kochan-mackanin-gelecegini-anlatti-yeni-yatirimlar-icin-tarih-verdi",
-        "source": "61Saat Trabzon",
-        "published": "Wed, 23 Dec 2026 20:25:00 +0300",
-        "base_score": 100,
-        "candidate_score": 110,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Sümela",
-          "Sümela Manastırı",
-          "Vazelon",
-          "Vazelon Manastırı",
-          "manastır",
-          "manastır",
-          "Maçka",
-          "belediye başkanı",
-          "açıklama",
-          "anıt"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "91fe3f4159f820277f8644b8",
-        "mode": "pontos_voice",
-        "title": "Maçka Belediye Başkanı Koray Koçhan, Fikir Odası’nda yanıtlıyor: Vazelon Manastırı ne zaman turizme kazandırılacak?",
-        "url": "https://www.61saat.com/macka-belediye-baskani-koray-kochan-fikir-odasinda-yanitliyor-vazelon-manastiri-ne-zaman-turizme-kazandirilacak",
-        "source": "61Saat Trabzon",
-        "published": "Wed, 23 Dec 2026 19:04:00 +0300",
-        "base_score": 100,
-        "candidate_score": 106,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Vazelon",
-          "Vazelon Manastırı",
-          "manastır",
-          "manastır",
-          "Maçka",
-          "belediye başkanı",
-          "anıt"
-        ],
-        "content_type": "news"
-      },
       {
         "external_id": "66d46065db10edf163d0be8d",
         "mode": "pontos_voice",
@@ -500,7 +454,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Tue, 22 Dec 2026 19:29:08 GMT",
         "base_score": 100,
-        "candidate_score": 103,
+        "candidate_score": 100,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
@@ -518,29 +472,12 @@
         "source": "Greek Press Pontic Watch",
         "published": "Wed, 23 Dec 2026 19:32:52 GMT",
         "base_score": 84,
-        "candidate_score": 94,
+        "candidate_score": 90,
         "priority": "High",
         "matched_keywords": [
           "Πόντιος",
           "Τραπεζούντα",
           "Βουλή"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "c75896aec4c840d671a9b01b",
-        "mode": "pontos_voice",
-        "title": "Adrenaline Explosion: Εντυπωσιακή νίκη του Κοχλιαρίδη επί του Τούρκου Τσελίκνταλ υπό τους ήχους ποντιακής λύρας - pontosnews.gr",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXpuZkRhZS1iRFBXLU5LcW5HMHY4cFpLaWhRSmplbkZFajhZR2g4TGREUE4ydF9YSkduckE5QVJROWYxLWVqNUpZb0h2SWFmeWxoUkFzc0kwV25RRUJOSXhUUlNsSjZqdGlUMlBxdmZRODI4a19ybTRXb3QtaU0yak81RGdsMXZ4NDIyVEd3SHVPUWFPZjVXQkNSSndqNDNIYXBhOUxDbmIyWGRfbEtkMHJBNklIQUNIQkhEMzVQYzh4Y0RQ?oc=5",
-        "source": "Pontos News Watch",
-        "published": "Tue, 22 Dec 2026 20:46:22 GMT",
-        "base_score": 84,
-        "candidate_score": 87,
-        "priority": "High",
-        "matched_keywords": [
-          "Pontos",
-          "ποντιακή",
-          "λύρα"
         ],
         "content_type": "news"
       },
@@ -560,10 +497,83 @@
           "λύρα"
         ],
         "content_type": "news"
+      },
+      {
+        "external_id": "c65a19ae0f54007bb5e5d9aa",
+        "mode": "pontos_voice",
+        "title": "Τα κάλαντα της Κατοχής: Όταν τα παιδιά της Κατερίνης αγόρασαν τρόφιμα για την Αθήνα – Η αλληλεγγύη της ποντιακής κοινότητας - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjJ1VnREVDJDb0F3SjdiZTdkWDNNM0N3V2hIaks3bThZS3VEaDZQcDhWSi1PRThiQU00SWw0WTFBRndjT1pYc2RYaUZCdGE0clFZcW5FWEhqTW1sUG1oaldxMzJsbDdSZTFtNmE5N0dMeTMzTnVoUHVIalA2XzdONXpLR2FuRnNnd1hjLWs3Vzhfa2Y1S2g0eDNOcGlEbU5BMjVxb2R0QmVydTQ?oc=5",
+        "source": "Pontos News Watch",
+        "published": "Tue, 22 Dec 2026 08:37:25 GMT",
+        "base_score": 72,
+        "candidate_score": 72,
+        "priority": "High",
+        "matched_keywords": [
+          "Pontos",
+          "ποντιακή"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "2ffacb90c698ef034960ed1a",
+        "mode": "pontos_voice",
+        "title": "Trabzon'da kültürel miras sergisi! El emeği ürünler satışa sunuldu - Haber61",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkptemJRc3ZaTUVCWWgxSUFwV3puWGsyS2RpV0pqcnZHVnBwN19qMENEXzN2d0sxQlAxWlV0cmZwZjVQZ29PYXM5RUJMVVZBa2luN1EwbHBVdUNoT3AyUVBzNHBxcGpWVXVmVU5Xa3BlbkR0djIwaGI0TklCVjAwTThwUWVzTUpmSTNhOGhRbjROZlZGSDVLc3p4WUEtYzZ0b3Rmcm1zSQ?oc=5",
+        "source": "Haber61 Trabzon",
+        "published": "Wed, 23 Dec 2026 05:59:37 GMT",
+        "base_score": 64,
+        "candidate_score": 67,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Trabzon",
+          "kültür",
+          "kültürel miras",
+          "Trabzon"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "6e2c0fd868d7952762e0c161",
+        "mode": "pontos_voice",
+        "title": "Με λύρα, τραγούδι και χορό ο χριστουγεννιάτικος χορός των Ποντίων στο Αμύνταιο - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRjE4Q3VNalJQQjMtZ0dpak5xYVBabl9CNXN3QVJyMGg4R1hZbG10cEJYSXhRaUc0NlZaNDB6Tmdjd2lHWHc2bnZsc1hXbTFnYUV2MHVqeUMtM1E0ZldrZUkweGEyMmxPbHhkMllHbTk4aDlJa0JTWWtzdUN2RmFtNEZKSWozMkkzYm8xa2w0SlB1M2VyZjNWZTdQeFBlMGJTWklid0pwQ3lrY21O?oc=5",
+        "source": "Greek Press Pontic Culture Watch",
+        "published": "Wed, 23 Dec 2026 15:32:17 GMT",
+        "base_score": 59,
+        "candidate_score": 65,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Pontos",
+          "χορός",
+          "λύρα",
+          "τραγούδι"
+        ],
+        "content_type": "news"
       }
     ]
   },
   "items": [
+    {
+      "external_id": "5d42fed5721f288ee6b7fd4f",
+      "mode": "sportdog",
+      "title": "Olympiacos Reportedly Opens Transfer Talks for Newell’s Captain Luca Regiardo - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUlMeGRvN2h0cnZKSU0xWmRwbHdWNUVsdEpuTXQwQzdhZUZuX0hHMmlMQVotdGhQLVVWdUNGMGZtUm02ZUdSOWdxU3hUTEJlekk1RGs3WmpTem1JOFpqczRIR0h5SVpIc1JDT1Nlbmc2OUtfMU9OeHFxVC1tRjdLVlI4N3puOWtBSVRab1o4cDhwa1A2ckVYZnJwUWMxeEk?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Thu, 24 Dec 2026 03:52:00 GMT",
+      "base_score": 69,
+      "candidate_score": 99,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Olympiacos",
+        "transfer",
+        "talks"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "Olympiacos",
+      "readiness": "READY",
+      "needs_second_source": false
+    },
     {
       "external_id": "654ff553a44bd3f6692fdca5",
       "mode": "sportdog",
@@ -572,7 +582,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Wed, 23 Dec 2026 18:08:00 GMT",
       "base_score": 62,
-      "candidate_score": 88,
+      "candidate_score": 84,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -581,29 +591,8 @@
       "content_type": "news",
       "editorial_type": "Team News",
       "team": "AEK",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "8730488e46bc3f0ebd23c646",
-      "mode": "sportdog",
-      "title": "Ali Ávila, Querétaro's Striker, Catches the Eye of Greek Giants AEK Athens and Panathinaikos - Soy Futbol",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZVROMFBvQjRnSWhnTlBLc05yZ2podHFkUXVELVZOWnI0ZEJwNENzMTZlMWdUamdhUjZpeS10a2hSUU15Y3VuVmtnQ1J1RjRrQjN3S2pUeHV1elpOOHdZbXcydVhXb0kzdWJHVDlDWkx0eFBmR1VnNU96YnFqSkh6VGc4VEVVVVdrQVRLTEl5R1ZxYlpRYU5XbWZnYnl3OHhBbXRNbXY5S0VNckNFellKdWxHeEJzZzlLd0ZHbUhGODIzZnlkVDk2aVJ1Ukh5ZVpJUzlJMEZaSzMyWVdndkE?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Tue, 22 Dec 2026 17:26:25 GMT",
-      "base_score": 70,
-      "candidate_score": 86,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "Panathinaikos",
-        "striker"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "AEK",
-      "readiness": "READY",
-      "needs_second_source": false
+      "readiness": "VERIFY",
+      "needs_second_source": true
     },
     {
       "external_id": "68e46b710b11649f6679cab2",
@@ -653,7 +642,7 @@
       "source": "TransferFeed Greek Super League",
       "published": "Wed, 23 Dec 2026 12:55:13 GMT",
       "base_score": 58,
-      "candidate_score": 84,
+      "candidate_score": 81,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
@@ -673,7 +662,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Wed, 23 Dec 2026 09:11:31 GMT",
       "base_score": 62,
-      "candidate_score": 84,
+      "candidate_score": 81,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -693,7 +682,7 @@
       "source": "TransferFeed Greek Super League",
       "published": "Wed, 23 Dec 2026 08:58:44 GMT",
       "base_score": 58,
-      "candidate_score": 84,
+      "candidate_score": 81,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -706,34 +695,14 @@
       "needs_second_source": true
     },
     {
-      "external_id": "1e59893d33940a8a05798bec",
-      "mode": "sportdog",
-      "title": "Alí Ávila Transfer from Querétaro to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVmZiVlJqcDZUaVZKZW5vOXA4V2lvQ0F0YW40OFA0RmxKdlBfUDRCU1lTekFma3dhZ3FhNVkwbng1LWR3SFBVNldqcEkxOHVtRzNRR21id1QwQTRqdy1VUV9ZMVRvaVRtN2g2cGJjSktTWHQyeWNGSUFBUl93Z1BqczJCaHJ3R3ZEeDVsWUx1MA?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Tue, 22 Dec 2026 14:41:42 GMT",
-      "base_score": 58,
-      "candidate_score": 78,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
       "external_id": "40d005d91e8023b9a0b57888",
       "mode": "sportdog",
       "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head - BBC",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudFl0QWFxcl9KalNpaDVOaDZlUURvVXY5cUNjS2xUTGRDb2hMeXQwdHZCVU5EN01GdjVhVV9Pc2xDSlhPLWN1b1JHSFpUcGpZalNlc29HSDd5eE1Eb2M1SVBHRTZxUQ?oc=5",
       "source": "AEK Rumour Watch",
-      "published": "Wed, 23 Dec 2026 21:34:33 GMT",
+      "published": "Thu, 24 Dec 2026 06:41:33 GMT",
       "base_score": 56,
-      "candidate_score": 74,
+      "candidate_score": 79,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -746,6 +715,26 @@
       "needs_second_source": true
     },
     {
+      "external_id": "09d2230d9a1db2caadf1896b",
+      "mode": "sportdog",
+      "title": "Panathinaikos Lead Greek Super League Standings After 15 Matches - SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObG50YmlrelBXWDI0ak9hMXJ6Qm5WdkpyRE5oTE9ESzRjdlItajJDUUhnWGVEaFhhc1BTbjktdTNMTjVaemhadDJ5U2ZIZngwMkxMX0FTQXI5ZkY2NHFWSm9pUUJlVkJtZ21wRjNJQU5FSDlKS2VudXlpNHc1OHB6X0pGcDdzZHVZZ004Um1zQVRWblJhS2c?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Wed, 23 Dec 2026 20:40:16 GMT",
+      "base_score": 56,
+      "candidate_score": 70,
+      "priority": "High",
+      "matched_keywords": [
+        "Panathinaikos",
+        "Super League"
+      ],
+      "content_type": "news",
+      "editorial_type": "Match / Analysis",
+      "team": "Panathinaikos",
+      "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
       "external_id": "1e3d3f791eaee896c0a3157d",
       "mode": "sportdog",
       "title": "Olympiakos and AEK Athens Share Points in 1-1 Greek Super League Draw - gadget.qoo10.co.id",
@@ -753,7 +742,7 @@
       "source": "AEK Rumour Watch",
       "published": "Wed, 23 Dec 2026 20:31:34 GMT",
       "base_score": 56,
-      "candidate_score": 74,
+      "candidate_score": 70,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -773,7 +762,7 @@
       "source": "AEK Rumour Watch",
       "published": "Wed, 23 Dec 2026 20:29:00 GMT",
       "base_score": 56,
-      "candidate_score": 74,
+      "candidate_score": 70,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -793,7 +782,7 @@
       "source": "AEK Rumour Watch",
       "published": "Wed, 23 Dec 2026 20:28:00 GMT",
       "base_score": 56,
-      "candidate_score": 74,
+      "candidate_score": 70,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -806,22 +795,21 @@
       "needs_second_source": true
     },
     {
-      "external_id": "8865819f6f328ec7a9a015a3",
+      "external_id": "ead95b746cd401b76702d744",
       "mode": "sportdog",
-      "title": "Why Nottingham Forest Cannot Play Olympiacos Midfielder This Season - roundtable.io",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVpqLUJ1UERvX1ZtWE54elJvUXBPQ3l2U1ItcURyVjBrV1pUQ0xyYkJ4bVpfeTJ2N2EzWjI1Y2N0bVkxY3ZpMzZ5ZXpfVGM4aklHWFhHTmpVV2h3czBrbkxJTjFra2VzdUZmanZ0cS1nN19uX0hoU1JTX3FRb2VyWldINnMwdUhoQmpSVld2UDdEeWU2Rl9DdkdtS0V0MlhtSzVrVHlDcDd0aHlqVi1VLXJISzlaUzk2MF9NaGVaVWNpUQ?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Wed, 23 Dec 2026 13:25:37 GMT",
-      "base_score": 39,
-      "candidate_score": 53,
+      "title": "Dubai stuns Panathinaikos as Okobo and Blossomgame deliver late - TalkBasket.net",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdDRmcGJVOEpmMGJVYzlicko3X1FzZXFpdzNKa1FFZEtDbGttZ25wZDZjdG1sTUI0al9Ud09odG1FWjFiN3htaDNvaVdTQ05BNUZST3RERU9rcUxERlNRTklRUnprSjJLZVR4dWlMVGJybmNsajZfcXU2U2ZGcWZkaE5mTkNxai1PaWdNa3o1TF8tQ2NEVnd1UXJocTdNQQ?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Thu, 24 Dec 2026 05:31:10 GMT",
+      "base_score": 31,
+      "candidate_score": 54,
       "priority": "Normal",
       "matched_keywords": [
-        "Olympiacos",
-        "midfielder"
+        "Panathinaikos"
       ],
       "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
+      "editorial_type": "Match / Analysis",
+      "team": "Panathinaikos",
       "readiness": "WATCH",
       "needs_second_source": true
     },
@@ -833,7 +821,7 @@
       "source": "Sportdog Greek Transfer Scenarios",
       "published": "Tue, 22 Dec 2026 19:59:58 GMT",
       "base_score": 39,
-      "candidate_score": 50,
+      "candidate_score": 47,
       "priority": "Normal",
       "matched_keywords": [
         "Ολυμπιακός"
@@ -852,7 +840,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Wed, 23 Dec 2026 20:00:05 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos"
@@ -862,6 +850,24 @@
       "team": "Panathinaikos",
       "readiness": "WATCH",
       "needs_second_source": true
+    },
+    {
+      "external_id": "2920abebf8d8c60266e25ab9",
+      "mode": "geopolitico",
+      "title": "Explained: Why a potential India–Cyprus BrahMos deal has alarmed Turkiye - DD News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFhmTTl4MnVQUGU0NGVFQVhxTkJMcUdiMVllMVBrNzN2QlZ6bTdkdlBBTnJFbTZrUUo0TVZUZnJYTmpCRF9KdUxhamI2VF9Jenk2MGVmOUltUTYwOVJtUXpPMUltbWhSZTFsaHRFSzd0UVprM002SVFtRU13NUpVWnlXNDlnbV9Ra1hocDZpbmpacTFtNDVEVlY5Skl3Zw?oc=5",
+      "source": "Greece India Strategic Watch",
+      "published": "Wed, 23 Dec 2026 19:34:44 GMT",
+      "base_score": 100,
+      "candidate_score": 106,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "India",
+        "Cyprus",
+        "BrahMos",
+        "Turkiye"
+      ],
+      "content_type": "news"
     },
     {
       "external_id": "ef8970917c1e2c1942c5bde7",
@@ -884,21 +890,52 @@
       "content_type": "news"
     },
     {
-      "external_id": "cf9c0ef715996e53519fa06b",
+      "external_id": "c36df7c9cbff8b91d11837b5",
       "mode": "geopolitico",
-      "title": "Güney Kıbrıs’tan Girit’e feribot seferi için yeni girişim - Bağımsız Gazete",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjJScW9mQVF2MWRHMm5KZUZzSmJFSmhjU3ZPbVdtOFUwRGwzVE9XUmlCQV9POEVBSjZVODUxTUwzWHZ0T0NrVXNJT3pXbHV1enRLVUJ0WmhPem1uc1Q1TllZMXRIb2ZDU3Zfb0ZpdkNCb0tfUHRVTHQ0ZVJIRklibEpST2FvMXM?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Wed, 23 Dec 2026 07:42:00 GMT",
-      "base_score": 94,
-      "candidate_score": 100,
-      "priority": "URGENT",
+      "title": "[ANALYST WATCH] Abdulkadir Selvi — Abdulkadir Selvi'den Ekrem İmamoğlu ve Özgür Özel hakkında diploma ve adaylık iddiası - Şok Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR3hSdVV3NWVBTUlmaHJuZUFZVE1vQV84bXotcW9kR0F3SHBGOEtOX3ZsQUxwbVNlbU85VVphd3V0aG11QXJrY0dhbGFTTGNpcmZtVExhSDZkalJqWDBhOXBIVU1kWWw4eVQtYmFsbFNnUGV2STdwRm9lUW5GODI2bElZT3JqM2RTTkJaN2N3UFpPdjVIZVhseXZfRGctbXFTeWtXdWxETGlYTWlieXV6N3MtTzJ2S3RtWE5iVXVpNXpZMUVOMWhEZg?oc=5",
+      "source": "Analysts Watch · Turkey",
+      "published": "Thu, 24 Dec 2026 05:32:00 GMT",
+      "base_score": 75,
+      "candidate_score": 90,
+      "priority": "High",
       "matched_keywords": [
-        "Kıbrıs",
-        "Güney Kıbrıs",
-        "Girit"
+        "Abdulkadir Selvi",
+        "Abdulkadir Selvi"
       ],
-      "content_type": "turkey_greece"
+      "content_type": "analyst"
+    },
+    {
+      "external_id": "1644910ae1a7e010d5068072",
+      "mode": "geopolitico",
+      "title": "[ANALYST WATCH] Abdulkadir Selvi — YENİ Parti kulislerinde diploma tartışması! Abdulkadir Selvi: İmamoğlu üç noktada rahatsız oldu - CNN Türk",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmh6Nkx6VHdYOEtPTXhRUUNZV0xsS1ZfaVYwb3luUnE3THR0WmZRUVk2S3BXWnJ2UVJUd185QVNrVzQ0dlBmUjUwNG9nSFJBbHRjSHRCb1pyTE1JLW5Zc0lSdml0NUFjV1dSMlowZnhhUmlHa3d4NnJBUE9jbDZ5dTdJSHp1NFFJTGp0Q3hVWGZjYW5oS3NRNWRLcUVMemJKWnBmSEIyRkd4UHVlUkZlYjJEajc1Qi1QQXp6WWEyaw?oc=5",
+      "source": "Analysts Watch · Turkey",
+      "published": "Thu, 24 Dec 2026 05:20:00 GMT",
+      "base_score": 75,
+      "candidate_score": 90,
+      "priority": "High",
+      "matched_keywords": [
+        "Abdulkadir Selvi",
+        "Abdulkadir Selvi"
+      ],
+      "content_type": "analyst"
+    },
+    {
+      "external_id": "e7137034ad8e6fd8f6289b34",
+      "mode": "geopolitico",
+      "title": "[ANALYST WATCH] Cem Gürdeniz — İsrail, Akdeniz'de Türkiye için çok ciddi rakip | Montrö 90 yaşında | Cem Gürdeniz - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpYzdhWWpkZ0I1UzFQQjFwUVRGbjYxYkwtSFJoOXgtTW9VTGU5SFAwRHNrWE84eXlzSUJ3?oc=5",
+      "source": "Analysts Watch · Turkey",
+      "published": "Thu, 24 Dec 2026 05:00:17 GMT",
+      "base_score": 75,
+      "candidate_score": 90,
+      "priority": "High",
+      "matched_keywords": [
+        "Cem Gürdeniz",
+        "Cem Gürdeniz"
+      ],
+      "content_type": "analyst"
     },
     {
       "external_id": "773394dd1ca1d1c79dc1ba8d",
@@ -918,130 +955,36 @@
       "content_type": "news"
     },
     {
-      "external_id": "ca213b03667a41164e3d6712",
+      "external_id": "a8ced33b088eca695f2f4af2",
       "mode": "geopolitico",
-      "title": "Yunanistan Savunma Bakanı Dendias'ın Hürmüz Boğazı gafı gündem oldu: Türkiye örneği yeniden hatırlatıldı - TRHaber",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOXBRdUZ0UUw1ak5MT24zNE1uMnpTRm40VDhQRFgzLWVjYWt2M0JCRmxZQTFWaktOSXdtaFdZeVBEdEVQY2hyTmJnYUJLMjkxWmhYcnM0S091MkpndjFxaG1iRm5hM1ZWZW9idnhiaXplYlJiWUljTWo0d0ZhTWFIZ0FmZXY1UGV2akZiX3l3ZlZVTURtOWJHN0RERzdDRDV4NTlSRGJSRXZXYldzTWtBN0pCQ1Z4VHNfZlBrU2JFWlhEOGdIc3lCZGlReE5qcklkdXEzbE5wQkRHQk01V0JRWA?oc=5",
-      "source": "Turkish Greek Defence Watch",
-      "published": "Wed, 23 Dec 2026 09:22:00 GMT",
-      "base_score": 81,
+      "title": "113 disappearances, railway disruptions expose Balochistan turmoil as Pakistan blames India - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZUt6Nk1jalV1Y0ZPb3l2cEFvRThrVW1XTWw0QVdhellHSWdhM2lzY1NHSzVuenRnU0dVbENBNnhLdkM0NEw2dHMwWm5nc1RNMXJkSVUwazdSa2N3NHBUMHB4VlFQZnRwbjM4NlJwTGVUWDRTaFRmYVhRbXNmbUVQSWo4YkFHYjFOQWVJc0wxUktzNURPZ1ZtMUMxQnJoZENNSFRtVkxKUWJndHM5OHdjY1JEb24zcTNLOThzU292TDFaaFhaQm1RZlJqR2RVTTVOcndBYTljRThmSmF0Zmd4V0ZRVdIB6AFBVV95cUxOMG9Edm9HX0M2Vm9GVF9oTjR5RVhUUzAybzJoa2loNnppdkZtWkI1NVZwYUtrVkRkRjRIYXlZZFVvZFd6ejVvTm9wMDJmVC1aVTc0UkVDdGVmOU93MURqUU40eklLeDJEMmJaZVB1NDlQcFhRZmV0OWFvekFGZExydk1HdFRINHl2UEZKTjFFeVhwSGxDSDR2V1JNVEt1WVNfb2ZGRXhMZk9SbVJEeTB1b3RiZVkyUmN6UzY3S0hsaFlRNER0Z2ZFbGM0aUIzOEN0V0FocXMxWGo3cnhZckk5VzRCRWpWOW1J?oc=5",
+      "source": "Pakistan Security Watch",
+      "published": "Thu, 24 Dec 2026 06:58:34 GMT",
+      "base_score": 72,
       "candidate_score": 87,
       "priority": "High",
       "matched_keywords": [
-        "Yunanistan",
-        "Dendias",
-        "savunma"
-      ],
-      "content_type": "turkey_greece"
-    },
-    {
-      "external_id": "1888d4883d311e0a515df7e5",
-      "mode": "geopolitico",
-      "title": "Pakistan Strikes TTP Training Camps in Afghanistan’s Paktika, over 21 Terrorists Killed - Balochistan Pulse",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDlaQmE4c3djUXlEcEtJSk9pQXQyRDRsNE5PbXRnR1E1b2stTXlCaUgzb1ZwYzB4dnVYVzNJV0cwRk1QWVFiVWJnRnlQUm5pdjRzZ2R3UTBtWld3MWR6WmRZWHcwY0MtVnRVU2ZPTnVETnlPQmlsU0p1emMyek5yX29WYUt5UnlTZUgtamhEaXV1QkJITFdLVTFmWWtXTUIzaXZtVnExNNIBpwFBVV95cUxNSDlaQmE4c3djUXlEcEtJSk9pQXQyRDRsNE5PbXRnR1E1b2stTXlCaUgzb1ZwYzB4dnVYVzNJV0cwRk1QWVFiVWJnRnlQUm5pdjRzZ2R3UTBtWld3MWR6WmRZWHcwY0MtVnRVU2ZPTnVETnlPQmlsU0p1emMyek5yX29WYUt5UnlTZUgtamhEaXV1QkJITFdLVTFmWWtXTUIzaXZtVnExNA?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Wed, 23 Dec 2026 08:05:27 GMT",
-      "base_score": 80,
-      "candidate_score": 86,
-      "priority": "High",
-      "matched_keywords": [
+        "India",
         "Pakistan",
-        "TTP",
-        "Balochistan",
-        "training"
+        "Balochistan"
       ],
       "content_type": "news"
     },
     {
-      "external_id": "f2905e4da850a535559de0a6",
+      "external_id": "daae798ec6d7687ec4a20486",
       "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Cihat Yaycı — Amiral Cihat Yaycı’dan Trablus’ta stratejik temaslar: 'Türkiye ve Libya denizden komşu, tarihten kardeştir' - GZT",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaVZ6Y05idmdBeWg3eFprRjlKMDU0Qms1T3Y2WnJWT0tKaERSbG9XazVpTDk5dUJNS3VQOG9QUjZzTGNMdjN3c0NNdUczVEJOeFZ4ZXd2WE4ya2ItS1g2c3RuWlc2TFVrVzA0Z3M4a0dnNmJrOFJUNG5UdEtTb21TTGN6VFl5WF9yS3FaeHRnYkhQcF9hNmEwamhyd0dGcWNzSHNNeF9wYWI1bnJQNWNUNWVfblpoX2p2NTRqbmZfdHF4Y2xOTkNQLUdZN2dVUUhUSnc?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Wed, 23 Dec 2026 19:02:09 GMT",
-      "base_score": 75,
-      "candidate_score": 85,
+      "title": "Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0tPcmJ5NFdyV2xkdWI3ZFJLbl9HV1VZX1RNNE5lY0YwZ0J6ZVlkRmUxM0RKblM5SE5KQ2VBS1JwUElBbzJzUW1CODBHZXFXcWhYTUdLbmV2VW54ajlnU2lRV1owaFlNYnVmdzVSa0lKR1o1dW9qOVZ6R3ZwMmlVUy01dW5KSzkxUWNWbkRNN3A5bHJGZm1yM2tGWQ?oc=5",
+      "source": "Pakistan Security Watch",
+      "published": "Thu, 24 Dec 2026 06:38:11 GMT",
+      "base_score": 72,
+      "candidate_score": 87,
       "priority": "High",
       "matched_keywords": [
-        "Cihat Yaycı",
-        "Cihat Yaycı"
-      ],
-      "content_type": "analyst"
-    },
-    {
-      "external_id": "4374aa9153b5b30388d8540e",
-      "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Σάββας Καλεντερίδης — Αγκάθι» οι σχέσεις Ισραήλ - Τουρκίας Ο στρατιωτικός αναλυτής, Σάββας Καλεντερίδης, για τη στάση Τραμπ απέναντι σε... - ANT1 TV",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUkNJRjZOZFN1WFdpTTJrU1ZUOFVBdk9rbU9mVVpPbG1BeGFaQUJuUFZORGxPUXR5VDBRTWhTNk5vR2daNzluT052bHlkeVYybEVoVXYzWkxYTElkV29MMXNRMVhZZVRGRVZ3cmFjWU9QTHpZVVpQdG1iMWxpVnlwWUhvdURrY2NQd1ZZN0lHeVhISVU?oc=5",
-      "source": "Analysts Watch · Greece",
-      "published": "Wed, 23 Dec 2026 17:25:00 GMT",
-      "base_score": 75,
-      "candidate_score": 85,
-      "priority": "High",
-      "matched_keywords": [
-        "Σάββας Καλεντερίδης",
-        "Σάββας Καλεντερίδης"
-      ],
-      "content_type": "analyst"
-    },
-    {
-      "external_id": "b5b8877ce0e3cdd8e0d5c3c7",
-      "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Cihat Yaycı — 'Akdeniz Bizi Ayıran Değil, Birleştiren Bir Denizdir: Türkiye ve Libya'nın Ortak Geleceği' Prof. Dr. Cihat Yaycı - Avrupa Gazete",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0VPallfdTVNSUdYelVRNEQzeGgwenItWE5xMUJlMm5sNmZaQmpfek1tWlRkQlBYeEs2Nzc0VXFJNmswMllNc0ZENzJtZldSXzNLQTlKbUdUN1ZvS0xzaTJZQlM5ODM3T2J5MnVEd01VZktmN1J5UTdJNjBqQ280SEtGcnY3aExQOF93WGtkMHU3U2o2ZE11SExqZnBpRmQycW9iaExXVFhlV1V2R2EyQkVmZkFtXzNwSW1NV2g4RHVFQkdZeHJhVms1SmZBTlhpMEE?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Wed, 23 Dec 2026 08:00:03 GMT",
-      "base_score": 75,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "Cihat Yaycı",
-        "Cihat Yaycı"
-      ],
-      "content_type": "analyst"
-    },
-    {
-      "external_id": "24c458eb3ca17e35e531531d",
-      "mode": "pontos_voice",
-      "title": "Başkan Koçhan Maçka’nın geleceğini anlattı! Yeni yatırımlar için tarih verdi",
-      "url": "https://www.61saat.com/baskan-kochan-mackanin-gelecegini-anlatti-yeni-yatirimlar-icin-tarih-verdi",
-      "source": "61Saat Trabzon",
-      "published": "Wed, 23 Dec 2026 20:25:00 +0300",
-      "base_score": 100,
-      "candidate_score": 110,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Sümela",
-        "Sümela Manastırı",
-        "Vazelon",
-        "Vazelon Manastırı",
-        "manastır",
-        "manastır",
-        "Maçka",
-        "belediye başkanı",
-        "açıklama",
-        "anıt"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "91fe3f4159f820277f8644b8",
-      "mode": "pontos_voice",
-      "title": "Maçka Belediye Başkanı Koray Koçhan, Fikir Odası’nda yanıtlıyor: Vazelon Manastırı ne zaman turizme kazandırılacak?",
-      "url": "https://www.61saat.com/macka-belediye-baskani-koray-kochan-fikir-odasinda-yanitliyor-vazelon-manastiri-ne-zaman-turizme-kazandirilacak",
-      "source": "61Saat Trabzon",
-      "published": "Wed, 23 Dec 2026 19:04:00 +0300",
-      "base_score": 100,
-      "candidate_score": 106,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Vazelon",
-        "Vazelon Manastırı",
-        "manastır",
-        "manastır",
-        "Maçka",
-        "belediye başkanı",
-        "anıt"
+        "India",
+        "Pakistan",
+        "Balochistan"
       ],
       "content_type": "news"
     },
@@ -1053,7 +996,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Tue, 22 Dec 2026 19:29:08 GMT",
       "base_score": 100,
-      "candidate_score": 103,
+      "candidate_score": 100,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
@@ -1071,29 +1014,12 @@
       "source": "Greek Press Pontic Watch",
       "published": "Wed, 23 Dec 2026 19:32:52 GMT",
       "base_score": 84,
-      "candidate_score": 94,
+      "candidate_score": 90,
       "priority": "High",
       "matched_keywords": [
         "Πόντιος",
         "Τραπεζούντα",
         "Βουλή"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "c75896aec4c840d671a9b01b",
-      "mode": "pontos_voice",
-      "title": "Adrenaline Explosion: Εντυπωσιακή νίκη του Κοχλιαρίδη επί του Τούρκου Τσελίκνταλ υπό τους ήχους ποντιακής λύρας - pontosnews.gr",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXpuZkRhZS1iRFBXLU5LcW5HMHY4cFpLaWhRSmplbkZFajhZR2g4TGREUE4ydF9YSkduckE5QVJROWYxLWVqNUpZb0h2SWFmeWxoUkFzc0kwV25RRUJOSXhUUlNsSjZqdGlUMlBxdmZRODI4a19ybTRXb3QtaU0yak81RGdsMXZ4NDIyVEd3SHVPUWFPZjVXQkNSSndqNDNIYXBhOUxDbmIyWGRfbEtkMHJBNklIQUNIQkhEMzVQYzh4Y0RQ?oc=5",
-      "source": "Pontos News Watch",
-      "published": "Tue, 22 Dec 2026 20:46:22 GMT",
-      "base_score": 84,
-      "candidate_score": 87,
-      "priority": "High",
-      "matched_keywords": [
-        "Pontos",
-        "ποντιακή",
-        "λύρα"
       ],
       "content_type": "news"
     },
@@ -1111,6 +1037,58 @@
         "ποντιακή",
         "ποντιακή λύρα",
         "λύρα"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "c65a19ae0f54007bb5e5d9aa",
+      "mode": "pontos_voice",
+      "title": "Τα κάλαντα της Κατοχής: Όταν τα παιδιά της Κατερίνης αγόρασαν τρόφιμα για την Αθήνα – Η αλληλεγγύη της ποντιακής κοινότητας - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZjJ1VnREVDJDb0F3SjdiZTdkWDNNM0N3V2hIaks3bThZS3VEaDZQcDhWSi1PRThiQU00SWw0WTFBRndjT1pYc2RYaUZCdGE0clFZcW5FWEhqTW1sUG1oaldxMzJsbDdSZTFtNmE5N0dMeTMzTnVoUHVIalA2XzdONXpLR2FuRnNnd1hjLWs3Vzhfa2Y1S2g0eDNOcGlEbU5BMjVxb2R0QmVydTQ?oc=5",
+      "source": "Pontos News Watch",
+      "published": "Tue, 22 Dec 2026 08:37:25 GMT",
+      "base_score": 72,
+      "candidate_score": 72,
+      "priority": "High",
+      "matched_keywords": [
+        "Pontos",
+        "ποντιακή"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "2ffacb90c698ef034960ed1a",
+      "mode": "pontos_voice",
+      "title": "Trabzon'da kültürel miras sergisi! El emeği ürünler satışa sunuldu - Haber61",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkptemJRc3ZaTUVCWWgxSUFwV3puWGsyS2RpV0pqcnZHVnBwN19qMENEXzN2d0sxQlAxWlV0cmZwZjVQZ29PYXM5RUJMVVZBa2luN1EwbHBVdUNoT3AyUVBzNHBxcGpWVXVmVU5Xa3BlbkR0djIwaGI0TklCVjAwTThwUWVzTUpmSTNhOGhRbjROZlZGSDVLc3p4WUEtYzZ0b3Rmcm1zSQ?oc=5",
+      "source": "Haber61 Trabzon",
+      "published": "Wed, 23 Dec 2026 05:59:37 GMT",
+      "base_score": 64,
+      "candidate_score": 67,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Trabzon",
+        "kültür",
+        "kültürel miras",
+        "Trabzon"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "6e2c0fd868d7952762e0c161",
+      "mode": "pontos_voice",
+      "title": "Με λύρα, τραγούδι και χορό ο χριστουγεννιάτικος χορός των Ποντίων στο Αμύνταιο - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRjE4Q3VNalJQQjMtZ0dpak5xYVBabl9CNXN3QVJyMGg4R1hZbG10cEJYSXhRaUc0NlZaNDB6Tmdjd2lHWHc2bnZsc1hXbTFnYUV2MHVqeUMtM1E0ZldrZUkweGEyMmxPbHhkMllHbTk4aDlJa0JTWWtzdUN2RmFtNEZKSWozMkkzYm8xa2w0SlB1M2VyZjNWZTdQeFBlMGJTWklid0pwQ3lrY21O?oc=5",
+      "source": "Greek Press Pontic Culture Watch",
+      "published": "Wed, 23 Dec 2026 15:32:17 GMT",
+      "base_score": 59,
+      "candidate_score": 65,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Pontos",
+        "χορός",
+        "λύρα",
+        "τραγούδι"
       ],
       "content_type": "news"
     }
