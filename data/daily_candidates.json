@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:57:41.531427+00:00",
+  "generated_at": "2026-12-24T01:24:12.992750+00:00",
   "counts": {
     "sportdog": 15,
     "geopolitico": 8,
@@ -15,7 +15,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Wed, 23 Dec 2026 18:08:00 GMT",
         "base_score": 62,
-        "candidate_score": 93,
+        "candidate_score": 88,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -35,7 +35,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Tue, 22 Dec 2026 17:26:25 GMT",
         "base_score": 70,
-        "candidate_score": 89,
+        "candidate_score": 86,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -56,7 +56,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Wed, 23 Dec 2026 17:24:00 GMT",
         "base_score": 62,
-        "candidate_score": 88,
+        "candidate_score": 84,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -65,8 +65,8 @@
         "content_type": "news",
         "editorial_type": "Team News",
         "team": "AEK",
-        "readiness": "READY",
-        "needs_second_source": false
+        "readiness": "VERIFY",
+        "needs_second_source": true
       },
       {
         "external_id": "ac5c113c9d2523798d6c4968",
@@ -76,7 +76,7 @@
         "source": "TransferFeed Greek Super League",
         "published": "Wed, 23 Dec 2026 15:23:20 GMT",
         "base_score": 58,
-        "candidate_score": 88,
+        "candidate_score": 84,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
@@ -85,8 +85,8 @@
         "content_type": "news",
         "editorial_type": "Transfer Report",
         "team": "Panathinaikos",
-        "readiness": "READY",
-        "needs_second_source": false
+        "readiness": "VERIFY",
+        "needs_second_source": true
       },
       {
         "external_id": "35508a66734bcd6804677990",
@@ -134,7 +134,7 @@
         "title": "Mateo Ponte Transfer from Botafogo to AEK Athens - TransferFeed",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWjBPZjFsckM0SDNQa2xBd3M0MDJldHRseUxVdzRZOWdZeUd3alh1MkE4RllpUW5jbmlyN3pGeTZtRFpIWV9jS0VrTjdBVnRFampqa2NGcVVWZEpGTXNYZE96VmJfMGtuS2J5dmhTN2RQeHR3TFdLY09BbFpkc1BhRUJoUzdodkMyMXFISFp3?oc=5",
         "source": "TransferFeed Greek Super League",
-        "published": "Wed, 23 Dec 2026 08:55:06 GMT",
+        "published": "Wed, 23 Dec 2026 08:58:44 GMT",
         "base_score": 58,
         "candidate_score": 84,
         "priority": "High",
@@ -144,66 +144,6 @@
         ],
         "content_type": "news",
         "editorial_type": "Transfer Report",
-        "team": "AEK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "38a5074b8bb935e6f4832a7a",
-        "mode": "sportdog",
-        "title": "Olympiakos Host AEK Athens in Crucial Greek Super League Derby - bsinews.id",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTUDR3Z20wMVp3dzFCZzdvMFVCSDRUclRENmRhX3JVM0o0T01CVlBkYVpZc1p6ZVRfQTh5TzFfTkVfLXp3MkdMX1A5OUtMQ19BazBaTE1NODloSTBVS0pjODAzUkk?oc=5",
-        "source": "AEK Rumour Watch",
-        "published": "Wed, 23 Dec 2026 20:29:00 GMT",
-        "base_score": 56,
-        "candidate_score": 79,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "Super League"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "AEK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "59600d46e2d29c54c20bd370",
-        "mode": "sportdog",
-        "title": "Olympiakos Piraeus vs AEK Athens: Hosts tipped to edge Greek Super League derby - SSBCrack",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlhUbnBJaWw3TXppUTE0VFpYY1RlRGNIR1NFR3FadzN0VlZidVY4Q1JYVHM3RnVkRHpNWHExMUo5RFNVTW9NVmdjWkNYb1RFWXVsV1cxaTdyWmxKbWd1bXo2d1hrMHdMU3lfNlktX0NGaU5qU3MxamxVR2ZnTldYVUVxN3dZdXY4SmNHeE9DUG5zOTBwLVBnUXFXendlNF9BRGRfLTdpMTQ?oc=5",
-        "source": "AEK Rumour Watch",
-        "published": "Wed, 23 Dec 2026 19:15:15 GMT",
-        "base_score": 56,
-        "candidate_score": 79,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "Super League"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "AEK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "40d005d91e8023b9a0b57888",
-        "mode": "sportdog",
-        "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudFl0QWFxcl9KalNpaDVOaDZlUURvVXY5cUNjS2xUTGRDb2hMeXQwdHZCVU5EN01GdjVhVV9Pc2xDSlhPLWN1b1JHSFpUcGpZalNlc29HSDd5eE1Eb2M1SVBHRTZxUQ?oc=5",
-        "source": "AEK Rumour Watch",
-        "published": "Wed, 23 Dec 2026 18:32:52 GMT",
-        "base_score": 56,
-        "candidate_score": 79,
-        "priority": "High",
-        "matched_keywords": [
-          "AEK",
-          "Super League"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
         "team": "AEK",
         "readiness": "VERIFY",
         "needs_second_source": true
@@ -229,23 +169,122 @@
         "needs_second_source": true
       },
       {
-        "external_id": "1ba255c78005a02c96e9c995",
+        "external_id": "40d005d91e8023b9a0b57888",
         "mode": "sportdog",
-        "title": "Olympiacos Piraeus B - Most valuable arrivals | Page 5 - Transfermarkt",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3E0NU94OUFnbmZpd0tkOGlVc2pZTXc3X19ER3paTTJXZGxIYllBNW5wZC1SVjlyaXF6Yk9MQ0JRUEpDd29fekVRZXdOUnJZeTB2M0Q1X2VjVVV4RnV1NzRhNWhsb0gwemJTN3hOcWt3enRtZmNzT1pYWEI4VGRESnN3WTNacVBsUHhlcWRJWVJueHM?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Tue, 22 Dec 2026 13:21:33 GMT",
+        "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudFl0QWFxcl9KalNpaDVOaDZlUURvVXY5cUNjS2xUTGRDb2hMeXQwdHZCVU5EN01GdjVhVV9Pc2xDSlhPLWN1b1JHSFpUcGpZalNlc29HSDd5eE1Eb2M1SVBHRTZxUQ?oc=5",
+        "source": "AEK Rumour Watch",
+        "published": "Wed, 23 Dec 2026 21:34:33 GMT",
         "base_score": 56,
-        "candidate_score": 76,
+        "candidate_score": 74,
         "priority": "High",
         "matched_keywords": [
-          "Olympiacos",
-          "transfer"
+          "AEK",
+          "Super League"
         ],
         "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Olympiacos",
+        "editorial_type": "Team News",
+        "team": "AEK",
         "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "1e3d3f791eaee896c0a3157d",
+        "mode": "sportdog",
+        "title": "Olympiakos and AEK Athens Share Points in 1-1 Greek Super League Draw - gadget.qoo10.co.id",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR2w3bXB2bjZqVXQxMTItX3p5VGQycjBwMVhrQWh4Wk9jSVhXbzJJdG5VTjQ1WU9OZTJQbXY5UDdOdDZCeGgxcWFRZFdkSnUzM2NDOF9FZ3RvQUowTkswZDk4T01tYTNmNVgyZElPZEp5VkhweTVYX3VoUzdCVlJaQ2RHVVVNSkZGU0RwM3FR?oc=5",
+        "source": "AEK Rumour Watch",
+        "published": "Wed, 23 Dec 2026 20:31:34 GMT",
+        "base_score": 56,
+        "candidate_score": 74,
+        "priority": "High",
+        "matched_keywords": [
+          "AEK",
+          "Super League"
+        ],
+        "content_type": "news",
+        "editorial_type": "Match / Analysis",
+        "team": "AEK",
+        "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "38a5074b8bb935e6f4832a7a",
+        "mode": "sportdog",
+        "title": "Olympiakos Host AEK Athens in Crucial Greek Super League Derby - bsinews.id",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTUDR3Z20wMVp3dzFCZzdvMFVCSDRUclRENmRhX3JVM0o0T01CVlBkYVpZc1p6ZVRfQTh5TzFfTkVfLXp3MkdMX1A5OUtMQ19BazBaTE1NODloSTBVS0pjODAzUkk?oc=5",
+        "source": "AEK Rumour Watch",
+        "published": "Wed, 23 Dec 2026 20:29:00 GMT",
+        "base_score": 56,
+        "candidate_score": 74,
+        "priority": "High",
+        "matched_keywords": [
+          "AEK",
+          "Super League"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "AEK",
+        "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "da5ae1775142797c95dd7ec7",
+        "mode": "sportdog",
+        "title": "Olympiakos Draws 1-1 With AEK Athens in Greek Super League - Demokratis.co.id",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91bkJveklwM0x0dGNQbFVHamNzMWI0YTJSWTV4YzhhU0wxRUxwa2J6M0xwbThXMm5qa2xkWHRKSDljNFhRRFVjaXk2bHIxVV9KRWtFWG1Lc0JFYWpzekdNbXlicnBNWnlFSjhPcw?oc=5",
+        "source": "AEK Rumour Watch",
+        "published": "Wed, 23 Dec 2026 20:28:00 GMT",
+        "base_score": 56,
+        "candidate_score": 74,
+        "priority": "High",
+        "matched_keywords": [
+          "AEK",
+          "Super League"
+        ],
+        "content_type": "news",
+        "editorial_type": "Match / Analysis",
+        "team": "AEK",
+        "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "8865819f6f328ec7a9a015a3",
+        "mode": "sportdog",
+        "title": "Why Nottingham Forest Cannot Play Olympiacos Midfielder This Season - roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVpqLUJ1UERvX1ZtWE54elJvUXBPQ3l2U1ItcURyVjBrV1pUQ0xyYkJ4bVpfeTJ2N2EzWjI1Y2N0bVkxY3ZpMzZ5ZXpfVGM4aklHWFhHTmpVV2h3czBrbkxJTjFra2VzdUZmanZ0cS1nN19uX0hoU1JTX3FRb2VyWldINnMwdUhoQmpSVld2UDdEeWU2Rl9DdkdtS0V0MlhtSzVrVHlDcDd0aHlqVi1VLXJISzlaUzk2MF9NaGVaVWNpUQ?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Wed, 23 Dec 2026 13:25:37 GMT",
+        "base_score": 39,
+        "candidate_score": 53,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Olympiacos",
+          "midfielder"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Olympiacos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "f2c34686efe9acd69ca33ccd",
+        "mode": "sportdog",
+        "title": "Ολυμπιακός: Καταγγελία συμβολαίου, απώλεια αποδοχών και μεταγραφικό μπλόκο για τον Τάιλερ Ντόρσεϊ - Sportime",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbXBIMm81OEx1ZzJic0ppWHlpU0hCR2d4RDNpQ3F3a0ZQODlxempDMV84TXRsX1N0aG9YbDJzZ25zU3Nzdll6WFBxbi1lS3NjUkJmcjRaamRJalJsVU1RaXE0d2VTdzFJVG1ZZUhPNjc5UW9RZmxpcEQwb2lwLTExd1BuamN3MnNkVEhacGUyNjdVWmw1NTFXVFlVSndBUGVJaTE3aHd1WVZYLWp3b3RTZFVIVXhLcVFRYkZn?oc=5",
+        "source": "Sportdog Greek Transfer Scenarios",
+        "published": "Tue, 22 Dec 2026 19:59:58 GMT",
+        "base_score": 39,
+        "candidate_score": 50,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Ολυμπιακός"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Olympiacos",
+        "readiness": "WATCH",
         "needs_second_source": true
       },
       {
@@ -256,45 +295,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Wed, 23 Dec 2026 20:00:05 GMT",
         "base_score": 31,
-        "candidate_score": 54,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "a9412537552b5b6afe3a9fe7",
-        "mode": "sportdog",
-        "title": "Dubai Beats Panathinaikos 73-70, Ties for Third - piratasdelbasket",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakk2bEk4WU12eVZkeWlpWXJNbXBHd1dUcEpQaEMxQ1lIN3BKbnFveDY5Yloxd0QxaDAtcjREYXNmSVJoZUxvenRlX0JIS1N2Q2k5UzlYN29uMHJoQU5kNHlHZm1DZk91ZTNzN0lTYmd0TURMamU4VTJWZUQ1ejRNZw?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Wed, 23 Dec 2026 19:27:46 GMT",
-        "base_score": 31,
-        "candidate_score": 54,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "df5ad597ea5cd545e09020c6",
-        "mode": "sportdog",
-        "title": "Dubai defeat Panathinaikos 73-70 in EuroLeague - KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc1FDQ0p4S3BOOElrSTFEdmFNOTN5Y2hIY1NOMVhqeWRpZEdqT1pjQk8tVi1PaWYzZ3dTRWFRdVkwYkdINjVtR2htcWxoMDdzcDdfRTJJUEFaXzNKR1VlV19kaXBuWnlIUVk5RlVJTXFWQVlUSkFkTHUyaFVoZzNXSlJJZXpVOHY5S0VXUlFhRWt3QnQzWlB0YlI1dzhJdlhwYWNyUFFaYWdWdWtVN1A4MWx6M0d2Yjkz?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Wed, 23 Dec 2026 18:31:40 GMT",
-        "base_score": 31,
-        "candidate_score": 54,
+        "candidate_score": 49,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos"
@@ -312,10 +313,10 @@
         "mode": "geopolitico",
         "title": "U.S Snubs Turkey, Redraws Mediterranean Strategy To Back Greece, Cyprus, Israel & India's IMEC - The Times of India",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT2ZDSDBHajZOX1FlZkJmcTNDUWFocC1ubjVVSzA0QnZsZ3hmOEVRLUtCQlY3eWd3VXRUZTZTRmdRXzR5RVVjWnpKWFVySWNmVEZWOC1jRU5PSl92cmFjV0RfTHJFWU1GTXRCV2RGOVhRSnZsZkQ0eWxZME9JU0pxcVFKV1l3UmJDQjcwUFNkZE4yUVVMZ3dyOEFjVUdwYzF6cVA5M0xOM1p2ay02aEZvcmQ3SHpMQ0ZXaWEtTjJXY2JUMFoydHg3N05DUEVpa3hpR1hUSDBsV0VMQkxmMldiLVRtRkxzT3ZvdnUtWjBUWV93bkdhNU95d3hR0gH_AUFVX3lxTE9xd3N0WEFpaXhwNl9rWUh2NFlnMDBmTE1BQkl6N3F4UklMMWh4YTlCQmYtZEM4SEF5cm54Q3pzNFlDdW5jSy1CM2plLW10dUpOU1hNU09PTlpPOVBqb3FBUUI3LUJ0MVVqNm1wWHBTYnZqZ2tPU18zLVBkaUd3UWJmQnBnU2lQQTFCMlJfWEo5V3VTejZuVGdFRENQaTZEX2Fva1hqdXJ3Njg0RmgycEpaSkllV0dpLVN2cXFBejRwRDZ0WHZsMkNXeXBxM3p0RU9uYmwzd2hMU2xXeGJ1emNnVGhYbTE3ZUdrMkJwSlE5UUFkd29sYl9fbllTVXRRRQ?oc=5",
-        "source": "Greece Israel Strategic Watch",
+        "source": "Greece India Strategic Watch",
         "published": "Wed, 23 Dec 2026 14:15:03 GMT",
         "base_score": 100,
-        "candidate_score": 110,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Greece",
@@ -352,48 +353,12 @@
         "source": "Times of Israel Greece Turkey Cyprus IMEC Watch",
         "published": "Wed, 23 Dec 2026 15:41:48 GMT",
         "base_score": 84,
-        "candidate_score": 94,
+        "candidate_score": 90,
         "priority": "High",
         "matched_keywords": [
           "Israel",
           "Israeli",
           "Mitsotakis"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "cd02304a016695db5d7221bc",
-        "mode": "geopolitico",
-        "title": "China’s CPEC infrastructure serves mineral extraction, not Baloch people: Pakistani Scholar Dr Pervez Hoodbhoy - Organiser",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdEYzT0JBWk9hTXNlOVNyRW5XU2NHdHJvcmNYVHJ3SUtrdGJyWkJtZmNIVUd0RFB1NlVpOFZGQ2ZaZF9oOF9MUXNhZmZGZWNFSmdfVmVlVHEyZ0xmbk5FMks0ZTZMVEZ3ZlpQcDctUHJ3WVZVZmZGVW5KM0FhTXVRclVSbkdrc0pfVVFSYlpNZ0dPcWI3X2xvX25hdWQ2eXozSk8tRXdocHBjS21EX09rZGpjTDRhTG1UYW02N2VoZ3Qzcmd6UERBZWh6SlA2TWZhY2tUZm9uSG5ubXFnQlJsWkRJdVNyWU9XOTFudlI1aHlVZFlX0gH6AUFVX3lxTE9rdXNCcGxSa3hSOHBYQmxuNk53a184TmZUZzdybEltVVRCOHNqbTJEMW1aako2Tkdsay1BWGRuTV9ReHNGRjVwMV96YXlVTEpVMDFBd2ZlRnVUd3pOY1RQTW5RaHVKdjI5TzdWNldiQ3RJVGVuV0MzUV90TmVhVnJ5M0NKNkc3dElwTThBdGVJVWJsem1Wd2lwVDJTQWY1V1NlcFZOMmVQSjhuMEE3NU1hZHYyOUtzeWxNdGFkREZULTQxZG5rNDQ2X2FoTVNoNXJxMUNwakNsZkxTWGNzQ0FzUms5d1N4MVZJV2pOMl93SzM2YTh6anZ2dWc?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Wed, 23 Dec 2026 03:06:11 GMT",
-        "base_score": 88,
-        "candidate_score": 94,
-        "priority": "High",
-        "matched_keywords": [
-          "Pakistan",
-          "Pakistani",
-          "China",
-          "infrastructure"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "07264c9e78ca3aa1b1fa5787",
-        "mode": "geopolitico",
-        "title": "MEA rejects Pakistan's allegations on links to Balochistan mine attack, asks Islamabad to introspect - The New Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGNLaGVFbDJXbjFJLVY2UkdoY1YyUDNZYlplS1R3VHh6OEFVTmhnVnRhbVRWbEYtY2pIWnZNeGI0SlVJYXdKX0dSUUotSjZYVm14ajdoZ2MwZldaZ0RINWhVM3JJcVRZZ01PeHF5cW9kX0RQQzVJZzJlNGdMd1FpOVAzb2tram42NXVoVV9JTDhVSVhMZTc3VC12QlNMaVpVQmpsMUFPdHhxa05JY3BNTG9DSjEzbDRZbUsxdlZGMktfcGdMS0xRdEVWRWR1N2hFclpvX1AxZFN6MjRZQ19zblUzUdIB8AFBVV95cUxOZnlFWWpmYTkyaWpfWHhxY1BtdzdvVURacFd4RnB1bC05QnVJRDBldHdRMktVTFFhcENodE9VMGd6X29jNms4YkdvZnFxQ2NkbHpSTnFEZGp3dGE5VjJydEJGUU83V1laZzlqRWJqSzFYT1JnVXBJRk5DcGoyMEd2REZ6Z1B2QzF4UGNwcHlJRWhPYTAxcjNCYmJDOFM4MHlqYjVRMzlOLXl0a0hYZDctZGJZSGQzOElSbm95WjBYdnRBdTlRejJrTWZZdmg5d001XzRxQjQtdWRmbE9ldDB1amhIMG5XMm9jTVZTQk9MUEI?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Tue, 22 Dec 2026 18:07:35 GMT",
-        "base_score": 88,
-        "candidate_score": 91,
-        "priority": "High",
-        "matched_keywords": [
-          "India",
-          "Pakistan",
-          "Islamabad",
-          "Balochistan"
         ],
         "content_type": "news"
       },
@@ -433,6 +398,22 @@
         "content_type": "news"
       },
       {
+        "external_id": "f2905e4da850a535559de0a6",
+        "mode": "geopolitico",
+        "title": "[ANALYST WATCH] Cihat Yaycı — Amiral Cihat Yaycı’dan Trablus’ta stratejik temaslar: 'Türkiye ve Libya denizden komşu, tarihten kardeştir' - GZT",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaVZ6Y05idmdBeWg3eFprRjlKMDU0Qms1T3Y2WnJWT0tKaERSbG9XazVpTDk5dUJNS3VQOG9QUjZzTGNMdjN3c0NNdUczVEJOeFZ4ZXd2WE4ya2ItS1g2c3RuWlc2TFVrVzA0Z3M4a0dnNmJrOFJUNG5UdEtTb21TTGN6VFl5WF9yS3FaeHRnYkhQcF9hNmEwamhyd0dGcWNzSHNNeF9wYWI1bnJQNWNUNWVfblpoX2p2NTRqbmZfdHF4Y2xOTkNQLUdZN2dVUUhUSnc?oc=5",
+        "source": "Analysts Watch · Turkey",
+        "published": "Wed, 23 Dec 2026 19:02:09 GMT",
+        "base_score": 75,
+        "candidate_score": 85,
+        "priority": "High",
+        "matched_keywords": [
+          "Cihat Yaycı",
+          "Cihat Yaycı"
+        ],
+        "content_type": "analyst"
+      },
+      {
         "external_id": "4374aa9153b5b30388d8540e",
         "mode": "geopolitico",
         "title": "[ANALYST WATCH] Σάββας Καλεντερίδης — Αγκάθι» οι σχέσεις Ισραήλ - Τουρκίας Ο στρατιωτικός αναλυτής, Σάββας Καλεντερίδης, για τη στάση Τραμπ απέναντι σε... - ANT1 TV",
@@ -445,6 +426,22 @@
         "matched_keywords": [
           "Σάββας Καλεντερίδης",
           "Σάββας Καλεντερίδης"
+        ],
+        "content_type": "analyst"
+      },
+      {
+        "external_id": "b5b8877ce0e3cdd8e0d5c3c7",
+        "mode": "geopolitico",
+        "title": "[ANALYST WATCH] Cihat Yaycı — 'Akdeniz Bizi Ayıran Değil, Birleştiren Bir Denizdir: Türkiye ve Libya'nın Ortak Geleceği' Prof. Dr. Cihat Yaycı - Avrupa Gazete",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0VPallfdTVNSUdYelVRNEQzeGgwenItWE5xMUJlMm5sNmZaQmpfek1tWlRkQlBYeEs2Nzc0VXFJNmswMllNc0ZENzJtZldSXzNLQTlKbUdUN1ZvS0xzaTJZQlM5ODM3T2J5MnVEd01VZktmN1J5UTdJNjBqQ280SEtGcnY3aExQOF93WGtkMHU3U2o2ZE11SExqZnBpRmQycW9iaExXVFhlV1V2R2EyQkVmZkFtXzNwSW1NV2g4RHVFQkdZeHJhVms1SmZBTlhpMEE?oc=5",
+        "source": "Analysts Watch · Turkey",
+        "published": "Wed, 23 Dec 2026 08:00:03 GMT",
+        "base_score": 75,
+        "candidate_score": 81,
+        "priority": "High",
+        "matched_keywords": [
+          "Cihat Yaycı",
+          "Cihat Yaycı"
         ],
         "content_type": "analyst"
       }
@@ -482,7 +479,7 @@
         "source": "61Saat Trabzon",
         "published": "Wed, 23 Dec 2026 19:04:00 +0300",
         "base_score": 100,
-        "candidate_score": 110,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Vazelon",
@@ -492,24 +489,6 @@
           "Maçka",
           "belediye başkanı",
           "anıt"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "b1d42961df52a2c570d4b15a",
-        "mode": "pontos_voice",
-        "title": "Γεωργάκης Καρβουνίδης: Ο Πόντιος που εξελέγη στην πρώτη οθωμανική Βουλή και ξεσήκωσε την Τραπεζούντα - pontosnews.gr",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQREU5S05aVllCd2ZreHNPeHZLZEJTYXkwT0REbDVmcDRaNXltN2tTa0RLMklKUnpaanVvSzBBd1d0Rk43Nm13Zmt1dFVZaVhlQmhDbFZMRV9ycUV6Z2dmb0RTZ2I3M2k4TF9odmFOX3E0N0tnc0IxazBKalRoOUZZYkRKMTVDNHFpRnVhdUtGeTVhYmFwVjF1UVVQNmZ3bXNGSjh3QnlrVHU5cGFydjl5Y3RIY2MySXB3a0dkc1ZURjNxanc1LWc?oc=5",
-        "source": "Greek Press Pontic Watch",
-        "published": "Wed, 23 Dec 2026 13:23:58 GMT",
-        "base_score": 100,
-        "candidate_score": 110,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Pontos",
-          "Πόντιος",
-          "Τραπεζούντα",
-          "Βουλή"
         ],
         "content_type": "news"
       },
@@ -528,6 +507,23 @@
           "ποντιακή",
           "Σύλλογος Ποντίων",
           "παράδοση"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "b124add42f2f7b4f55e5e1a8",
+        "mode": "pontos_voice",
+        "title": "Γεωργάκης Καρβουνίδης: Ο Πόντιος που εξελέγη στην πρώτη οθωμανική Βουλή και ξεσήκωσε την Τραπεζούντα - η ναυτεμπορικη",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQmhlUWRiZ3RNQ0NxTVlFa2NaS0J6NGF6RUNHUTRwdWRPWTIxZ0l6M3hyNWFHZWt0a1NSU3NYX3hQY2p4OWJUVzl4ZmZwYWVXbE5pbkR0ODQ3ejVGSHRqZVJJT05LZEdERXNqVUNrYXFNSUNHTmtPTEZXQkFGTjFwbW90Z01NSnFIZ0FGWS1iYjhlUmxhVmd3SHhTRmx2OVlHQVNVQUFPR0dkNDNCc2dsbWgxN3lWekJfSkFCY09qS0lzX1Y5QVBPMGVxcTF3Ylc5aU95eG53REltRkZYTVE?oc=5",
+        "source": "Greek Press Pontic Watch",
+        "published": "Wed, 23 Dec 2026 19:32:52 GMT",
+        "base_score": 84,
+        "candidate_score": 94,
+        "priority": "High",
+        "matched_keywords": [
+          "Πόντιος",
+          "Τραπεζούντα",
+          "Βουλή"
         ],
         "content_type": "news"
       },
@@ -576,7 +572,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Wed, 23 Dec 2026 18:08:00 GMT",
       "base_score": 62,
-      "candidate_score": 93,
+      "candidate_score": 88,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -596,7 +592,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Tue, 22 Dec 2026 17:26:25 GMT",
       "base_score": 70,
-      "candidate_score": 89,
+      "candidate_score": 86,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -617,7 +613,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Wed, 23 Dec 2026 17:24:00 GMT",
       "base_score": 62,
-      "candidate_score": 88,
+      "candidate_score": 84,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -626,8 +622,8 @@
       "content_type": "news",
       "editorial_type": "Team News",
       "team": "AEK",
-      "readiness": "READY",
-      "needs_second_source": false
+      "readiness": "VERIFY",
+      "needs_second_source": true
     },
     {
       "external_id": "ac5c113c9d2523798d6c4968",
@@ -637,7 +633,7 @@
       "source": "TransferFeed Greek Super League",
       "published": "Wed, 23 Dec 2026 15:23:20 GMT",
       "base_score": 58,
-      "candidate_score": 88,
+      "candidate_score": 84,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
@@ -646,8 +642,8 @@
       "content_type": "news",
       "editorial_type": "Transfer Report",
       "team": "Panathinaikos",
-      "readiness": "READY",
-      "needs_second_source": false
+      "readiness": "VERIFY",
+      "needs_second_source": true
     },
     {
       "external_id": "35508a66734bcd6804677990",
@@ -695,7 +691,7 @@
       "title": "Mateo Ponte Transfer from Botafogo to AEK Athens - TransferFeed",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWjBPZjFsckM0SDNQa2xBd3M0MDJldHRseUxVdzRZOWdZeUd3alh1MkE4RllpUW5jbmlyN3pGeTZtRFpIWV9jS0VrTjdBVnRFampqa2NGcVVWZEpGTXNYZE96VmJfMGtuS2J5dmhTN2RQeHR3TFdLY09BbFpkc1BhRUJoUzdodkMyMXFISFp3?oc=5",
       "source": "TransferFeed Greek Super League",
-      "published": "Wed, 23 Dec 2026 08:55:06 GMT",
+      "published": "Wed, 23 Dec 2026 08:58:44 GMT",
       "base_score": 58,
       "candidate_score": 84,
       "priority": "High",
@@ -705,66 +701,6 @@
       ],
       "content_type": "news",
       "editorial_type": "Transfer Report",
-      "team": "AEK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "38a5074b8bb935e6f4832a7a",
-      "mode": "sportdog",
-      "title": "Olympiakos Host AEK Athens in Crucial Greek Super League Derby - bsinews.id",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTUDR3Z20wMVp3dzFCZzdvMFVCSDRUclRENmRhX3JVM0o0T01CVlBkYVpZc1p6ZVRfQTh5TzFfTkVfLXp3MkdMX1A5OUtMQ19BazBaTE1NODloSTBVS0pjODAzUkk?oc=5",
-      "source": "AEK Rumour Watch",
-      "published": "Wed, 23 Dec 2026 20:29:00 GMT",
-      "base_score": 56,
-      "candidate_score": 79,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "Super League"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "AEK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "59600d46e2d29c54c20bd370",
-      "mode": "sportdog",
-      "title": "Olympiakos Piraeus vs AEK Athens: Hosts tipped to edge Greek Super League derby - SSBCrack",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlhUbnBJaWw3TXppUTE0VFpYY1RlRGNIR1NFR3FadzN0VlZidVY4Q1JYVHM3RnVkRHpNWHExMUo5RFNVTW9NVmdjWkNYb1RFWXVsV1cxaTdyWmxKbWd1bXo2d1hrMHdMU3lfNlktX0NGaU5qU3MxamxVR2ZnTldYVUVxN3dZdXY4SmNHeE9DUG5zOTBwLVBnUXFXendlNF9BRGRfLTdpMTQ?oc=5",
-      "source": "AEK Rumour Watch",
-      "published": "Wed, 23 Dec 2026 19:15:15 GMT",
-      "base_score": 56,
-      "candidate_score": 79,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "Super League"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "AEK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "40d005d91e8023b9a0b57888",
-      "mode": "sportdog",
-      "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudFl0QWFxcl9KalNpaDVOaDZlUURvVXY5cUNjS2xUTGRDb2hMeXQwdHZCVU5EN01GdjVhVV9Pc2xDSlhPLWN1b1JHSFpUcGpZalNlc29HSDd5eE1Eb2M1SVBHRTZxUQ?oc=5",
-      "source": "AEK Rumour Watch",
-      "published": "Wed, 23 Dec 2026 18:32:52 GMT",
-      "base_score": 56,
-      "candidate_score": 79,
-      "priority": "High",
-      "matched_keywords": [
-        "AEK",
-        "Super League"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
       "team": "AEK",
       "readiness": "VERIFY",
       "needs_second_source": true
@@ -790,23 +726,122 @@
       "needs_second_source": true
     },
     {
-      "external_id": "1ba255c78005a02c96e9c995",
+      "external_id": "40d005d91e8023b9a0b57888",
       "mode": "sportdog",
-      "title": "Olympiacos Piraeus B - Most valuable arrivals | Page 5 - Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3E0NU94OUFnbmZpd0tkOGlVc2pZTXc3X19ER3paTTJXZGxIYllBNW5wZC1SVjlyaXF6Yk9MQ0JRUEpDd29fekVRZXdOUnJZeTB2M0Q1X2VjVVV4RnV1NzRhNWhsb0gwemJTN3hOcWt3enRtZmNzT1pYWEI4VGRESnN3WTNacVBsUHhlcWRJWVJueHM?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Tue, 22 Dec 2026 13:21:33 GMT",
+      "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudFl0QWFxcl9KalNpaDVOaDZlUURvVXY5cUNjS2xUTGRDb2hMeXQwdHZCVU5EN01GdjVhVV9Pc2xDSlhPLWN1b1JHSFpUcGpZalNlc29HSDd5eE1Eb2M1SVBHRTZxUQ?oc=5",
+      "source": "AEK Rumour Watch",
+      "published": "Wed, 23 Dec 2026 21:34:33 GMT",
       "base_score": 56,
-      "candidate_score": 76,
+      "candidate_score": 74,
       "priority": "High",
       "matched_keywords": [
-        "Olympiacos",
-        "transfer"
+        "AEK",
+        "Super League"
       ],
       "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Olympiacos",
+      "editorial_type": "Team News",
+      "team": "AEK",
       "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "1e3d3f791eaee896c0a3157d",
+      "mode": "sportdog",
+      "title": "Olympiakos and AEK Athens Share Points in 1-1 Greek Super League Draw - gadget.qoo10.co.id",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR2w3bXB2bjZqVXQxMTItX3p5VGQycjBwMVhrQWh4Wk9jSVhXbzJJdG5VTjQ1WU9OZTJQbXY5UDdOdDZCeGgxcWFRZFdkSnUzM2NDOF9FZ3RvQUowTkswZDk4T01tYTNmNVgyZElPZEp5VkhweTVYX3VoUzdCVlJaQ2RHVVVNSkZGU0RwM3FR?oc=5",
+      "source": "AEK Rumour Watch",
+      "published": "Wed, 23 Dec 2026 20:31:34 GMT",
+      "base_score": 56,
+      "candidate_score": 74,
+      "priority": "High",
+      "matched_keywords": [
+        "AEK",
+        "Super League"
+      ],
+      "content_type": "news",
+      "editorial_type": "Match / Analysis",
+      "team": "AEK",
+      "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "38a5074b8bb935e6f4832a7a",
+      "mode": "sportdog",
+      "title": "Olympiakos Host AEK Athens in Crucial Greek Super League Derby - bsinews.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTUDR3Z20wMVp3dzFCZzdvMFVCSDRUclRENmRhX3JVM0o0T01CVlBkYVpZc1p6ZVRfQTh5TzFfTkVfLXp3MkdMX1A5OUtMQ19BazBaTE1NODloSTBVS0pjODAzUkk?oc=5",
+      "source": "AEK Rumour Watch",
+      "published": "Wed, 23 Dec 2026 20:29:00 GMT",
+      "base_score": 56,
+      "candidate_score": 74,
+      "priority": "High",
+      "matched_keywords": [
+        "AEK",
+        "Super League"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "AEK",
+      "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "da5ae1775142797c95dd7ec7",
+      "mode": "sportdog",
+      "title": "Olympiakos Draws 1-1 With AEK Athens in Greek Super League - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91bkJveklwM0x0dGNQbFVHamNzMWI0YTJSWTV4YzhhU0wxRUxwa2J6M0xwbThXMm5qa2xkWHRKSDljNFhRRFVjaXk2bHIxVV9KRWtFWG1Lc0JFYWpzekdNbXlicnBNWnlFSjhPcw?oc=5",
+      "source": "AEK Rumour Watch",
+      "published": "Wed, 23 Dec 2026 20:28:00 GMT",
+      "base_score": 56,
+      "candidate_score": 74,
+      "priority": "High",
+      "matched_keywords": [
+        "AEK",
+        "Super League"
+      ],
+      "content_type": "news",
+      "editorial_type": "Match / Analysis",
+      "team": "AEK",
+      "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "8865819f6f328ec7a9a015a3",
+      "mode": "sportdog",
+      "title": "Why Nottingham Forest Cannot Play Olympiacos Midfielder This Season - roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVpqLUJ1UERvX1ZtWE54elJvUXBPQ3l2U1ItcURyVjBrV1pUQ0xyYkJ4bVpfeTJ2N2EzWjI1Y2N0bVkxY3ZpMzZ5ZXpfVGM4aklHWFhHTmpVV2h3czBrbkxJTjFra2VzdUZmanZ0cS1nN19uX0hoU1JTX3FRb2VyWldINnMwdUhoQmpSVld2UDdEeWU2Rl9DdkdtS0V0MlhtSzVrVHlDcDd0aHlqVi1VLXJISzlaUzk2MF9NaGVaVWNpUQ?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Wed, 23 Dec 2026 13:25:37 GMT",
+      "base_score": 39,
+      "candidate_score": 53,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Olympiacos",
+        "midfielder"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Olympiacos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "f2c34686efe9acd69ca33ccd",
+      "mode": "sportdog",
+      "title": "Ολυμπιακός: Καταγγελία συμβολαίου, απώλεια αποδοχών και μεταγραφικό μπλόκο για τον Τάιλερ Ντόρσεϊ - Sportime",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbXBIMm81OEx1ZzJic0ppWHlpU0hCR2d4RDNpQ3F3a0ZQODlxempDMV84TXRsX1N0aG9YbDJzZ25zU3Nzdll6WFBxbi1lS3NjUkJmcjRaamRJalJsVU1RaXE0d2VTdzFJVG1ZZUhPNjc5UW9RZmxpcEQwb2lwLTExd1BuamN3MnNkVEhacGUyNjdVWmw1NTFXVFlVSndBUGVJaTE3aHd1WVZYLWp3b3RTZFVIVXhLcVFRYkZn?oc=5",
+      "source": "Sportdog Greek Transfer Scenarios",
+      "published": "Tue, 22 Dec 2026 19:59:58 GMT",
+      "base_score": 39,
+      "candidate_score": 50,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Ολυμπιακός"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Olympiacos",
+      "readiness": "WATCH",
       "needs_second_source": true
     },
     {
@@ -817,45 +852,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Wed, 23 Dec 2026 20:00:05 GMT",
       "base_score": 31,
-      "candidate_score": 54,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "a9412537552b5b6afe3a9fe7",
-      "mode": "sportdog",
-      "title": "Dubai Beats Panathinaikos 73-70, Ties for Third - piratasdelbasket",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakk2bEk4WU12eVZkeWlpWXJNbXBHd1dUcEpQaEMxQ1lIN3BKbnFveDY5Yloxd0QxaDAtcjREYXNmSVJoZUxvenRlX0JIS1N2Q2k5UzlYN29uMHJoQU5kNHlHZm1DZk91ZTNzN0lTYmd0TURMamU4VTJWZUQ1ejRNZw?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Wed, 23 Dec 2026 19:27:46 GMT",
-      "base_score": 31,
-      "candidate_score": 54,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "df5ad597ea5cd545e09020c6",
-      "mode": "sportdog",
-      "title": "Dubai defeat Panathinaikos 73-70 in EuroLeague - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc1FDQ0p4S3BOOElrSTFEdmFNOTN5Y2hIY1NOMVhqeWRpZEdqT1pjQk8tVi1PaWYzZ3dTRWFRdVkwYkdINjVtR2htcWxoMDdzcDdfRTJJUEFaXzNKR1VlV19kaXBuWnlIUVk5RlVJTXFWQVlUSkFkTHUyaFVoZzNXSlJJZXpVOHY5S0VXUlFhRWt3QnQzWlB0YlI1dzhJdlhwYWNyUFFaYWdWdWtVN1A4MWx6M0d2Yjkz?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Wed, 23 Dec 2026 18:31:40 GMT",
-      "base_score": 31,
-      "candidate_score": 54,
+      "candidate_score": 49,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos"
@@ -871,10 +868,10 @@
       "mode": "geopolitico",
       "title": "U.S Snubs Turkey, Redraws Mediterranean Strategy To Back Greece, Cyprus, Israel & India's IMEC - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT2ZDSDBHajZOX1FlZkJmcTNDUWFocC1ubjVVSzA0QnZsZ3hmOEVRLUtCQlY3eWd3VXRUZTZTRmdRXzR5RVVjWnpKWFVySWNmVEZWOC1jRU5PSl92cmFjV0RfTHJFWU1GTXRCV2RGOVhRSnZsZkQ0eWxZME9JU0pxcVFKV1l3UmJDQjcwUFNkZE4yUVVMZ3dyOEFjVUdwYzF6cVA5M0xOM1p2ay02aEZvcmQ3SHpMQ0ZXaWEtTjJXY2JUMFoydHg3N05DUEVpa3hpR1hUSDBsV0VMQkxmMldiLVRtRkxzT3ZvdnUtWjBUWV93bkdhNU95d3hR0gH_AUFVX3lxTE9xd3N0WEFpaXhwNl9rWUh2NFlnMDBmTE1BQkl6N3F4UklMMWh4YTlCQmYtZEM4SEF5cm54Q3pzNFlDdW5jSy1CM2plLW10dUpOU1hNU09PTlpPOVBqb3FBUUI3LUJ0MVVqNm1wWHBTYnZqZ2tPU18zLVBkaUd3UWJmQnBnU2lQQTFCMlJfWEo5V3VTejZuVGdFRENQaTZEX2Fva1hqdXJ3Njg0RmgycEpaSkllV0dpLVN2cXFBejRwRDZ0WHZsMkNXeXBxM3p0RU9uYmwzd2hMU2xXeGJ1emNnVGhYbTE3ZUdrMkJwSlE5UUFkd29sYl9fbllTVXRRRQ?oc=5",
-      "source": "Greece Israel Strategic Watch",
+      "source": "Greece India Strategic Watch",
       "published": "Wed, 23 Dec 2026 14:15:03 GMT",
       "base_score": 100,
-      "candidate_score": 110,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Greece",
@@ -911,48 +908,12 @@
       "source": "Times of Israel Greece Turkey Cyprus IMEC Watch",
       "published": "Wed, 23 Dec 2026 15:41:48 GMT",
       "base_score": 84,
-      "candidate_score": 94,
+      "candidate_score": 90,
       "priority": "High",
       "matched_keywords": [
         "Israel",
         "Israeli",
         "Mitsotakis"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "cd02304a016695db5d7221bc",
-      "mode": "geopolitico",
-      "title": "China’s CPEC infrastructure serves mineral extraction, not Baloch people: Pakistani Scholar Dr Pervez Hoodbhoy - Organiser",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdEYzT0JBWk9hTXNlOVNyRW5XU2NHdHJvcmNYVHJ3SUtrdGJyWkJtZmNIVUd0RFB1NlVpOFZGQ2ZaZF9oOF9MUXNhZmZGZWNFSmdfVmVlVHEyZ0xmbk5FMks0ZTZMVEZ3ZlpQcDctUHJ3WVZVZmZGVW5KM0FhTXVRclVSbkdrc0pfVVFSYlpNZ0dPcWI3X2xvX25hdWQ2eXozSk8tRXdocHBjS21EX09rZGpjTDRhTG1UYW02N2VoZ3Qzcmd6UERBZWh6SlA2TWZhY2tUZm9uSG5ubXFnQlJsWkRJdVNyWU9XOTFudlI1aHlVZFlX0gH6AUFVX3lxTE9rdXNCcGxSa3hSOHBYQmxuNk53a184TmZUZzdybEltVVRCOHNqbTJEMW1aako2Tkdsay1BWGRuTV9ReHNGRjVwMV96YXlVTEpVMDFBd2ZlRnVUd3pOY1RQTW5RaHVKdjI5TzdWNldiQ3RJVGVuV0MzUV90TmVhVnJ5M0NKNkc3dElwTThBdGVJVWJsem1Wd2lwVDJTQWY1V1NlcFZOMmVQSjhuMEE3NU1hZHYyOUtzeWxNdGFkREZULTQxZG5rNDQ2X2FoTVNoNXJxMUNwakNsZkxTWGNzQ0FzUms5d1N4MVZJV2pOMl93SzM2YTh6anZ2dWc?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Wed, 23 Dec 2026 03:06:11 GMT",
-      "base_score": 88,
-      "candidate_score": 94,
-      "priority": "High",
-      "matched_keywords": [
-        "Pakistan",
-        "Pakistani",
-        "China",
-        "infrastructure"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "07264c9e78ca3aa1b1fa5787",
-      "mode": "geopolitico",
-      "title": "MEA rejects Pakistan's allegations on links to Balochistan mine attack, asks Islamabad to introspect - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGNLaGVFbDJXbjFJLVY2UkdoY1YyUDNZYlplS1R3VHh6OEFVTmhnVnRhbVRWbEYtY2pIWnZNeGI0SlVJYXdKX0dSUUotSjZYVm14ajdoZ2MwZldaZ0RINWhVM3JJcVRZZ01PeHF5cW9kX0RQQzVJZzJlNGdMd1FpOVAzb2tram42NXVoVV9JTDhVSVhMZTc3VC12QlNMaVpVQmpsMUFPdHhxa05JY3BNTG9DSjEzbDRZbUsxdlZGMktfcGdMS0xRdEVWRWR1N2hFclpvX1AxZFN6MjRZQ19zblUzUdIB8AFBVV95cUxOZnlFWWpmYTkyaWpfWHhxY1BtdzdvVURacFd4RnB1bC05QnVJRDBldHdRMktVTFFhcENodE9VMGd6X29jNms4YkdvZnFxQ2NkbHpSTnFEZGp3dGE5VjJydEJGUU83V1laZzlqRWJqSzFYT1JnVXBJRk5DcGoyMEd2REZ6Z1B2QzF4UGNwcHlJRWhPYTAxcjNCYmJDOFM4MHlqYjVRMzlOLXl0a0hYZDctZGJZSGQzOElSbm95WjBYdnRBdTlRejJrTWZZdmg5d001XzRxQjQtdWRmbE9ldDB1amhIMG5XMm9jTVZTQk9MUEI?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Tue, 22 Dec 2026 18:07:35 GMT",
-      "base_score": 88,
-      "candidate_score": 91,
-      "priority": "High",
-      "matched_keywords": [
-        "India",
-        "Pakistan",
-        "Islamabad",
-        "Balochistan"
       ],
       "content_type": "news"
     },
@@ -992,6 +953,22 @@
       "content_type": "news"
     },
     {
+      "external_id": "f2905e4da850a535559de0a6",
+      "mode": "geopolitico",
+      "title": "[ANALYST WATCH] Cihat Yaycı — Amiral Cihat Yaycı’dan Trablus’ta stratejik temaslar: 'Türkiye ve Libya denizden komşu, tarihten kardeştir' - GZT",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaVZ6Y05idmdBeWg3eFprRjlKMDU0Qms1T3Y2WnJWT0tKaERSbG9XazVpTDk5dUJNS3VQOG9QUjZzTGNMdjN3c0NNdUczVEJOeFZ4ZXd2WE4ya2ItS1g2c3RuWlc2TFVrVzA0Z3M4a0dnNmJrOFJUNG5UdEtTb21TTGN6VFl5WF9yS3FaeHRnYkhQcF9hNmEwamhyd0dGcWNzSHNNeF9wYWI1bnJQNWNUNWVfblpoX2p2NTRqbmZfdHF4Y2xOTkNQLUdZN2dVUUhUSnc?oc=5",
+      "source": "Analysts Watch · Turkey",
+      "published": "Wed, 23 Dec 2026 19:02:09 GMT",
+      "base_score": 75,
+      "candidate_score": 85,
+      "priority": "High",
+      "matched_keywords": [
+        "Cihat Yaycı",
+        "Cihat Yaycı"
+      ],
+      "content_type": "analyst"
+    },
+    {
       "external_id": "4374aa9153b5b30388d8540e",
       "mode": "geopolitico",
       "title": "[ANALYST WATCH] Σάββας Καλεντερίδης — Αγκάθι» οι σχέσεις Ισραήλ - Τουρκίας Ο στρατιωτικός αναλυτής, Σάββας Καλεντερίδης, για τη στάση Τραμπ απέναντι σε... - ANT1 TV",
@@ -1004,6 +981,22 @@
       "matched_keywords": [
         "Σάββας Καλεντερίδης",
         "Σάββας Καλεντερίδης"
+      ],
+      "content_type": "analyst"
+    },
+    {
+      "external_id": "b5b8877ce0e3cdd8e0d5c3c7",
+      "mode": "geopolitico",
+      "title": "[ANALYST WATCH] Cihat Yaycı — 'Akdeniz Bizi Ayıran Değil, Birleştiren Bir Denizdir: Türkiye ve Libya'nın Ortak Geleceği' Prof. Dr. Cihat Yaycı - Avrupa Gazete",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0VPallfdTVNSUdYelVRNEQzeGgwenItWE5xMUJlMm5sNmZaQmpfek1tWlRkQlBYeEs2Nzc0VXFJNmswMllNc0ZENzJtZldSXzNLQTlKbUdUN1ZvS0xzaTJZQlM5ODM3T2J5MnVEd01VZktmN1J5UTdJNjBqQ280SEtGcnY3aExQOF93WGtkMHU3U2o2ZE11SExqZnBpRmQycW9iaExXVFhlV1V2R2EyQkVmZkFtXzNwSW1NV2g4RHVFQkdZeHJhVms1SmZBTlhpMEE?oc=5",
+      "source": "Analysts Watch · Turkey",
+      "published": "Wed, 23 Dec 2026 08:00:03 GMT",
+      "base_score": 75,
+      "candidate_score": 81,
+      "priority": "High",
+      "matched_keywords": [
+        "Cihat Yaycı",
+        "Cihat Yaycı"
       ],
       "content_type": "analyst"
     },
@@ -1039,7 +1032,7 @@
       "source": "61Saat Trabzon",
       "published": "Wed, 23 Dec 2026 19:04:00 +0300",
       "base_score": 100,
-      "candidate_score": 110,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Vazelon",
@@ -1049,24 +1042,6 @@
         "Maçka",
         "belediye başkanı",
         "anıt"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "b1d42961df52a2c570d4b15a",
-      "mode": "pontos_voice",
-      "title": "Γεωργάκης Καρβουνίδης: Ο Πόντιος που εξελέγη στην πρώτη οθωμανική Βουλή και ξεσήκωσε την Τραπεζούντα - pontosnews.gr",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQREU5S05aVllCd2ZreHNPeHZLZEJTYXkwT0REbDVmcDRaNXltN2tTa0RLMklKUnpaanVvSzBBd1d0Rk43Nm13Zmt1dFVZaVhlQmhDbFZMRV9ycUV6Z2dmb0RTZ2I3M2k4TF9odmFOX3E0N0tnc0IxazBKalRoOUZZYkRKMTVDNHFpRnVhdUtGeTVhYmFwVjF1UVVQNmZ3bXNGSjh3QnlrVHU5cGFydjl5Y3RIY2MySXB3a0dkc1ZURjNxanc1LWc?oc=5",
-      "source": "Greek Press Pontic Watch",
-      "published": "Wed, 23 Dec 2026 13:23:58 GMT",
-      "base_score": 100,
-      "candidate_score": 110,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Pontos",
-        "Πόντιος",
-        "Τραπεζούντα",
-        "Βουλή"
       ],
       "content_type": "news"
     },
@@ -1085,6 +1060,23 @@
         "ποντιακή",
         "Σύλλογος Ποντίων",
         "παράδοση"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "b124add42f2f7b4f55e5e1a8",
+      "mode": "pontos_voice",
+      "title": "Γεωργάκης Καρβουνίδης: Ο Πόντιος που εξελέγη στην πρώτη οθωμανική Βουλή και ξεσήκωσε την Τραπεζούντα - η ναυτεμπορικη",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQmhlUWRiZ3RNQ0NxTVlFa2NaS0J6NGF6RUNHUTRwdWRPWTIxZ0l6M3hyNWFHZWt0a1NSU3NYX3hQY2p4OWJUVzl4ZmZwYWVXbE5pbkR0ODQ3ejVGSHRqZVJJT05LZEdERXNqVUNrYXFNSUNHTmtPTEZXQkFGTjFwbW90Z01NSnFIZ0FGWS1iYjhlUmxhVmd3SHhTRmx2OVlHQVNVQUFPR0dkNDNCc2dsbWgxN3lWekJfSkFCY09qS0lzX1Y5QVBPMGVxcTF3Ylc5aU95eG53REltRkZYTVE?oc=5",
+      "source": "Greek Press Pontic Watch",
+      "published": "Wed, 23 Dec 2026 19:32:52 GMT",
+      "base_score": 84,
+      "candidate_score": 94,
+      "priority": "High",
+      "matched_keywords": [
+        "Πόντιος",
+        "Τραπεζούντα",
+        "Βουλή"
       ],
       "content_type": "news"
     },
