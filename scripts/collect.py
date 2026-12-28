@@ -319,6 +319,10 @@ def collect_source(source: dict, keywords: dict, modes: dict):
     checked = now.isoformat()
     try:
         feed = feedparser.parse(source["url"])
+        # A few Pontos Voice watches have a secondary search for unindexed
+        # institutions or feeds which temporarily return malformed XML.
+        if source.get("fallback_url") and not feed.entries:
+            feed = feedparser.parse(source["fallback_url"])
         if getattr(feed, "bozo", False) and not feed.entries:
             raise RuntimeError(str(getattr(feed, "bozo_exception", "feed parse error")))
         full_text_attempts = 0

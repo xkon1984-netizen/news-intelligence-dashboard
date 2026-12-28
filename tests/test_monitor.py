@@ -118,7 +118,7 @@ class PontosVoiceRegressionTests(unittest.TestCase):
     def test_all_requested_sources_exclusive_to_pontos_voice(self):
         expected_domains = {
             "epontos.blogspot.com", "poe.org.gr", "pops.gr", "efxinos.gr", "epm.gr",
-            "panagiasoumela.gr", "makthes.gr", "voria.gr", "thesstoday.gr", "kozan.gr",
+            "panagiasoumela.gr", "emakedonia.gr", "voria.gr", "thesstoday.gr", "kozan.gr",
             "eordaia.org", "proinos-typos.gr", "xronikadramas.gr", "maxitis.gr",
             "xronos.gr", "thrakitoday.com", "neoskosmos.com", "ekirikas.com",
         }
@@ -165,6 +165,20 @@ class PontosVoiceRegressionTests(unittest.TestCase):
                 items = self.collect(source, title)
                 self.assertEqual(len(items), 1)
                 self.assertIn("pontos_voice", items[0]["scores"])
+
+    def test_configured_pontos_fallback_handles_empty_or_malformed_feed(self):
+        source = next(s for s in self.greek_sources if s["name"] == "Εύξεινος Λέσχη Θεσσαλονίκης Watch")
+        entry = {"title": "Εύξεινος Λέσχη: εκδήλωση για τον Πόντο", "link": "https://example.org/news/2"}
+        for bozo in (False, True):
+            with self.subTest(bozo=bozo), patch.object(collector, "SOURCE_HEALTH", []), \
+                 patch.object(collector.feedparser, "parse", side_effect=[
+                     SimpleNamespace(entries=[], bozo=bozo), SimpleNamespace(entries=[entry])
+                 ]) as parse:
+                items = collector.collect_source(source, self.keywords, self.modes)
+                self.assertEqual(len(items), 1)
+                self.assertEqual([call.args[0] for call in parse.call_args_list],
+                                 [source["url"], source["fallback_url"]])
+                self.assertEqual(collector.SOURCE_HEALTH[-1]["status"], "ok")
 
     def test_greek_club_spelling_is_also_filtered(self):
         self.assertTrue(collector.pontos_football_only("Τραμπζονσπόρ: Νέα μεταγραφή"))

@@ -56,12 +56,14 @@ sources:
     source_weight: 1.25
 
   - name: Πανελλήνια Ομοσπονδία Ποντιακών Σωματείων (ΠΟΠΣ) Watch
-    url: "https://news.google.com/rss/search?q=%28site%3Apops.gr+OR+%22%CE%A0%CE%B1%CE%BD%CE%B5%CE%BB%CE%BB%CE%AE%CE%BD%CE%B9%CE%B1+%CE%9F%CE%BC%CE%BF%CF%83%CF%80%CE%BF%CE%BD%CE%B4%CE%AF%CE%B1+%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+%CE%A3%CF%89%CE%BC%CE%B1%CF%84%CE%B5%CE%AF%CF%89%CE%BD%22%29&hl=el&gl=GR&ceid=GR%3Ael"
+    url: "https://news.google.com/rss/search?q=site%3Apops.gr&hl=el&gl=GR&ceid=GR%3Ael"
+    fallback_url: "https://news.google.com/rss/search?q=%22%CE%A0%CE%B1%CE%BD%CE%B5%CE%BB%CE%BB%CE%AE%CE%BD%CE%B9%CE%B1+%CE%9F%CE%BC%CE%BF%CF%83%CF%80%CE%BF%CE%BD%CE%B4%CE%AF%CE%B1+%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+%CE%A3%CF%89%CE%BC%CE%B1%CF%84%CE%B5%CE%AF%CF%89%CE%BD%22+OR+%22%CE%A0%CE%B1%CE%BD%CE%B5%CE%BB%CE%BB%CE%AE%CE%BD%CE%B9%CE%B1%CF%82+%CE%9F%CE%BC%CE%BF%CF%83%CF%80%CE%BF%CE%BD%CE%B4%CE%AF%CE%B1%CF%82+%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+%CE%A3%CF%89%CE%BC%CE%B1%CF%84%CE%B5%CE%AF%CF%89%CE%BD%22+OR+(%22%CE%A0%CE%9F%CE%A0%CE%A3%22+%22%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD%22)&hl=el&gl=GR&ceid=GR%3Ael"
     modes: [pontos_voice]
     source_weight: 1.25
 
   - name: Εύξεινος Λέσχη Θεσσαλονίκης Watch
-    url: "https://news.google.com/rss/search?q=%28site%3Aefxinos.gr+OR+%22%CE%95%CF%8D%CE%BE%CE%B5%CE%B9%CE%BD%CE%BF%CF%82+%CE%9B%CE%AD%CF%83%CF%87%CE%B7+%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%CF%82%22+OR+%22%CE%95%CF%85%CE%BE%CE%B5%CE%AF%CE%BD%CE%BF%CF%85+%CE%9B%CE%AD%CF%83%CF%87%CE%B7%CF%82+%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%CF%82%22%29&hl=el&gl=GR&ceid=GR%3Ael"
+    url: "https://news.google.com/rss/search?q=site%3Aefxinos.gr&hl=el&gl=GR&ceid=GR%3Ael"
+    fallback_url: "https://news.google.com/rss/search?q=%22%CE%95%CF%8D%CE%BE%CE%B5%CE%B9%CE%BD%CE%BF%CF%82+%CE%9B%CE%AD%CF%83%CF%87%CE%B7+%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%CF%82%22+OR+%22%CE%95%CF%85%CE%BE%CE%B5%CE%AF%CE%BD%CE%BF%CF%85+%CE%9B%CE%AD%CF%83%CF%87%CE%B7%CF%82+%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%CF%82%22&hl=el&gl=GR&ceid=GR%3Ael"
     modes: [pontos_voice]
     source_weight: 1.25
 
@@ -77,7 +79,7 @@ sources:
 
   # Local Greek and diaspora press; limit searches to Pontic topics.
   - name: Μακεδονία Pontic Watch
-    url: "https://news.google.com/rss/search?q=site%3Amakthes.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    url: "https://news.google.com/rss/search?q=site%3Aemakedonia.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
     modes: [pontos_voice]
     source_weight: 1.15
 
@@ -107,7 +109,8 @@ sources:
     source_weight: 1.15
 
   - name: Χρονικά Δράμας Pontic Watch
-    url: "https://news.google.com/rss/search?q=site%3Axronikadramas.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    url: "https://news.google.com/rss/search?q=site%3Axronikadramas.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC%29&hl=el&gl=GR&ceid=GR%3Ael"
+    fallback_url: "https://news.google.com/rss/search?q=site%3Axronikadramas.gr&hl=el&gl=GR&ceid=GR%3Ael"
     modes: [pontos_voice]
     source_weight: 1.15
 
