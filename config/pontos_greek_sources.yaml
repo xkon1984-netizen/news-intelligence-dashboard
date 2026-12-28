@@ -138,3 +138,155 @@ sources:
     url: "https://news.google.com/rss/search?q=site%3Aekirikas.com+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
     modes: [pontos_voice]
     source_weight: 1.15
+
+  # Additional regional, religious, national and diaspora Greek outlets.
+  # Parentheses keep the site: restriction applied to the whole Pontic query.
+  - name: Εφημερίδα των Συντακτών Pontos Tag
+    url: "https://www.efsyn.gr/tag/pontos/feed/"
+    fallback_url: "https://news.google.com/rss/search?q=site%3Aefsyn.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Παμποντιακή Ομοσπονδία Ελλάδος RSS
+    url: "https://poe.org.gr/feed/"
+    fallback_url: "https://news.google.com/rss/search?q=site%3Apoe.org.gr&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.25
+
+  - name: Μακεδονικά Νέα Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Amakedonikanea.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Thestival Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Athestival.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: RThess Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Arthess.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Τύπος Θεσσαλονίκης Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Atyposthes.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Parallaxi Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aparallaximag.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Οδηγός Πιερίας Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aodigos-pierias.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Ολύμπιο Βήμα Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aolympiobima.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Kozani.tv Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Akozani.tv+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Ο Χρόνος Κοζάνης Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Axronos-kozanis.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: E-ptolemeos Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Ae-ptolemeos.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Πρωινός Λόγος Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aprlogos.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Βεροιώτης Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Averiotis.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Faretra Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Afaretra.info+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Alpha News Δράμας Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aalpha-news.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Kavala Post Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Akavalapost.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Παρατηρητής της Θράκης Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aparatiritis-news.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Alexpolis Online Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aalexpolisonline.com+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Ορθόδοξος Τύπος Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aorthodoxostypos.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Ορθοδοξία Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aorthodoxia.info+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Πρακτορείο Ορθοδοξία Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aorthodoxianewsagency.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Dogma Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Adogma.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: Δρόμος της Αριστεράς Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aedromos.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]
+
+  - name: HuffPost Greece Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Ahuffingtonpost.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+    required_any: ["Πόντος", "του Πόντου", "Πόντιοι", "Ποντίων", "Ποντίους", "Πόντιος", "Πόντια", "ποντιακ", "Σουμελά", "Τραπεζούντα", "Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Παμποντιακ", "Ρωμέικ", "Ρωμαίικ", "Κερασούντα", "Βαζελών", "Περιστερεώτ", "Σέρρα", "Ένωση Ποντίων", "Σύλλογος Ποντίων"]

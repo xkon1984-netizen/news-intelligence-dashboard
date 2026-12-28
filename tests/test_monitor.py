@@ -121,16 +121,24 @@ class PontosVoiceRegressionTests(unittest.TestCase):
             "panagiasoumela.gr", "emakedonia.gr", "voria.gr", "thesstoday.gr", "kozan.gr",
             "eordaia.org", "proinos-typos.gr", "xronikadramas.gr", "maxitis.gr",
             "xronos.gr", "thrakitoday.com", "neoskosmos.com", "ekirikas.com",
+            "makedonikanea.gr", "thestival.gr", "rthess.gr", "typosthes.gr",
+            "parallaximag.gr", "odigos-pierias.gr", "olympiobima.gr", "kozani.tv",
+            "xronos-kozanis.gr", "e-ptolemeos.gr", "prlogos.gr", "veriotis.gr",
+            "faretra.info", "alpha-news.gr", "kavalapost.gr", "paratiritis-news.gr",
+            "alexpolisonline.com", "orthodoxostypos.gr", "orthodoxia.info",
+            "orthodoxianewsagency.gr", "dogma.gr", "edromos.gr", "efsyn.gr",
+            "huffingtonpost.gr",
         }
         found_domains = set()
         for source in self.greek_sources:
             self.assertEqual(source["modes"], ["pontos_voice"])
             parsed = urlparse(source["url"])
-            if parsed.hostname == "news.google.com":
+            hostname = (parsed.hostname or "").removeprefix("www.")
+            if hostname == "news.google.com":
                 query = parse_qs(parsed.query)["q"][0]
                 found_domains.update(domain for domain in expected_domains if f"site:{domain}" in query)
             else:
-                found_domains.add(parsed.hostname)
+                found_domains.add(hostname)
         self.assertEqual(found_domains, expected_domains)
         self.assertEqual(len({s["name"] for s in self.greek_sources}), len(self.greek_sources))
 
@@ -183,6 +191,34 @@ class PontosVoiceRegressionTests(unittest.TestCase):
     def test_greek_club_spelling_is_also_filtered(self):
         self.assertTrue(collector.pontos_football_only("Τραμπζονσπόρ: Νέα μεταγραφή"))
         self.assertFalse(collector.pontos_football_only("Τραμπζονσπόρ: Επίσκεψη στην Παναγία Σουμελά"))
+
+    def test_new_regional_source_keeps_pontic_story_and_drops_sports_points(self):
+        source = next(s for s in self.greek_sources if s["name"] == "Thestival Pontic Watch")
+        kept = self.collect(source, "Οι Μωμόγεροι ζωντάνεψαν την ποντιακή παράδοση στη Θεσσαλονίκη")
+        self.assertEqual(len(kept), 1)
+        self.assertIn("pontos_voice", kept[0]["scores"])
+        dropped = self.collect(source, "ΠΑΟΚ: Νίκη στον πόντο κόντρα στον Παναθηναϊκό")
+        self.assertEqual(dropped, [])
+        street = self.collect(source, "Καλαμαριά: Ανοίγει ο δρόμος για τη διάνοιξη της οδού Πόντου")
+        self.assertEqual(street, [])
+        self.assertFalse(collector.keyword_matches("το ποντίκι στο τυρί", "ποντιακ"))
+
+    def test_poe_rss_keeps_federation_posts_without_topic_keywords(self):
+        source = next(s for s in self.greek_sources if s["name"] == "Παμποντιακή Ομοσπονδία Ελλάδος RSS")
+        items = self.collect(
+            source,
+            "Ευχές για τα Χριστούγεννα",
+            "Το άρθρο εμφανίστηκε πρώτα στο Παμποντιακή Ομοσπονδία Ελλάδος.",
+        )
+        self.assertEqual(len(items), 1)
+        self.assertIn("pontos_voice", items[0]["scores"])
+
+    def test_efsyn_pontos_tag_feed_is_configured(self):
+        source = next(s for s in self.greek_sources if s["name"] == "Εφημερίδα των Συντακτών Pontos Tag")
+        self.assertEqual(source["url"], "https://www.efsyn.gr/tag/pontos/feed/")
+        self.assertIn("site%3Aefsyn.gr", source["fallback_url"])
+        items = self.collect(source, "Ημέρα Μνήμης για τη Γενοκτονία των Ελλήνων του Πόντου")
+        self.assertEqual(len(items), 1)
 
 
 if __name__ == "__main__":
