@@ -43,3 +43,95 @@ sources:
     url: https://news.google.com/rss/search?q=site%3Aamna.gr+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC&hl=el&gl=GR&ceid=GR%3Ael
     modes: [pontos_voice]
     source_weight: 1.10
+
+  # Dedicated Pontic media and institutions (official domain or named announcements).
+  - name: e-Pontos
+    url: "https://epontos.blogspot.com/feeds/posts/default?alt=rss"
+    modes: [pontos_voice]
+    source_weight: 1.25
+
+  - name: Παμποντιακή Ομοσπονδία Ελλάδος (ΠΟΕ) Watch
+    url: "https://news.google.com/rss/search?q=%28site%3Apoe.org.gr+OR+%22%CE%A0%CE%B1%CE%BC%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+%CE%9F%CE%BC%CE%BF%CF%83%CF%80%CE%BF%CE%BD%CE%B4%CE%AF%CE%B1+%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%BF%CF%82%22%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.25
+
+  - name: Πανελλήνια Ομοσπονδία Ποντιακών Σωματείων (ΠΟΠΣ) Watch
+    url: "https://news.google.com/rss/search?q=%28site%3Apops.gr+OR+%22%CE%A0%CE%B1%CE%BD%CE%B5%CE%BB%CE%BB%CE%AE%CE%BD%CE%B9%CE%B1+%CE%9F%CE%BC%CE%BF%CF%83%CF%80%CE%BF%CE%BD%CE%B4%CE%AF%CE%B1+%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+%CE%A3%CF%89%CE%BC%CE%B1%CF%84%CE%B5%CE%AF%CF%89%CE%BD%22%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.25
+
+  - name: Εύξεινος Λέσχη Θεσσαλονίκης Watch
+    url: "https://news.google.com/rss/search?q=%28site%3Aefxinos.gr+OR+%22%CE%95%CF%8D%CE%BE%CE%B5%CE%B9%CE%BD%CE%BF%CF%82+%CE%9B%CE%AD%CF%83%CF%87%CE%B7+%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%CF%82%22+OR+%22%CE%95%CF%85%CE%BE%CE%B5%CE%AF%CE%BD%CE%BF%CF%85+%CE%9B%CE%AD%CF%83%CF%87%CE%B7%CF%82+%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%CF%82%22%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.25
+
+  - name: Επιτροπή Ποντιακών Μελετών Watch
+    url: "https://news.google.com/rss/search?q=%28site%3Aepm.gr+OR+%22%CE%95%CF%80%CE%B9%CF%84%CF%81%CE%BF%CF%80%CE%AE+%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+%CE%9C%CE%B5%CE%BB%CE%B5%CF%84%CF%8E%CE%BD%22+OR+%22%CE%95%CF%80%CE%B9%CF%84%CF%81%CE%BF%CF%80%CE%AE%CF%82+%CE%A0%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+%CE%9C%CE%B5%CE%BB%CE%B5%CF%84%CF%8E%CE%BD%22%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.25
+
+  - name: Ίδρυμα Παναγία Σουμελά Watch
+    url: "https://news.google.com/rss/search?q=%28site%3Apanagiasoumela.gr+OR+%22%CE%8A%CE%B4%CF%81%CF%85%CE%BC%CE%B1+%CE%A0%CE%B1%CE%BD%CE%B1%CE%B3%CE%AF%CE%B1+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC%22+OR+%22%CE%99%CE%B4%CF%81%CF%8D%CE%BC%CE%B1%CF%84%CE%BF%CF%82+%CE%A0%CE%B1%CE%BD%CE%B1%CE%B3%CE%AF%CE%B1+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC%22%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.25
+
+  # Local Greek and diaspora press; limit searches to Pontic topics.
+  - name: Μακεδονία Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Amakthes.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Voria Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Avoria.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: ThessToday Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Athesstoday.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Kozan.gr Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Akozan.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Eordaia.org Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aeordaia.org+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Πρωινός Τύπος Δράμας Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aproinos-typos.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Χρονικά Δράμας Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Axronikadramas.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Μαχητής Κιλκίς Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Amaxitis.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Χρόνος Κομοτηνής Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Axronos.gr+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: ThrakiToday Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Athrakitoday.com+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Neos Kosmos Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aneoskosmos.com+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%22Pontian%22+OR+%22Pontic%22+OR+%22Pontian+Greeks%22%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15
+
+  - name: Εθνικός Κήρυκας Pontic Watch
+    url: "https://news.google.com/rss/search?q=site%3Aekirikas.com+%28%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%82+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%BF%CF%85+OR+%CE%A0%CF%8C%CE%BD%CF%84%CE%B9%CE%BF%CE%B9+OR+%CE%A0%CE%BF%CE%BD%CF%84%CE%AF%CF%89%CE%BD+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AC+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CE%AE+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8C%CF%82+OR+%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%B1%CE%BA%CF%8E%CE%BD+OR+%CE%A3%CE%BF%CF%85%CE%BC%CE%B5%CE%BB%CE%AC+OR+%CE%9C%CF%89%CE%BC%CF%8C%CE%B3%CE%B5%CF%81%CE%BF%CE%B9+OR+%CE%A1%CF%89%CE%BC%CE%AD%CE%B9%CE%BA%CE%B1+OR+%CE%A3%CE%AD%CF%81%CF%81%CE%B1%29&hl=el&gl=GR&ceid=GR%3Ael"
+    modes: [pontos_voice]
+    source_weight: 1.15

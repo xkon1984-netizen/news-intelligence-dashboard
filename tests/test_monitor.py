@@ -1,6 +1,9 @@
 import importlib.util
 import pathlib
 import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
+from urllib.parse import parse_qs, urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
@@ -88,6 +91,84 @@ class MonitorRegressionTests(unittest.TestCase):
     def test_acronym_boundary_still_prevents_false_positive(self):
         self.assertFalse(collector.keyword_matches("crocodilettpstory", "TTP"))
         self.assertTrue(collector.keyword_matches("TTP saldırısı", "TTP"))
+
+
+class PontosVoiceRegressionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        config = ROOT / "config"
+        cls.keywords = collector.load_yaml(config / "keywords.yaml")
+        for path in ("pontos_turkey_keywords.yaml", "pontos_greek_keywords.yaml"):
+            cls.keywords["pontos_voice"] = collector.merge_rules(
+                cls.keywords["pontos_voice"], collector.load_yaml(config / path)
+            )
+        cls.modes = collector.load_yaml(config / "modes.yaml")["modes"]
+        cls.greek_sources = collector.load_yaml(config / "pontos_greek_sources.yaml")["sources"]
+        cls.trabzon_source = next(
+            source for source in collector.load_yaml(config / "sources.yaml")["sources"]
+            if source["name"] == "Haber61 Trabzon"
+        )
+
+    def collect(self, source, title, summary=""):
+        entry = {"title": title, "summary": summary, "link": "https://example.org/news/1"}
+        with patch.object(collector.feedparser, "parse", return_value=SimpleNamespace(entries=[entry])), \
+             patch.object(collector, "SOURCE_HEALTH", []):
+            return collector.collect_source(source, self.keywords, self.modes)
+
+    def test_all_requested_sources_exclusive_to_pontos_voice(self):
+        expected_domains = {
+            "epontos.blogspot.com", "poe.org.gr", "pops.gr", "efxinos.gr", "epm.gr",
+            "panagiasoumela.gr", "makthes.gr", "voria.gr", "thesstoday.gr", "kozan.gr",
+            "eordaia.org", "proinos-typos.gr", "xronikadramas.gr", "maxitis.gr",
+            "xronos.gr", "thrakitoday.com", "neoskosmos.com", "ekirikas.com",
+        }
+        found_domains = set()
+        for source in self.greek_sources:
+            self.assertEqual(source["modes"], ["pontos_voice"])
+            parsed = urlparse(source["url"])
+            if parsed.hostname == "news.google.com":
+                query = parse_qs(parsed.query)["q"][0]
+                found_domains.update(domain for domain in expected_domains if f"site:{domain}" in query)
+            else:
+                found_domains.add(parsed.hostname)
+        self.assertEqual(found_domains, expected_domains)
+        self.assertEqual(len({s["name"] for s in self.greek_sources}), len(self.greek_sources))
+
+    def test_trabzonspor_transfer_is_rejected_after_previously_passing_score(self):
+        title = "Trabzonspor'da transfer açıklaması: Karadeniz ekibi yeni oyuncuyu duyurdu"
+        score, _ = collector.score_text(title, self.keywords["pontos_voice"])
+        self.assertGreaterEqual(round(score * self.trabzon_source["source_weight"]), 30)
+        self.assertEqual(self.collect(self.trabzon_source, title), [])
+
+    def test_trabzonspor_heritage_story_in_snippet_still_passes(self):
+        items = self.collect(self.trabzon_source, "Trabzonspor'dan ziyaret",
+                             "Sümela Manastırı ve Rum Ortodoks kültürel mirası hakkında etkinlik.")
+        self.assertEqual(len(items), 1)
+        self.assertIn("pontos_voice", items[0]["scores"])
+
+    def test_trabzon_heritage_without_club_still_passes(self):
+        items = self.collect(self.trabzon_source, "Trabzon'da tarihi Rum kilisesi restore edildi")
+        self.assertEqual(len(items), 1)
+
+    def test_routine_football_not_removed_from_sportdog(self):
+        source = dict(self.trabzon_source, modes=["pontos_voice", "sportdog"])
+        items = self.collect(source, "Trabzonspor - AEK transfer agreement: Karadeniz ekibinden açıklama")
+        self.assertEqual(len(items), 1)
+        self.assertIn("sportdog", items[0]["scores"])
+        self.assertNotIn("pontos_voice", items[0]["scores"])
+
+    def test_greek_regional_story_matches_inflected_keywords(self):
+        source = next(s for s in self.greek_sources if s["name"] == "Kozan.gr Pontic Watch")
+        for title in ("Γιορτή των Ποντίων στην Κοζάνη", "Ποντιακά κάλαντα στην Πτολεμαΐδα",
+                      "Μωμογέρια στην Εορδαία"):
+            with self.subTest(title=title):
+                items = self.collect(source, title)
+                self.assertEqual(len(items), 1)
+                self.assertIn("pontos_voice", items[0]["scores"])
+
+    def test_greek_club_spelling_is_also_filtered(self):
+        self.assertTrue(collector.pontos_football_only("Τραμπζονσπόρ: Νέα μεταγραφή"))
+        self.assertFalse(collector.pontos_football_only("Τραμπζονσπόρ: Επίσκεψη στην Παναγία Σουμελά"))
 
 
 if __name__ == "__main__":

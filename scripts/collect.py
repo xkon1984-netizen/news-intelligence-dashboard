@@ -292,6 +292,27 @@ def group_reproductions(items):
     return output
 
 
+# A club name is not evidence of Pontic relevance. Keep stories about the club
+# only when the title or snippet also supplies distinct historical/cultural context.
+PONTOS_FOOTBALL_CLUB = re.compile(r"trabzon\s*spor|τραμπζον\s*σπ[όο]ρ", re.IGNORECASE)
+PONTOS_HERITAGE_CONTEXT = (
+    "Sümela", "Sumela", "Rumca", "Rumce", "Romeika", "Romeyka",
+    "Rum Ortodoks", "Rum kilisesi", "Rum manastır", "Rum manastir", "Pontus",
+    "Vazelon", "Theoskepastos", "Komnenos", "mübadele", "mubadele",
+    "tarihi kilise", "tarihi manastır", "tarihi manastir", "kültürel miras",
+    "ποντιακ", "ποντιακή γενοκτονία", "Γενοκτονία των Ποντίων", "Σουμελά",
+    "Ρωμέικα", "Ρωμαίικα", "Βαζελώνα", "Βαζελώνος", "Περιστερεώτα",
+    "Αγία Σοφία Τραπεζούντας", "Μωμόγερ", "Μωμογέρ", "Μωμόερ", "Μωμοέρ", "Κοτσαγκέλ",
+    "Pontic Greek", "Pontian Greek", "Pontian genocide", "Pontic genocide",
+)
+
+
+def pontos_football_only(text: str) -> bool:
+    return bool(PONTOS_FOOTBALL_CLUB.search(text)) and not any(
+        keyword_matches(text, kw) for kw in PONTOS_HERITAGE_CONTEXT
+    )
+
+
 def collect_source(source: dict, keywords: dict, modes: dict):
     results = []
     now = datetime.now(timezone.utc)
@@ -333,6 +354,8 @@ def collect_source(source: dict, keywords: dict, modes: dict):
                 continue
             scores, matches = {}, {}
             for mode in source.get("modes", []):
+                if mode == "pontos_voice" and pontos_football_only(text):
+                    continue
                 raw_score, matched = score_text(text, keywords.get(mode, {}))
                 weighted = min(100, round(raw_score * float(source.get("source_weight", 1))))
                 threshold = int(modes.get(mode, {}).get("threshold", 0))
