@@ -25,7 +25,11 @@ It does not rewrite articles and does not use AI APIs.
 
 ## Update cadence
 
-The collector is configured to run every 15 minutes after the workflow reaches the default branch.
+The collector runs eight times a day at minute 23 past every third hour (UTC), and it can be started by hand with `workflow_dispatch`. A 15-minute cron was delayed and dropped by GitHub Actions often enough that `data/news.json` only moved about once a day. The schedule stays on the free GitHub-hosted runner.
+
+## Full text
+
+Google News RSS links of the form `/rss/articles/CBMi…` wrap a signed token and do not contain the publisher URL. Resolving them needs Google's signed redirect call, which is not stable from GitHub Actions, so those items stay on the summary (`Διαθέσιμη μόνο περίληψη`). Direct outlet RSS feeds use the article URL, and the collector reads that public page when it can.
 
 ## Next steps
 

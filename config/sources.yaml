@@ -1,7 +1,10 @@
 # News feeds used by the monitor.
 sources:
   # Geopolitico — broad geopolitical, defence and Greek-interest watch.
-  - {name: NATO News, url: "https://www.nato.int/cps/en/natohq/news_rss.htm", modes: [geopolitico], source_weight: 1.15}
+  # nato.int/cps/en/natohq/news_rss.htm now returns a 404 HTML page, which
+  # feedparser reported as "not well-formed (invalid token)". Google News
+  # indexes the current NATO news pages.
+  - {name: NATO News, url: "https://news.google.com/rss/search?q=site%3Anato.int+when%3A7d&hl=en&gl=US&ceid=US%3Aen", modes: [geopolitico], source_weight: 1.15, max_age_days: 8}
   - {name: Defense News, url: "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", modes: [geopolitico], source_weight: 1.10}
   - {name: Breaking Defense Watch, url: "https://news.google.com/rss/search?q=site%3Abreakingdefense.com+Greece+OR+Turkey+OR+Israel+OR+India+OR+NATO&hl=en&gl=US&ceid=US%3Aen", modes: [geopolitico], source_weight: 1.10}
   - {name: Janes Watch, url: "https://news.google.com/rss/search?q=site%3Ajanes.com+Greece+OR+Turkey+OR+Cyprus+OR+Israel+OR+India+OR+Pakistan&hl=en&gl=US&ceid=US%3Aen", modes: [geopolitico], source_weight: 1.15}
@@ -41,11 +44,11 @@ sources:
   - {name: F35 Drone Navy Watch, url: "https://news.google.com/rss/search?q=F-35+OR+drone+warfare+OR+naval+warfare+OR+Black+Sea+NATO+Turkey+Greece&hl=en&gl=US&ceid=US%3Aen", modes: [geopolitico], source_weight: 1.10}
 
   # Pontos Voice.
-  - {name: 61Saat Trabzon, url: "https://www.61saat.com/rss", modes: [pontos_voice], source_weight: 1.15}
-  - {name: Sayfa61 Trabzon, url: "https://news.google.com/rss/search?q=site%3Asayfa61.com&hl=tr&gl=TR&ceid=TR%3Atr", modes: [pontos_voice], source_weight: 1.10}
-  - {name: Haber61 Trabzon, url: "https://news.google.com/rss/search?q=site%3Ahaber61.net&hl=tr&gl=TR&ceid=TR%3Atr", modes: [pontos_voice], source_weight: 1.10}
-  - {name: Gumushane.gen.tr, url: "https://news.google.com/rss/search?q=site%3Agumushane.gen.tr&hl=tr&gl=TR&ceid=TR%3Atr", modes: [pontos_voice], source_weight: 1.05}
-  - {name: Ordu Yorum, url: "https://news.google.com/rss/search?q=site%3Aorduyorum.com&hl=tr&gl=TR&ceid=TR%3Atr", modes: [pontos_voice], source_weight: 1.00}
+  - {name: 61Saat Trabzon, url: "https://www.61saat.com/rss", modes: [pontos_voice], source_weight: 1.15, noise_profile: pontos_local}
+  - {name: Sayfa61 Trabzon, url: "https://news.google.com/rss/search?q=site%3Asayfa61.com&hl=tr&gl=TR&ceid=TR%3Atr", modes: [pontos_voice], source_weight: 1.10, noise_profile: pontos_local}
+  - {name: Haber61 Trabzon, url: "https://news.google.com/rss/search?q=site%3Ahaber61.net&hl=tr&gl=TR&ceid=TR%3Atr", modes: [pontos_voice], source_weight: 1.10, noise_profile: pontos_local}
+  - {name: Gumushane.gen.tr, url: "https://news.google.com/rss/search?q=site%3Agumushane.gen.tr&hl=tr&gl=TR&ceid=TR%3Atr", modes: [pontos_voice], source_weight: 1.05, noise_profile: pontos_local}
+  - {name: Ordu Yorum, url: "https://news.google.com/rss/search?q=site%3Aorduyorum.com&hl=tr&gl=TR&ceid=TR%3Atr", modes: [pontos_voice], source_weight: 1.00, noise_profile: pontos_local}
 
   # Sportdog sources live exclusively in config/sportdog_sources.yaml.
   # This prevents broad BBC/UEFA/global-transfer feeds from leaking unrelated football news.

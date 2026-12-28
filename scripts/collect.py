@@ -1,3 +1,4 @@
+import base64
 import json
 import re
 from difflib import SequenceMatcher
@@ -32,10 +33,160 @@ def merge_rules(base: dict, extra: dict) -> dict:
 
 
 def keyword_matches(text: str, keyword: str) -> bool:
+    if not keyword or not text:
+        return False
     if keyword.isupper() and keyword.isalnum() and len(keyword) <= 5:
         pattern = rf"(?<!\w){re.escape(keyword)}(?!\w)"
         return re.search(pattern, text, flags=re.IGNORECASE | re.UNICODE) is not None
     return keyword.casefold() in text.casefold()
+
+
+def terms_hit(text: str, terms) -> list:
+    return [term for term in (terms or []) if term and keyword_matches(text, term)]
+
+
+def excluded_by_rules(text: str, exclude_any=None, exclude_unless_any=None) -> bool:
+    """Drop noise unless a keeping term is also present.
+
+    exclude_unless_any means the item must carry one of those terms
+    (a Pontic heritage word, for example). A keeping term wins over
+    exclude_any, so a mayor visiting Sümela is kept.
+    """
+    unless = [term for term in (exclude_unless_any or []) if term]
+    banned = [term for term in (exclude_any or []) if term]
+    if unless and any(keyword_matches(text, term) for term in unless):
+        return False
+    if any(keyword_matches(text, term) for term in banned):
+        return True
+    return bool(unless)
+
+
+def noise_profile_for(source: dict, noise_filters: dict) -> dict:
+    filters = noise_filters or {}
+    profiles = filters.get("profiles") or {}
+    name = source.get("noise_profile")
+    if not name and "sportdog" in (source.get("modes") or []):
+        name = "sportdog"
+    return profiles.get(name) or {}
+
+
+def turkey_greece_relevance(text: str, rules: dict, noise_text: str = None):
+    """Return (relevant, hits) for a Turkish outlet item.
+
+    Sports, weather, and recipe headlines are rejected. A core
+    Aegean/EastMed/Cyprus/defense term is enough. Otherwise the item
+    needs a Greece actor plus a policy term, or a Turkish security
+    principal plus a defense term. Bare "NATO" is not enough.
+
+    noise_text, when set, is the only place sports words are checked.
+    A full-text read must not drop a real story because a related-link
+    widget says "derbi", and it must not promote an unrelated story
+    because the page footer says "NATO".
+    """
+    if not rules:
+        return False, []
+    if terms_hit(text if noise_text is None else noise_text, rules.get("noise_any")):
+        return False, []
+    core = terms_hit(text, rules.get("core_any"))
+    if core:
+        return True, core
+    actors = terms_hit(text, rules.get("actor_any"))
+    policy = terms_hit(text, rules.get("policy_any"))
+    if actors and policy:
+        return True, actors + policy
+    security = terms_hit(text, rules.get("security_any"))
+    defense = terms_hit(text, rules.get("defense_any"))
+    if security and defense:
+        return True, security + defense
+    return False, []
+
+
+def floor_weighted_score(weighted: int, threshold: int, relevant: bool) -> int:
+    """Let one real Turkey-Greece topic clear the mode threshold.
+
+    A lone high-value term such as Ege or Kıbrıs was landing at 26-34
+    after source weights and banker's rounding, so the item was dropped.
+    """
+    if relevant and weighted < threshold:
+        return threshold
+    return weighted
+
+
+def sanitize_xml(text: str) -> str:
+    """Repair RSS/Atom that is almost well-formed.
+
+    NATO's retired feed, and some Google News responses, fail XML parsing
+    on a bare ampersand or a stray control character. This does not try
+    to interpret HTML.
+    """
+    text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text or "")
+    return re.sub(
+        r"&(?!(?:[a-zA-Z][a-zA-Z0-9]+|#[0-9]+|#x[0-9a-fA-F]+);)",
+        "&amp;",
+        text,
+    )
+
+
+def feed_body_is_html(raw: bytes) -> bool:
+    head = (raw or b"").lstrip()[:400].lower()
+    return head.startswith(b"<html") or head.startswith(b"<!doctype html") or head.startswith(b"<head")
+
+
+def resolve_public_article_url(url: str):
+    """Return a publisher URL when it is already direct or locally decodable.
+
+    Google News RSS links look like /rss/articles/CBMi.... Current ids wrap
+    a signed AU_yqL token and do not contain the publisher URL. Opening
+    them from GitHub Actions stays on news.google.com, so full text is
+    unavailable. Decoding those tokens needs Google's signed batchexecute
+    call, which is not stable enough for this free workflow. Legacy
+    payloads that still embed an http(s) URL are recovered locally.
+    """
+    if not url:
+        return None
+    if "news.google." not in url:
+        return url
+    match = re.search(r"/articles/([^?#]+)", url)
+    if not match:
+        return None
+    token = match.group(1)
+    padded = token + "=" * (-len(token) % 4)
+    try:
+        raw = base64.urlsafe_b64decode(padded)
+    except Exception:
+        return None
+    for item in re.findall(rb"https?://[^\x00-\x20\"'<>\\]{8,500}", raw):
+        decoded = item.decode("ascii", errors="ignore")
+        decoded = re.split(r"[^\w\-._~:/?#\[\]@!$&'()*+,;=%]", decoded)[0]
+        if decoded.startswith("http") and "news.google." not in decoded:
+            return decoded
+    return None
+
+
+def fetch_feed(url: str, timeout: int = 15):
+    response = requests.get(
+        url,
+        timeout=timeout,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+        },
+    )
+    response.raise_for_status()
+    if feed_body_is_html(response.content):
+        raise RuntimeError(f"feed URL returned HTML instead of RSS or Atom ({response.status_code})")
+    text = sanitize_xml(response.content.decode("utf-8-sig", errors="replace"))
+    feed = feedparser.parse(text)
+    if getattr(feed, "bozo", False) and not feed.entries:
+        raise RuntimeError(str(getattr(feed, "bozo_exception", "feed parse error")))
+    return feed
+
+
+def load_noise_filters():
+    path = ROOT / "config" / "noise_filters.yaml"
+    if not path.exists():
+        return {}
+    return load_yaml(path) or {}
 
 
 def score_text(text: str, rules: dict):
@@ -77,11 +228,18 @@ def contains_greek(value: str) -> bool:
 
 
 def fetch_article_text(url: str, timeout: int = 8):
-    """Best-effort public-page read. Never bypasses paywalls or access controls."""
+    """Best-effort public-page read. Never bypasses paywalls or access controls.
+
+    Google News article ids that do not embed a publisher URL are left as
+    summary-only. No signed Google redirect lookup is attempted.
+    """
     if not url:
         return "", url, "no_url"
+    target = resolve_public_article_url(url)
+    if not target or "news.google." in target:
+        return "", url, "summary_only"
     try:
-        response = requests.get(url, timeout=timeout, headers={"User-Agent": USER_AGENT, "Accept-Language": "tr,en;q=0.8,el;q=0.7"}, allow_redirects=True)
+        response = requests.get(target, timeout=timeout, headers={"User-Agent": USER_AGENT, "Accept-Language": "tr,en;q=0.8,el;q=0.7"}, allow_redirects=True)
         response.raise_for_status()
         final_url = response.url
         if "news.google.com" in final_url:
@@ -204,9 +362,7 @@ def collect_mentions(cfg: dict):
         url = f"https://news.google.com/rss/search?q={quote_plus(search['query'])}&hl={hl}&gl={gl}&ceid={quote_plus(ceid)}"
         checked = now.isoformat()
         try:
-            feed = feedparser.parse(url)
-            if getattr(feed, "bozo", False) and not feed.entries:
-                raise RuntimeError(str(getattr(feed, "bozo_exception", "feed parse error")))
+            feed = fetch_feed(url)
             accepted = 0
             for entry in feed.entries[:100]:
                 title = (entry.get("title") or "").strip()
@@ -292,15 +448,17 @@ def group_reproductions(items):
     return output
 
 
-def collect_source(source: dict, keywords: dict, modes: dict):
+def collect_source(source: dict, keywords: dict, modes: dict, noise_filters=None):
     results = []
     now = datetime.now(timezone.utc)
     checked = now.isoformat()
     try:
-        feed = feedparser.parse(source["url"])
-        if getattr(feed, "bozo", False) and not feed.entries:
-            raise RuntimeError(str(getattr(feed, "bozo_exception", "feed parse error")))
+        feed = fetch_feed(source["url"])
         full_text_attempts = 0
+        profile = noise_profile_for(source, noise_filters or {})
+        turkey_rules = None
+        if source.get("content_type") == "turkey_greece":
+            turkey_rules = (noise_filters or {}).get("turkey_greece") or None
         for entry in feed.entries[:75]:
             title = (entry.get("title") or "").strip()
             url = (entry.get("link") or "").strip()
@@ -315,27 +473,61 @@ def collect_source(source: dict, keywords: dict, modes: dict):
             if max_age_days is not None and published_dt is not None and published_dt < now - timedelta(days=int(max_age_days)):
                 continue
 
+            if excluded_by_rules(f"{title} {summary} {url}", profile.get("exclude_any"), profile.get("exclude_unless_any")):
+                continue
+
             page_text, resolved_url, access = ("", url, "summary_only")
             text = f"{title} {summary}"
-            required_any = source.get("required_any", [])
-            initial_required = (not required_any) or any(keyword_matches(text, kw) for kw in required_any)
-            initial_best = 0
-            for mode in source.get("modes", []):
-                raw_score, _ = score_text(text, keywords.get(mode, {}))
-                initial_best = max(initial_best, min(100, round(raw_score * float(source.get("source_weight", 1)))))
-            threshold_floor = min([int(modes.get(m, {}).get("threshold", 0)) for m in source.get("modes", [])] or [0])
-            if source.get("fetch_full_text") and full_text_attempts < 3 and (not initial_required or initial_best < threshold_floor):
-                full_text_attempts += 1
-                page_text, resolved_url, access = fetch_article_text(url)
-                text = f"{title} {summary} {page_text}"
+            publisher_url = resolve_public_article_url(url)
+            can_fetch_direct = bool(publisher_url) and "news.google." not in publisher_url
+            relevant, rel_hits = (False, [])
+            if turkey_rules:
+                # Gate on the title only. RSS descriptions and page chrome
+                # repeat "NATO" and "Türkiye" inside unrelated stories.
+                relevant, rel_hits = turkey_greece_relevance(title, turkey_rules)
+                needs_body = False
+            else:
+                required_any = source.get("required_any", [])
+                initial_required = (not required_any) or any(keyword_matches(text, kw) for kw in required_any)
+                initial_best = 0
+                for mode in source.get("modes", []):
+                    raw_score, _ = score_text(text, keywords.get(mode, {}))
+                    initial_best = max(initial_best, min(100, round(raw_score * float(source.get("source_weight", 1)))))
+                threshold_floor = min([int(modes.get(m, {}).get("threshold", 0)) for m in source.get("modes", [])] or [0])
+                needs_body = (not initial_required) or initial_best < threshold_floor
 
-            if required_any and not any(keyword_matches(text, kw) for kw in required_any):
-                continue
+            # Direct publisher URLs can be read. Google News ids that do not
+            # embed a publisher URL are not fetched; that request only returns
+            # the Google interstitial and burns the workflow budget.
+            fetch_direct = source.get("fetch_full_text") and can_fetch_direct and (
+                (needs_body and full_text_attempts < 3) or (turkey_rules and relevant and full_text_attempts < 2)
+            )
+            if fetch_direct:
+                full_text_attempts += 1
+                page_text, resolved_url, access = fetch_article_text(publisher_url)
+                text = f"{title} {summary} {page_text}"
+                if turkey_rules and relevant:
+                    # Title stays the noise boundary. The body may add hits
+                    # for a story the title already accepted.
+                    relevant, rel_hits = turkey_greece_relevance(text, turkey_rules, noise_text=title)
+
+            if turkey_rules:
+                if not relevant:
+                    continue
+            else:
+                required_any = source.get("required_any", [])
+                if required_any and not any(keyword_matches(text, kw) for kw in required_any):
+                    continue
             scores, matches = {}, {}
             for mode in source.get("modes", []):
                 raw_score, matched = score_text(text, keywords.get(mode, {}))
                 weighted = min(100, round(raw_score * float(source.get("source_weight", 1))))
                 threshold = int(modes.get(mode, {}).get("threshold", 0))
+                if turkey_rules and relevant:
+                    weighted = floor_weighted_score(weighted, threshold, True)
+                    for hit in rel_hits:
+                        if hit not in matched:
+                            matched.append(hit)
                 if weighted >= threshold:
                     scores[mode] = weighted
                     matches[mode] = matched
@@ -435,7 +627,11 @@ def collect_analyst_news(analysts):
         hl, gl, ceid = locale_params(locale)
         query = " OR ".join(f'\"{a["name"]}\"' for a in group) + " when:3d"
         url = f"https://news.google.com/rss/search?q={quote_plus(query)}&hl={hl}&gl={gl}&ceid={quote_plus(ceid)}"
-        feed = feedparser.parse(url)
+        try:
+            feed = fetch_feed(url)
+        except Exception as exc:
+            print(f"Analyst feed failed: {exc}")
+            continue
         for entry in feed.entries[:100]:
             title = (entry.get("title") or "").strip()
             summary = (entry.get("summary") or "").strip()
@@ -612,11 +808,12 @@ def main():
         keywords["geopolitico"] = merge_rules(keywords.get("geopolitico", {}), load_yaml(geopolitico_turkey_keywords) or {})
 
     modes = load_yaml(ROOT / "config" / "modes.yaml").get("modes", {})
+    noise_filters = load_noise_filters()
     first_seen = load_first_seen()
     now = datetime.now(timezone.utc)
     items = []
     for source in source_cfg.get("sources", []):
-        items.extend(collect_source(source, keywords, modes))
+        items.extend(collect_source(source, keywords, modes, noise_filters))
 
     mentions_path = ROOT / "config" / "mentions.yaml"
     if mentions_path.exists():
