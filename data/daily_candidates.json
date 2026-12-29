@@ -1,41 +1,61 @@
 {
-  "generated_at": "2026-12-29T07:47:45.114104+00:00",
+  "generated_at": "2026-12-29T16:02:53.277584+00:00",
   "counts": {
-    "sportdog": 14,
+    "sportdog": 12,
     "geopolitico": 8,
     "pontos_voice": 6
   },
   "modes": {
     "sportdog": [
       {
-        "external_id": "060f9558a641017055e14ec2",
+        "external_id": "74b9548fade703a0de516103",
         "mode": "sportdog",
-        "title": "Panathinaikos interested in Roma defender Konstantinos Koulierakis, approach his agent - 懂球帝",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DNWdWM05YbzRSV0lTNkdoZEw3VkJwTkZvX0NIWmxiUlRiV0dTZ1lRbVlKNzFlNmp5MHZHSE1fdHh4Y00tcnh3ZGpwTlVyamp3NHJ6WGtaZw?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Mon, 28 Dec 2026 10:29:00 GMT",
-        "base_score": 80,
-        "candidate_score": 91,
-        "priority": "High",
+        "title": "Omer Yurtseven returns to Greece: Former Panathinaikos big agrees to multi-year deal with PAOK - basketballsphere.com",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SUUtsc2pBTm5jbmdXbjBWTm16ckp5MmdtYzk3Sll3OW9JMlBnVTdPYUN1NUxSMEpuMWJCLVF3a3hySkgtTkxVWXlNZWFBME0tdmNCeU1Tbm1XOHZFRHJZeG5URHpsLS1R?oc=5",
+        "source": "PAOK Rumour Watch",
+        "published": "Tue, 29 Dec 2026 14:20:51 GMT",
+        "base_score": 94,
+        "candidate_score": 130,
+        "priority": "URGENT",
         "matched_keywords": [
           "Panathinaikos",
-          "interested in",
-          "defender",
-          "agent"
+          "PAOK",
+          "deal",
+          "Greece"
         ],
         "content_type": "news",
-        "editorial_type": "Team News",
+        "editorial_type": "Transfer Report",
         "team": "Panathinaikos",
         "readiness": "READY",
         "needs_second_source": false
       },
       {
-        "external_id": "db92fa358e267c751b96b937",
+        "external_id": "23cd42c5ec7214f5048630d2",
         "mode": "sportdog",
-        "title": "Freddy Mbemba Transfer from Sporting Charleroi to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVBlcWNFOFhaamx4R19hOVFoWGVnd3NmZEozeW1DN21hOFd4R0NLbG5LNXVQd21aSFZwZlYxMzRqUE5nYkNqdmtCNDA2NzROVzJnMUQ5UUtjbHpZRWdIUGl4MWZSemhkSEJ4ZGlnVmk2OHBzdzBwcWg3bmpudFlrdmpwcnNyendISExpeUNfeFFSNHo2dGpLNGNR?oc=5",
+        "title": "Wendel Transfer from Zenit to Panathinaikos - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vcFdzU0JXSllhbUgwczhfYjlicEVFeE0zTU1FakZQb3otdnhpRy1VVE43V1lHekdQUzVtSGpFNkRrblNYWDdpZ1BTd2F5U1l1T0NWTG9NRF81RG9lenNGS2x1ckZpTmhkVTZXZDJ0OERqbTBSRGhnT21CeU04YVE?oc=5",
         "source": "TransferFeed Greek Super League",
-        "published": "Tue, 29 Dec 2026 00:47:49 GMT",
+        "published": "Tue, 29 Dec 2026 13:24:03 GMT",
+        "base_score": 58,
+        "candidate_score": 93,
+        "priority": "High",
+        "matched_keywords": [
+          "Panathinaikos",
+          "transfer"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "Panathinaikos",
+        "readiness": "READY",
+        "needs_second_source": false
+      },
+      {
+        "external_id": "46822c413bc732615c1cb52c",
+        "mode": "sportdog",
+        "title": "Konstantinos Koulierakis Transfer from Roma to Panathinaikos - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzRMbzdaRnRhOTBWYzlrWUxOQVdVc2xBQS1rMGFWczJMSzV6aHpwUGVfUHVJbm53ZWctVl9RWjdqeWtGVjBHQk40aUN2bUxpdEhDeDF3X2hNY2prTTFTVU5sbWw0MG1hMms1anVTQVdyNktzZ3djX3ZueGdHWjN2WGFPLU0ycW1UNi1lbTZtZjhSOXIyNEE?oc=5",
+        "source": "TransferFeed Greek Super League",
+        "published": "Tue, 29 Dec 2026 11:45:26 GMT",
         "base_score": 58,
         "candidate_score": 88,
         "priority": "High",
@@ -50,14 +70,14 @@
         "needs_second_source": false
       },
       {
-        "external_id": "23cd42c5ec7214f5048630d2",
+        "external_id": "0361fa355bd0e81a486c40fb",
         "mode": "sportdog",
-        "title": "Wendel Transfer from Zenit to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vcFdzU0JXSllhbUgwczhfYjlicEVFeE0zTU1FakZQb3otdnhpRy1VVE43V1lHekdQUzVtSGpFNkRrblNYWDdpZ1BTd2F5U1l1T0NWTG9NRF81RG9lenNGS2x1ckZpTmhkVTZXZDJ0OERqbTBSRGhnT21CeU04YVE?oc=5",
+        "title": "Caleb Okoli Transfer from Leicester City to Panathinaikos - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2FVVEJhRmZSRFBYa0EtUV9QbTdYZTJnQWZNN3hZWm9NU2syZkVmWk9HaUxnYkJNMUd1MmtZalVpMEs1dDFhSmdKd0xXT0lXb21uaUN5WVh0eVFwUUxGbndNb0J0X3M3Mjltb21QRGV3YW1CbUxMX3dIZFNaMlR2bVJlMHBMb3hDYkVKcXBOcTlaZw?oc=5",
         "source": "TransferFeed Greek Super League",
-        "published": "Mon, 28 Dec 2026 13:38:54 GMT",
+        "published": "Tue, 29 Dec 2026 11:34:04 GMT",
         "base_score": 58,
-        "candidate_score": 81,
+        "candidate_score": 88,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
@@ -66,18 +86,18 @@
         "content_type": "news",
         "editorial_type": "Transfer Report",
         "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
+        "readiness": "READY",
+        "needs_second_source": false
       },
       {
-        "external_id": "46822c413bc732615c1cb52c",
+        "external_id": "cc0be6c5bf14a626490a81dc",
         "mode": "sportdog",
-        "title": "Konstantinos Koulierakis Transfer from Roma to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzRMbzdaRnRhOTBWYzlrWUxOQVdVc2xBQS1rMGFWczJMSzV6aHpwUGVfUHVJbm53ZWctVl9RWjdqeWtGVjBHQk40aUN2bUxpdEhDeDF3X2hNY2prTTFTVU5sbWw0MG1hMms1anVTQVdyNktzZ3djX3ZueGdHWjN2WGFPLU0ycW1UNi1lbTZtZjhSOXIyNEE?oc=5",
+        "title": "Sebastian Nanasi Transfer from Strasbourg to Panathinaikos - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTU5oOEJER0xiNE5FUlNSTy1zNkhpanhER0ZnVjJ1OTEwbGJNSjFxVlV4ZWxmTXMzSUw5NVQ1ZTFZWHZxcFF5SzRfV3ZYZGxpMVJhYWR4OWpwQmFvdFpSRDM0QmFUdTV1djN5VkdoTWVsdkJILVVwRWhVQ3BqQ0xwck9leV9VVFV0OVFKeTFZWVZLSHM?oc=5",
         "source": "TransferFeed Greek Super League",
-        "published": "Mon, 28 Dec 2026 13:32:26 GMT",
+        "published": "Tue, 29 Dec 2026 10:44:31 GMT",
         "base_score": 58,
-        "candidate_score": 81,
+        "candidate_score": 88,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
@@ -86,28 +106,8 @@
         "content_type": "news",
         "editorial_type": "Transfer Report",
         "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "ce4fdfe78a6fbd2045350182",
-        "mode": "sportdog",
-        "title": "Morten Frendrup Transfer from Genoa to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWJRazdYTEVsOEJoOW1ST1MxRHBpNWxraXJLbmdWWTY2YzFMV21VblJ4UGdmUXlzQ3NvYWZXTXhIaWZuZ0FTVmZTb25HczVBaC15bXd5SWQzU3NEMmx2Wmlyc1lCWEhsdzFrbU5vMUYwai1nRnE0VjRXTS1KZ1paMDNlb2pNd1ZVVHdj?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Mon, 28 Dec 2026 08:32:35 GMT",
-        "base_score": 58,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
+        "readiness": "READY",
+        "needs_second_source": false
       },
       {
         "external_id": "3b1493bfc4ff9e2933666f16",
@@ -117,7 +117,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Mon, 28 Dec 2026 06:27:00 GMT",
         "base_score": 62,
-        "candidate_score": 81,
+        "candidate_score": 78,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -137,7 +137,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Mon, 28 Dec 2026 06:11:18 GMT",
         "base_score": 62,
-        "candidate_score": 81,
+        "candidate_score": 78,
         "priority": "High",
         "matched_keywords": [
           "AEK",
@@ -154,54 +154,14 @@
         "mode": "sportdog",
         "title": "Panathinaikos Edge PAOK 76-75 in Thessaloniki Basketball Thriller - Greek City Times",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnF2S2VYQnExVHFzVjI3bnlUTFI2TVg2ZTI2VUlLdGg1a3FCay1UbkJSVmFMaHJES2RxaHQwTGtjaVBmSDV2ejlIUzQtUDd4OGdDYVZZWmR2NUNIeWVycjF1S3BSOURxeUI4TUE3WXlNTFNGUERfaXFjSEpmNDNJekN1bEx0RFB3djNLUGhGTDRUb29Ed056M0xUVk1sZkVZYmI0?oc=5",
-        "source": "Panathinaikos Rumour Watch",
+        "source": "PAOK Rumour Watch",
         "published": "Mon, 28 Dec 2026 04:40:30 GMT",
         "base_score": 62,
-        "candidate_score": 81,
+        "candidate_score": 78,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
           "PAOK"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "cb2da4eed7dbabcbfc769f26",
-        "mode": "sportdog",
-        "title": "Mousa Al-Tamari linked with Olympiakos and Panathinaikos - Tu Futbolero",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGVscjFYWjBLM05UckxBRjdqV2pXLVJ6Q2xBY29oVGxWdW1xdUZPcks0YTBSTUJydVJ5OGVXc3JTQUVvUVlVUVFWeU1HQi13TDN4UVVrX2tOaklRZHA0WmNXcEtybVItOU1lbFhhZ3dHcVZGdXh5VHpjWndwQXBwdUhPSFpxQzlyNFNLeW5BTlhFQzhkWHFDUWprR0hiQk1v?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Mon, 28 Dec 2026 17:26:48 GMT",
-        "base_score": 62,
-        "candidate_score": 76,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "linked with"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "78d7584cfa49ee25c0c3974b",
-        "mode": "sportdog",
-        "title": "Panathinaikos monitoring Koulierakis - RomaPress",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RTWRXRVZxZGVMWThzUkZhRHFEbGRtYVdramNleGpjTktFQkY3Yjd5TWJUdE95YTJHLS00ZGZ2WHdTSEs4SFZ1ZXlCRzVDbFVLV0RtX2lXSGNHZzhXdXNGQ0NsX1RORVZkVjY4?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Mon, 28 Dec 2026 10:39:43 GMT",
-        "base_score": 56,
-        "candidate_score": 67,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos",
-          "monitoring"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
@@ -230,18 +190,37 @@
         "needs_second_source": true
       },
       {
-        "external_id": "34f0ce74e97e47498f2932a6",
+        "external_id": "48acb0cc439910ac1b78ca0d",
         "mode": "sportdog",
-        "title": "PAOK pushes to finalize long-term contract with Omer Yurtseven - Eurohoops",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3cyMXhxek4zNlRZNVp4SERIM285THcxaHlMSnBuX3o0X18yTExOa2wtTmZ3TUhCY292MlMtRGJUdUtHTWhRei11a3BCVTZUcFJEUlAtN0dTTFh1VUNBc3Vzc19jc2ZDZ2MxQUladzNKT2cyX05jUnRLX3R0UGp5SlB3?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Mon, 28 Dec 2026 08:10:00 GMT",
-        "base_score": 41,
-        "candidate_score": 52,
+        "title": "Olympiacos prepare to offload Super Eagles defender in January | - The Eagle Online",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUZLWnMwTFFobGY4NDNvVXdKY3NyVzFHcTVhT212TExEUWFRcHBfc3N3dzhNQjZnc09ETzZWa0NOakFpb2JPd3NycmZMUzIyTVRDOEFyTENGeUp0dXFTWEpxUnYxa2hzNm8xcXJSY3hMakdFT3otdU5FSlI1eVAwTjJFeTZvYlFJZlpyV1lVQXktLVlJQ0VTaQ?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Tue, 29 Dec 2026 12:15:43 GMT",
+        "base_score": 39,
+        "candidate_score": 57,
         "priority": "Normal",
         "matched_keywords": [
-          "PAOK",
-          "contract"
+          "Olympiacos",
+          "defender"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Olympiacos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "6d35c86f872aebc93d6a30e3",
+        "mode": "sportdog",
+        "title": "Omer Yurtseven leaves G League, edging closer to PAOK - Eurohoops",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2xOMDVaRU5uR3JHU2hfUG9heUk3aHE4TzJzWFRTblRMYWJ6SjluT05QQUVLbnZSZkUzTm1tLVdiNWJIREhrV3V5SmZpMzlMcG9JVlBBVzlTbWROeEtScllJdHBiM1RKUUpGSEtNYkp5b0hVOG1xVERnaW5ad0tsa1FaWTE2XzViU0VaVlRKQ24zQVdjNjl2ODRSMU9SbjA?oc=5",
+        "source": "PAOK Rumour Watch",
+        "published": "Tue, 29 Dec 2026 15:21:00 GMT",
+        "base_score": 31,
+        "candidate_score": 54,
+        "priority": "Normal",
+        "matched_keywords": [
+          "PAOK"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
@@ -257,26 +236,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Tue, 29 Dec 2026 02:33:28 GMT",
         "base_score": 31,
-        "candidate_score": 49,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "ed7d5922535e908b1430229d",
-        "mode": "sportdog",
-        "title": "Could Edson Álvarez Say Goodbye to West Ham This January? Ajax, Betis, PSV, or Olympiacos in the Mix! - Soy Futbol",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMGxtZGo4dkV5bXdweUtmZzMyTkMya0I4aDNLNlNsYWRkMTl1M2VWUWlrMDBJYWlPX1k5VDJYUy1tdXNoLUVKT2xFSU5xcURwZnFXb1p0NVJUdDJTQ0hNRnd1Vi01aVRWTmRZa3JyeHVhSVZ1MnRnZnFZNkxiVVU5eVhXeVZrLXVTemx3cWFtLUFjUVphSHBNbTVNS0gwNTQzTnkwZS1fM0xyXy1naFF2U0FGSjBSUm9fRDRobk12WmttMUloMDF1YVNyMEdFanJlb1BQUWV3WWRXMnFqd2w4dFgzbVQ5OGc?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Tue, 29 Dec 2026 01:26:31 GMT",
-        "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "Olympiacos"
@@ -290,6 +250,24 @@
     ],
     "geopolitico": [
       {
+        "external_id": "7c5e530615e92411c422e30e",
+        "mode": "geopolitico",
+        "title": "Greece and Israel energy ministers discuss Cyprus electricity link in first call - Cyprus Inform",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYUkxOFBQR3gycjQxZzV4VGNMR2VKWndndTVvLTVrcmlQWTMtQy11UnNBZG0ycVdESGpTTlJzRzJaSmVvbU90X0VRNnZTOGNTT21ZUUxJcm9SUnNqek44anhKOE56UEQ0NnFETmg0LU1abEV3LTVXaHNzVGpUQnR2SlpHR3ZielBoVjBpdXo5NlhIQTBzb2NleWF6cUZPQ0xROHpZZG9LVnhpOFluakZsTzEtaTZSVjA?oc=5",
+        "source": "Greece Israel Strategic Watch",
+        "published": "Tue, 29 Dec 2026 12:47:19 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Greece",
+          "Israel",
+          "Cyprus",
+          "energy"
+        ],
+        "content_type": "news"
+      },
+      {
         "external_id": "4c6719ba934c2cf55f12a4b6",
         "mode": "geopolitico",
         "title": "Doğu Akdeniz’de enerji hamlesi: ExxonMobil Girit’teki hissesini Yunan şirkete devrediyor - Bugün Kıbrıs",
@@ -297,7 +275,7 @@
         "source": "Turkey Greece Breaking Watch",
         "published": "Tue, 29 Dec 2026 05:52:12 GMT",
         "base_score": 100,
-        "candidate_score": 115,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Doğu Akdeniz",
@@ -326,14 +304,48 @@
         "content_type": "news"
       },
       {
+        "external_id": "48031fd667a42da48a7949b5",
+        "mode": "geopolitico",
+        "title": "[ANALYST WATCH] Abdulkadir Selvi — Hürriyet Gazetesi yazarı Abdulkadir Selvi, SONAR Araştırma’nın aralık ayında Aydın’da gerçekleştirdiği anketin sonuçlarına köşe yazısında yer verdi. Ankete göre Aydınlıların yüzde 64,2’si belediye hizmetlerinden memnun olduğunu belirtirken, Aydın Büyükşe - Instagram",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53NktVN2pveEZTS1JCdEtRc2xjc1RGeUk0dm5ZUW1YR1VsOEpCNEV2ZGhsMHdzaVNpUU1ZMGVXOV9TbF9jUW9nLXJEREpUQTNhTlE?oc=5",
+        "source": "Analysts Watch · Turkey",
+        "published": "Tue, 29 Dec 2026 15:40:18 GMT",
+        "base_score": 75,
+        "candidate_score": 90,
+        "priority": "High",
+        "matched_keywords": [
+          "Abdulkadir Selvi",
+          "Abdulkadir Selvi"
+        ],
+        "content_type": "analyst"
+      },
+      {
+        "external_id": "5b1a85943513956d5ab2af6b",
+        "mode": "geopolitico",
+        "title": "Turkey tests Tayfun ballistic missiles as defence ties with Pakistan deepen, a worry for India? - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTnZOLUFyd0dWV21lczZwODdyQ1NEaXBra2Z6aEpiR2RPbFJRblpBQ2Uxb3ROZlRCSHNzQ3FyNlZjNjFSSzhQdXdWOHQ4Tm9qdWVjZzNlcjBKam53ZEYtRjVJMDlnVVlxVzdXM3pBRXZUNGMxS25fQmk1a3FfMlpseWF2RnUxYzItZXp0alNZdjdILW5UWVVMdUFIU0JBaTBncUNpeWJ6UWQ4MzJlTFhVVGFFV2VJWWt1SGhoQ0NBZ3gzUVNscWRUZnllbjkzWHdkeXp2Wk9oMFFKQjJnd21LWTZ5OUdaNUdoSGNqVkhaTGJsNnRJSUZNOFVmMzZHNTBRanBBQWYxMUnSAY4CQVVfeXFMTUNMWnBybmRaZHVmTHkxN0FUcm1PTFlzVTB6LUJOVjU5UVVqVnpPWWw0OE84MHlQOV92b1V6Vkt0cHp0RFk2eEV1anlqeVZmVzJTWnVNWlJ6YWZrLXRQUjJlV0FzaGRDS1NNdmFzc0cwNHdVckMyc2FoNzV4ZnJKckVoWEQ4a2twbUJJc3E3Nnl4bkttT3FRd2dNTnlBVEkzY2tubk5NZzRGZ3ZwZUhDcVNxMTV6dUxacWJJUDRJbG1QU0FVNHVOTDRsUlVtSGxnVmZJMURITGF4Sy0yS2lMdDNyekptU09jVl9kbHd5a3NwLU8yNjBrbE1jUktIbzFYeWNpY0t4dWdRd3lXMUpn?oc=5",
+        "source": "Pakistan Security Watch",
+        "published": "Tue, 29 Dec 2026 11:51:00 GMT",
+        "base_score": 77,
+        "candidate_score": 87,
+        "priority": "High",
+        "matched_keywords": [
+          "India",
+          "Pakistan",
+          "Turkey",
+          "defence"
+        ],
+        "content_type": "news"
+      },
+      {
         "external_id": "d697e65a6692b0dd8238f9a6",
         "mode": "geopolitico",
         "title": "Atina'dan tarihi itiraf: \"Meis ve 12 mil konusunda yasal hakkımız yok\" - TRHaber",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEZ3UFhoMjNVU19pNGwzZl83ZEdpM1BDS3F5NnNBbzdaODdadmVGQTF5NWhRM2FTcWx5NjRqZHJuZlc2cHVSdTk5Ulc3SFhYRDFnZDJ0MzBTeVo4bFlKZm4tQ1k1N2NWZTZMLUI4WGZydDZLTlRSc0h2N0dyUExqNUEzdWFlZ0FUMlVhdXRmMEhBM09UX3NHR0UzUHRrY1YzNTlwWDg5OHFfVDUtc2FHZWNtcw?oc=5",
-        "source": "Turkey Greece Breaking Watch",
+        "source": "Eastern Mediterranean Turkey Watch",
         "published": "Mon, 28 Dec 2026 14:55:00 GMT",
-        "base_score": 88,
-        "candidate_score": 94,
+        "base_score": 84,
+        "candidate_score": 87,
         "priority": "High",
         "matched_keywords": [
           "12 mil",
@@ -343,77 +355,12 @@
         "content_type": "turkey_greece"
       },
       {
-        "external_id": "6cd55c04160c64a34bbe3b38",
+        "external_id": "4aa9d665c7588229df0c243d",
         "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Abdulkadir Selvi — Bugün sandık kurulsa ne kadar oy alır? Abdulkadir Selvi, Özlem Çerçioğlu'nun son anketini paylaştı..! - Haber İskelesi",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlJVVVZqeFdGNEF2dGZYWG9IVnk5TnM5dUFkZFdGVm9Rbm1NcnczWmZGMlBLV1B1QzJUaS1nVk9CMmhhMWdHT0ROWlpWYnhXQlJFSXFYcmw4aTUyYjhrbzM4SDJZNUsxQ0xyUzJpd1QzR2Y2Q2dtd1hLaUZYd2JKaXJoNlF0eWd5WTVibG53WGw5b0xYbmJBRGNwcjFwMjRHNkFKYXVpOHc0M0ZZbzFYRjRrQTYxeUlSb0lLaExIVmZUREhIN1pxNVVSVDU?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Tue, 29 Dec 2026 07:23:00 GMT",
-        "base_score": 75,
-        "candidate_score": 90,
-        "priority": "High",
-        "matched_keywords": [
-          "Abdulkadir Selvi",
-          "Abdulkadir Selvi"
-        ],
-        "content_type": "analyst"
-      },
-      {
-        "external_id": "d1380c6c71991547ee42a133",
-        "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Abdulkadir Selvi — Abdulkadir Selvi, Aydın anketini paylaştı; Özlem Çerçioğlu anketlerde Özgür Bey’i üzecek - Elips Haber",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOak9kUXR4MXdlYjFYN3NOVXJZZWxYeEVxNU9tTnlhdkpRUlc5c3cybTRROUZZUG1MRndYUlFfdnRaa3BVbDRLUUNRdkY4RXlNWEdMRDVBWTNEbTNIell0YkF5ZE9Xb3dRQ1Z4RmdGYVVDZmd2LXF1NVpCd1RmenM5enZJQ2JYRkVfdW1zd1hnWnlxOC1BZnZ4cnk5SEJLM3VQREtkak5YWHJLbDl6OUdZZ0xB?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Tue, 29 Dec 2026 05:15:00 GMT",
-        "base_score": 75,
-        "candidate_score": 90,
-        "priority": "High",
-        "matched_keywords": [
-          "Abdulkadir Selvi",
-          "Abdulkadir Selvi"
-        ],
-        "content_type": "analyst"
-      },
-      {
-        "external_id": "6d2515e2b3e3f9287be5953a",
-        "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Abdulkadir Selvi — Özlem Çerçioğlu AK Parti'den aday olursa ne kadar destek alır? Abdulkadir Selvi anketi paylaştı - Şok Gazetesi",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkdnWHJscjluNVd3MUo1TjhZREs3MDlrTUQzYTlNdEdFVGkyMzhmTmQwVHN6X1pTQm5vRVBoY29ULVFsV1Z5emthbFQ0YUdackVfOWVOYW1OMXJxSnVnQTBMOXRFTGN0NFJRS19XY2t0cnFvc1lGNXZJM0JFOEV5RFUyNC02THlLb0ljRmpDaEhjN1NBMS1GNlpRWnRwX0dCRFU4NlJnNnlmeXpUNDlnanBlblp1Snp5cTBwVC1makQ3R1Nya3B2NjF0Q3hOMnA0T1YxZg?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Tue, 29 Dec 2026 04:56:20 GMT",
-        "base_score": 75,
-        "candidate_score": 90,
-        "priority": "High",
-        "matched_keywords": [
-          "Abdulkadir Selvi",
-          "Abdulkadir Selvi"
-        ],
-        "content_type": "analyst"
-      },
-      {
-        "external_id": "1e3149c362b9fcbf58a9a48a",
-        "mode": "geopolitico",
-        "title": "Pakistan's ISI Reviving Terror Network In Bangladesh, Hasina's Return May Spark Unrest, Say Indian Intel Sources - Swarajya",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVZ6TTRjd2ptcGdzTkNFb3lpbGZNQjZXWUNzRGNudjctS084MGNhRDFjdy1TMFFVNjRibTRNT3hRNXBvV1VGcy1KSGpCcURlTUx3cGZIMlVaNHBuMmU1a1d1a0tDNGNIWEhSUzJVUWNqOHdXTmF0N1ZEVzFDS0t3cmVxSG9VdHdleGxtd0J1NExubUdQWDBaWTlTNHIxYmUzZl9uYnJjUlFNQnhObEs3Yko4bnYyZ3FNak5SeVFUNF9LNUhYOTZ0NHE1NkpFbVFrT3dYY2pycWp2QWfSAesBQVVfeXFMTnJBdTA3X2lLUDU1VWx5OTJ5dy0wNkt0QnZjTkF6VUpVWHVYSC1hUjF3ZlJFbC1yQTdpTW1jUm01SDAyc1RYN1c4Q1M1RGtpbG50RE1odWgxNjFjd3RleUNFQWE2bkgydV9WTG1naF92VEQ4VDVzdkp6RU1QVVVEekJFcFp0ajNRSGtnX05pT0xMenFocnFOcDNiQmtLOEQ3NGpnNXA0a2NmQ05EUEZtRU4xWWdLNkI1dnRDemQ1STBXMjN1M1FrUjNsODRNcW1sSVNCWi1HMm5UWkJHT0lENFRpeXgzZEtUbW1TMA?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Mon, 28 Dec 2026 05:53:13 GMT",
-        "base_score": 82,
-        "candidate_score": 85,
-        "priority": "High",
-        "matched_keywords": [
-          "India",
-          "Pakistan",
-          "ISI"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "5e930057b7a9ae961ed04014",
-        "mode": "geopolitico",
-        "title": "Grip ve COVID-19 alarmı: Yunanistan’da hastanelere maske zorunluluğu getirildi - Bugün Kıbrıs",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2ZRTzRWd0JrdGkxNGpsWWNfSFJOU3ozNHkxRGROZldRc1BzQmZXd1BDUkt1Y2JGVFBtOEdPemw5c0xCTzNLUG50REppX196clZQQzdGYUs2WjBxaUY5SHV0b2U1cFItamNYNkNMd3BoMHhYS3BkeWdOUHB2ZGx2M3REZTVXYjlnZmVEU01yQllhMS1ja0NiX1NRU1J6YllkTHA4?oc=5",
+        "title": "Yunanistan’da grip ve COVID-19 vakaları arttı - Kıbrıs Türk Haber",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ibnlKS2VzS1lPeHRpbHE0MGF5cUczVnUteThsZktCdUJiYkVORXRQeDVKYWlxT1hPLTlHeFlPc29iVjZoM3JFUl9uZXRMOFdESjF3V0xwVTFVVHBiZWxRUVZ3X0UtZmQyOGNhT0lQWnY5akdFTW1CT09Saw?oc=5",
         "source": "Turkey Greece Breaking Watch",
-        "published": "Tue, 29 Dec 2026 06:23:11 GMT",
+        "published": "Tue, 29 Dec 2026 14:14:00 GMT",
         "base_score": 69,
         "candidate_score": 84,
         "priority": "High",
@@ -422,9 +369,82 @@
           "Kıbrıs"
         ],
         "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "cc32bf70751db5bb2ff62d42",
+        "mode": "geopolitico",
+        "title": "Rozakis: Kıta Sahanlığı ve MEB Meselesini Türkiye ile Müzakere Yoluyla Ele Almak Gerekir - Stratejik Düşünce Enstitüsü",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSzFVUU5HVm9KLWRqaTlYTEQtOXNxeTVmN0J1MHkyR1ZfVXNrWmdrdUtyUUtIajFtN29rMmlmeE16ZVBXdVcyV19GSmhjTTY2b2J2V0pvOHFWREFnck1uUmRpU3pQNzlsUUlYYVd0MnJ1YUdMdnFBY0VaOE9XSjRtSkVuekE5S0NsXzJoT1FrSmFDVG5IZHNDN3dhdlJVUnlKOFNTVW1ndXIzM0t4NzlwQjZuaXdBUE5WY1Jyb0NveHUzNEdoN1ZUQnM4TWtIeHUzR3dzRHRSZV9mYjBNbmpyckJULTZTbVZ0bGpkVkxEaUM2Y3hP?oc=5",
+        "source": "Aegean Turkey Watch",
+        "published": "Tue, 29 Dec 2026 13:25:42 GMT",
+        "base_score": 69,
+        "candidate_score": 84,
+        "priority": "High",
+        "matched_keywords": [
+          "kıta sahanlığı",
+          "MEB"
+        ],
+        "content_type": "turkey_greece"
       }
     ],
     "pontos_voice": [
+      {
+        "external_id": "5f6606879385de5f48de6f6f",
+        "mode": "pontos_voice",
+        "title": "Με ποντιακή μουσική και χορό ο ετήσιος χορός του Συλλόγου Ποντίων Αμαρουσίου «Νίκος Καπετανίδης» - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGdBR2w2V0Z0eFFLbHV3VVRmZXZ3bkxMSV95NXdoTWVhN184cEtkYkVCeDd3NXNtOG9NNzF3TFhyQnZiTEhMSFJBOEFGeDBYcnZVY3kwdnhod000ZHU3TGpic3VuV2xES1JoekxCWjQzWEh6UmV0ek1mNXg2VGVyY21oU2RmTi1WWDNod2lsVTZOdmk3eXN2Y3BYR09iek9JaEE?oc=5",
+        "source": "Greek Press Pontic Culture Watch",
+        "published": "Tue, 29 Dec 2026 12:25:04 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Pontos",
+          "Ποντίων",
+          "ποντιακ",
+          "ποντιακή",
+          "ποντιακή μουσική",
+          "χορός"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "f708e0f8914e82d75e5f997d",
+        "mode": "pontos_voice",
+        "title": "Οι Μωμόγεροι κατέκλυσαν την Καβάλα για 13η χρονιά – Η ποντιακή παράδοση στους δρόμους της πόλης - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalA0c0c0V3ZSTEJFNG9EanlHY01Qa0h5SXV6a3pyUFR2alNXb2pMMy04YWxUS2Z4dVhCVEZURldCMUFrNnRXT3VMRkpvZ1pKSEpxR2tiQmxwZ2VVai1mZFhBZkRQMWRFRGdWNEZIeDZ1SU9pRlRzNFBGbTdYOF95eTVDZlNqeVgzcFZEeExOT2F3LTRJRHYtOQ?oc=5",
+        "source": "Greek Press Pontic Watch",
+        "published": "Tue, 29 Dec 2026 09:33:50 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Pontos",
+          "ποντιακ",
+          "ποντιακή",
+          "Μωμόγερ",
+          "παράδοση"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "cf2a725ff8f94a7e0d1c3b76",
+        "mode": "pontos_voice",
+        "title": "Η «Παναγία Σουμελά» Κατερίνης τίμησε τον Κωνσταντίνο Καρακασίδη για την προσφορά του στον ποντιακό πολιτισμό - pontosnews.gr",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnJzbUtjUzExVHY1REVGVE5FcVJOdXVBMG1nT3lSMGxhNk41SGNlYnFFNXZLdjNTdEVGbnppQTI5RXdqcUFJblpqb0tXekFCczlOQmdPRmFqa2JERmFKcy00SU5LMWlPU0JVekhUR2pvOXdQdmhMTC0tYzVCSWprcXdpY2ZDRzNxMW9vcGZMY3pzdVpXSzRObFRpMmNxNmNXdFcwR2JfR0NsNFc4dERV?oc=5",
+        "source": "Greek Press Pontic Watch",
+        "published": "Tue, 29 Dec 2026 08:40:25 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Pontos",
+          "ποντιακ",
+          "Παναγία Σουμελά",
+          "Σουμελά"
+        ],
+        "content_type": "news"
+      },
       {
         "external_id": "47c79302df1ba7f0496f1242",
         "mode": "pontos_voice",
@@ -433,7 +453,7 @@
         "source": "e-Pontos",
         "published": "Mon, 28 Dec 2026 15:50:42 +0000",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Πόντος",
@@ -456,7 +476,7 @@
         "source": "e-Pontos",
         "published": "Mon, 28 Dec 2026 08:50:43 +0000",
         "base_score": 100,
-        "candidate_score": 103,
+        "candidate_score": 100,
         "priority": "URGENT",
         "matched_keywords": [
           "Ποντίων",
@@ -473,7 +493,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Mon, 28 Dec 2026 07:22:26 GMT",
         "base_score": 100,
-        "candidate_score": 103,
+        "candidate_score": 100,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
@@ -482,95 +502,59 @@
           "ποντιακή μουσική"
         ],
         "content_type": "news"
-      },
-      {
-        "external_id": "0af2322e9c1a6122266aaa2e",
-        "mode": "pontos_voice",
-        "title": "Μια ξεχωριστή βραδιά τιμής, συγκίνησης και υπερηφάνειας από την Εύξεινο Λέσχη Θεσσαλονίκης",
-        "url": "http://epontos.blogspot.com/2026/12/blog-post_742.html",
-        "source": "e-Pontos",
-        "published": "Sun, 27 Dec 2026 22:43:58 +0000",
-        "base_score": 100,
-        "candidate_score": 100,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "ποντιακ",
-          "ποντιακή",
-          "Εύξεινος Λέσχη",
-          "Ευξείνου Λέσχης",
-          "ιστορία",
-          "ιστορική μνήμη",
-          "νεολαία"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "36c10c0802a948db51b73190",
-        "mode": "pontos_voice",
-        "title": "» kozan.gr: Με παραδοσιακά τίντζια και ποντιακή μουσική η χριστουγεννιάτικη γιορτή στην Ποντοκώμη, την Κυριακή 27 Δεκεμβρίου (Βίντεο & Φωτογραφίες) - kozan.gr",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uQnBockFUeDBEUWxwUGdEV2hhTm9NRGRmaHZEV1JVT3ZJdmZhT3g5dGQ4VmVESVpzSGRGRFdsc1QydEl6ekQw?oc=5",
-        "source": "Greek Press Pontic Watch",
-        "published": "Sun, 27 Dec 2026 14:25:19 GMT",
-        "base_score": 100,
-        "candidate_score": 100,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "ποντιακ",
-          "ποντιακή",
-          "ποντιακή μουσική"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "af978578878d5749138b2c55",
-        "mode": "pontos_voice",
-        "title": "» kozan.gr: Στους ρυθμούς της ποντιακής παράδοσης κινήθηκε το πρωί της Κυριακής 27/12 η Πτολεμαΐδα, με το παραδοσιακό δρώμενο που διοργάνωσε ο Ποντιακός Σύλλογος Πτολεμαΐδας (Βίντεο) - kozan.gr",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WVmpfNW1sTEtDNnRaSDJMV2VuX2t3T2Q5dmNZd1V1TnZNOVo2Z1hPQ1h1amVCcXMyWjMtNF9jTVRCU0NXTWxJ?oc=5",
-        "source": "Kozan.gr Pontic Watch",
-        "published": "Sun, 27 Dec 2026 13:09:50 GMT",
-        "base_score": 100,
-        "candidate_score": 100,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "ποντιακ",
-          "ποντιακός",
-          "ποντιακή",
-          "παράδοση"
-        ],
-        "content_type": "news"
       }
     ]
   },
   "items": [
     {
-      "external_id": "060f9558a641017055e14ec2",
+      "external_id": "74b9548fade703a0de516103",
       "mode": "sportdog",
-      "title": "Panathinaikos interested in Roma defender Konstantinos Koulierakis, approach his agent - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DNWdWM05YbzRSV0lTNkdoZEw3VkJwTkZvX0NIWmxiUlRiV0dTZ1lRbVlKNzFlNmp5MHZHSE1fdHh4Y00tcnh3ZGpwTlVyamp3NHJ6WGtaZw?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Mon, 28 Dec 2026 10:29:00 GMT",
-      "base_score": 80,
-      "candidate_score": 91,
-      "priority": "High",
+      "title": "Omer Yurtseven returns to Greece: Former Panathinaikos big agrees to multi-year deal with PAOK - basketballsphere.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SUUtsc2pBTm5jbmdXbjBWTm16ckp5MmdtYzk3Sll3OW9JMlBnVTdPYUN1NUxSMEpuMWJCLVF3a3hySkgtTkxVWXlNZWFBME0tdmNCeU1Tbm1XOHZFRHJZeG5URHpsLS1R?oc=5",
+      "source": "PAOK Rumour Watch",
+      "published": "Tue, 29 Dec 2026 14:20:51 GMT",
+      "base_score": 94,
+      "candidate_score": 130,
+      "priority": "URGENT",
       "matched_keywords": [
         "Panathinaikos",
-        "interested in",
-        "defender",
-        "agent"
+        "PAOK",
+        "deal",
+        "Greece"
       ],
       "content_type": "news",
-      "editorial_type": "Team News",
+      "editorial_type": "Transfer Report",
       "team": "Panathinaikos",
       "readiness": "READY",
       "needs_second_source": false
     },
     {
-      "external_id": "db92fa358e267c751b96b937",
+      "external_id": "23cd42c5ec7214f5048630d2",
       "mode": "sportdog",
-      "title": "Freddy Mbemba Transfer from Sporting Charleroi to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVBlcWNFOFhaamx4R19hOVFoWGVnd3NmZEozeW1DN21hOFd4R0NLbG5LNXVQd21aSFZwZlYxMzRqUE5nYkNqdmtCNDA2NzROVzJnMUQ5UUtjbHpZRWdIUGl4MWZSemhkSEJ4ZGlnVmk2OHBzdzBwcWg3bmpudFlrdmpwcnNyendISExpeUNfeFFSNHo2dGpLNGNR?oc=5",
+      "title": "Wendel Transfer from Zenit to Panathinaikos - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vcFdzU0JXSllhbUgwczhfYjlicEVFeE0zTU1FakZQb3otdnhpRy1VVE43V1lHekdQUzVtSGpFNkRrblNYWDdpZ1BTd2F5U1l1T0NWTG9NRF81RG9lenNGS2x1ckZpTmhkVTZXZDJ0OERqbTBSRGhnT21CeU04YVE?oc=5",
       "source": "TransferFeed Greek Super League",
-      "published": "Tue, 29 Dec 2026 00:47:49 GMT",
+      "published": "Tue, 29 Dec 2026 13:24:03 GMT",
+      "base_score": 58,
+      "candidate_score": 93,
+      "priority": "High",
+      "matched_keywords": [
+        "Panathinaikos",
+        "transfer"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "Panathinaikos",
+      "readiness": "READY",
+      "needs_second_source": false
+    },
+    {
+      "external_id": "46822c413bc732615c1cb52c",
+      "mode": "sportdog",
+      "title": "Konstantinos Koulierakis Transfer from Roma to Panathinaikos - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzRMbzdaRnRhOTBWYzlrWUxOQVdVc2xBQS1rMGFWczJMSzV6aHpwUGVfUHVJbm53ZWctVl9RWjdqeWtGVjBHQk40aUN2bUxpdEhDeDF3X2hNY2prTTFTVU5sbWw0MG1hMms1anVTQVdyNktzZ3djX3ZueGdHWjN2WGFPLU0ycW1UNi1lbTZtZjhSOXIyNEE?oc=5",
+      "source": "TransferFeed Greek Super League",
+      "published": "Tue, 29 Dec 2026 11:45:26 GMT",
       "base_score": 58,
       "candidate_score": 88,
       "priority": "High",
@@ -585,14 +569,14 @@
       "needs_second_source": false
     },
     {
-      "external_id": "23cd42c5ec7214f5048630d2",
+      "external_id": "0361fa355bd0e81a486c40fb",
       "mode": "sportdog",
-      "title": "Wendel Transfer from Zenit to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vcFdzU0JXSllhbUgwczhfYjlicEVFeE0zTU1FakZQb3otdnhpRy1VVE43V1lHekdQUzVtSGpFNkRrblNYWDdpZ1BTd2F5U1l1T0NWTG9NRF81RG9lenNGS2x1ckZpTmhkVTZXZDJ0OERqbTBSRGhnT21CeU04YVE?oc=5",
+      "title": "Caleb Okoli Transfer from Leicester City to Panathinaikos - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2FVVEJhRmZSRFBYa0EtUV9QbTdYZTJnQWZNN3hZWm9NU2syZkVmWk9HaUxnYkJNMUd1MmtZalVpMEs1dDFhSmdKd0xXT0lXb21uaUN5WVh0eVFwUUxGbndNb0J0X3M3Mjltb21QRGV3YW1CbUxMX3dIZFNaMlR2bVJlMHBMb3hDYkVKcXBOcTlaZw?oc=5",
       "source": "TransferFeed Greek Super League",
-      "published": "Mon, 28 Dec 2026 13:38:54 GMT",
+      "published": "Tue, 29 Dec 2026 11:34:04 GMT",
       "base_score": 58,
-      "candidate_score": 81,
+      "candidate_score": 88,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
@@ -601,18 +585,18 @@
       "content_type": "news",
       "editorial_type": "Transfer Report",
       "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
+      "readiness": "READY",
+      "needs_second_source": false
     },
     {
-      "external_id": "46822c413bc732615c1cb52c",
+      "external_id": "cc0be6c5bf14a626490a81dc",
       "mode": "sportdog",
-      "title": "Konstantinos Koulierakis Transfer from Roma to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzRMbzdaRnRhOTBWYzlrWUxOQVdVc2xBQS1rMGFWczJMSzV6aHpwUGVfUHVJbm53ZWctVl9RWjdqeWtGVjBHQk40aUN2bUxpdEhDeDF3X2hNY2prTTFTVU5sbWw0MG1hMms1anVTQVdyNktzZ3djX3ZueGdHWjN2WGFPLU0ycW1UNi1lbTZtZjhSOXIyNEE?oc=5",
+      "title": "Sebastian Nanasi Transfer from Strasbourg to Panathinaikos - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTU5oOEJER0xiNE5FUlNSTy1zNkhpanhER0ZnVjJ1OTEwbGJNSjFxVlV4ZWxmTXMzSUw5NVQ1ZTFZWHZxcFF5SzRfV3ZYZGxpMVJhYWR4OWpwQmFvdFpSRDM0QmFUdTV1djN5VkdoTWVsdkJILVVwRWhVQ3BqQ0xwck9leV9VVFV0OVFKeTFZWVZLSHM?oc=5",
       "source": "TransferFeed Greek Super League",
-      "published": "Mon, 28 Dec 2026 13:32:26 GMT",
+      "published": "Tue, 29 Dec 2026 10:44:31 GMT",
       "base_score": 58,
-      "candidate_score": 81,
+      "candidate_score": 88,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
@@ -621,28 +605,8 @@
       "content_type": "news",
       "editorial_type": "Transfer Report",
       "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "ce4fdfe78a6fbd2045350182",
-      "mode": "sportdog",
-      "title": "Morten Frendrup Transfer from Genoa to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWJRazdYTEVsOEJoOW1ST1MxRHBpNWxraXJLbmdWWTY2YzFMV21VblJ4UGdmUXlzQ3NvYWZXTXhIaWZuZ0FTVmZTb25HczVBaC15bXd5SWQzU3NEMmx2Wmlyc1lCWEhsdzFrbU5vMUYwai1nRnE0VjRXTS1KZ1paMDNlb2pNd1ZVVHdj?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Mon, 28 Dec 2026 08:32:35 GMT",
-      "base_score": 58,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
+      "readiness": "READY",
+      "needs_second_source": false
     },
     {
       "external_id": "3b1493bfc4ff9e2933666f16",
@@ -652,7 +616,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Mon, 28 Dec 2026 06:27:00 GMT",
       "base_score": 62,
-      "candidate_score": 81,
+      "candidate_score": 78,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -672,7 +636,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Mon, 28 Dec 2026 06:11:18 GMT",
       "base_score": 62,
-      "candidate_score": 81,
+      "candidate_score": 78,
       "priority": "High",
       "matched_keywords": [
         "AEK",
@@ -689,54 +653,14 @@
       "mode": "sportdog",
       "title": "Panathinaikos Edge PAOK 76-75 in Thessaloniki Basketball Thriller - Greek City Times",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnF2S2VYQnExVHFzVjI3bnlUTFI2TVg2ZTI2VUlLdGg1a3FCay1UbkJSVmFMaHJES2RxaHQwTGtjaVBmSDV2ejlIUzQtUDd4OGdDYVZZWmR2NUNIeWVycjF1S3BSOURxeUI4TUE3WXlNTFNGUERfaXFjSEpmNDNJekN1bEx0RFB3djNLUGhGTDRUb29Ed056M0xUVk1sZkVZYmI0?oc=5",
-      "source": "Panathinaikos Rumour Watch",
+      "source": "PAOK Rumour Watch",
       "published": "Mon, 28 Dec 2026 04:40:30 GMT",
       "base_score": 62,
-      "candidate_score": 81,
+      "candidate_score": 78,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
         "PAOK"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "cb2da4eed7dbabcbfc769f26",
-      "mode": "sportdog",
-      "title": "Mousa Al-Tamari linked with Olympiakos and Panathinaikos - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGVscjFYWjBLM05UckxBRjdqV2pXLVJ6Q2xBY29oVGxWdW1xdUZPcks0YTBSTUJydVJ5OGVXc3JTQUVvUVlVUVFWeU1HQi13TDN4UVVrX2tOaklRZHA0WmNXcEtybVItOU1lbFhhZ3dHcVZGdXh5VHpjWndwQXBwdUhPSFpxQzlyNFNLeW5BTlhFQzhkWHFDUWprR0hiQk1v?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Mon, 28 Dec 2026 17:26:48 GMT",
-      "base_score": 62,
-      "candidate_score": 76,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "linked with"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "78d7584cfa49ee25c0c3974b",
-      "mode": "sportdog",
-      "title": "Panathinaikos monitoring Koulierakis - RomaPress",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RTWRXRVZxZGVMWThzUkZhRHFEbGRtYVdramNleGpjTktFQkY3Yjd5TWJUdE95YTJHLS00ZGZ2WHdTSEs4SFZ1ZXlCRzVDbFVLV0RtX2lXSGNHZzhXdXNGQ0NsX1RORVZkVjY4?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Mon, 28 Dec 2026 10:39:43 GMT",
-      "base_score": 56,
-      "candidate_score": 67,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos",
-        "monitoring"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
@@ -765,18 +689,37 @@
       "needs_second_source": true
     },
     {
-      "external_id": "34f0ce74e97e47498f2932a6",
+      "external_id": "48acb0cc439910ac1b78ca0d",
       "mode": "sportdog",
-      "title": "PAOK pushes to finalize long-term contract with Omer Yurtseven - Eurohoops",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3cyMXhxek4zNlRZNVp4SERIM285THcxaHlMSnBuX3o0X18yTExOa2wtTmZ3TUhCY292MlMtRGJUdUtHTWhRei11a3BCVTZUcFJEUlAtN0dTTFh1VUNBc3Vzc19jc2ZDZ2MxQUladzNKT2cyX05jUnRLX3R0UGp5SlB3?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Mon, 28 Dec 2026 08:10:00 GMT",
-      "base_score": 41,
-      "candidate_score": 52,
+      "title": "Olympiacos prepare to offload Super Eagles defender in January | - The Eagle Online",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUZLWnMwTFFobGY4NDNvVXdKY3NyVzFHcTVhT212TExEUWFRcHBfc3N3dzhNQjZnc09ETzZWa0NOakFpb2JPd3NycmZMUzIyTVRDOEFyTENGeUp0dXFTWEpxUnYxa2hzNm8xcXJSY3hMakdFT3otdU5FSlI1eVAwTjJFeTZvYlFJZlpyV1lVQXktLVlJQ0VTaQ?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Tue, 29 Dec 2026 12:15:43 GMT",
+      "base_score": 39,
+      "candidate_score": 57,
       "priority": "Normal",
       "matched_keywords": [
-        "PAOK",
-        "contract"
+        "Olympiacos",
+        "defender"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Olympiacos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "6d35c86f872aebc93d6a30e3",
+      "mode": "sportdog",
+      "title": "Omer Yurtseven leaves G League, edging closer to PAOK - Eurohoops",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2xOMDVaRU5uR3JHU2hfUG9heUk3aHE4TzJzWFRTblRMYWJ6SjluT05QQUVLbnZSZkUzTm1tLVdiNWJIREhrV3V5SmZpMzlMcG9JVlBBVzlTbWROeEtScllJdHBiM1RKUUpGSEtNYkp5b0hVOG1xVERnaW5ad0tsa1FaWTE2XzViU0VaVlRKQ24zQVdjNjl2ODRSMU9SbjA?oc=5",
+      "source": "PAOK Rumour Watch",
+      "published": "Tue, 29 Dec 2026 15:21:00 GMT",
+      "base_score": 31,
+      "candidate_score": 54,
+      "priority": "Normal",
+      "matched_keywords": [
+        "PAOK"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
@@ -792,7 +735,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Tue, 29 Dec 2026 02:33:28 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "Olympiacos"
@@ -804,23 +747,22 @@
       "needs_second_source": true
     },
     {
-      "external_id": "ed7d5922535e908b1430229d",
-      "mode": "sportdog",
-      "title": "Could Edson Álvarez Say Goodbye to West Ham This January? Ajax, Betis, PSV, or Olympiacos in the Mix! - Soy Futbol",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMGxtZGo4dkV5bXdweUtmZzMyTkMya0I4aDNLNlNsYWRkMTl1M2VWUWlrMDBJYWlPX1k5VDJYUy1tdXNoLUVKT2xFSU5xcURwZnFXb1p0NVJUdDJTQ0hNRnd1Vi01aVRWTmRZa3JyeHVhSVZ1MnRnZnFZNkxiVVU5eVhXeVZrLXVTemx3cWFtLUFjUVphSHBNbTVNS0gwNTQzTnkwZS1fM0xyXy1naFF2U0FGSjBSUm9fRDRobk12WmttMUloMDF1YVNyMEdFanJlb1BQUWV3WWRXMnFqd2w4dFgzbVQ5OGc?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Tue, 29 Dec 2026 01:26:31 GMT",
-      "base_score": 31,
-      "candidate_score": 49,
-      "priority": "Normal",
+      "external_id": "7c5e530615e92411c422e30e",
+      "mode": "geopolitico",
+      "title": "Greece and Israel energy ministers discuss Cyprus electricity link in first call - Cyprus Inform",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYUkxOFBQR3gycjQxZzV4VGNMR2VKWndndTVvLTVrcmlQWTMtQy11UnNBZG0ycVdESGpTTlJzRzJaSmVvbU90X0VRNnZTOGNTT21ZUUxJcm9SUnNqek44anhKOE56UEQ0NnFETmg0LU1abEV3LTVXaHNzVGpUQnR2SlpHR3ZielBoVjBpdXo5NlhIQTBzb2NleWF6cUZPQ0xROHpZZG9LVnhpOFluakZsTzEtaTZSVjA?oc=5",
+      "source": "Greece Israel Strategic Watch",
+      "published": "Tue, 29 Dec 2026 12:47:19 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
       "matched_keywords": [
-        "Olympiacos"
+        "Greece",
+        "Israel",
+        "Cyprus",
+        "energy"
       ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
-      "readiness": "WATCH",
-      "needs_second_source": true
+      "content_type": "news"
     },
     {
       "external_id": "4c6719ba934c2cf55f12a4b6",
@@ -830,7 +772,7 @@
       "source": "Turkey Greece Breaking Watch",
       "published": "Tue, 29 Dec 2026 05:52:12 GMT",
       "base_score": 100,
-      "candidate_score": 115,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Doğu Akdeniz",
@@ -859,14 +801,48 @@
       "content_type": "news"
     },
     {
+      "external_id": "48031fd667a42da48a7949b5",
+      "mode": "geopolitico",
+      "title": "[ANALYST WATCH] Abdulkadir Selvi — Hürriyet Gazetesi yazarı Abdulkadir Selvi, SONAR Araştırma’nın aralık ayında Aydın’da gerçekleştirdiği anketin sonuçlarına köşe yazısında yer verdi. Ankete göre Aydınlıların yüzde 64,2’si belediye hizmetlerinden memnun olduğunu belirtirken, Aydın Büyükşe - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53NktVN2pveEZTS1JCdEtRc2xjc1RGeUk0dm5ZUW1YR1VsOEpCNEV2ZGhsMHdzaVNpUU1ZMGVXOV9TbF9jUW9nLXJEREpUQTNhTlE?oc=5",
+      "source": "Analysts Watch · Turkey",
+      "published": "Tue, 29 Dec 2026 15:40:18 GMT",
+      "base_score": 75,
+      "candidate_score": 90,
+      "priority": "High",
+      "matched_keywords": [
+        "Abdulkadir Selvi",
+        "Abdulkadir Selvi"
+      ],
+      "content_type": "analyst"
+    },
+    {
+      "external_id": "5b1a85943513956d5ab2af6b",
+      "mode": "geopolitico",
+      "title": "Turkey tests Tayfun ballistic missiles as defence ties with Pakistan deepen, a worry for India? - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTnZOLUFyd0dWV21lczZwODdyQ1NEaXBra2Z6aEpiR2RPbFJRblpBQ2Uxb3ROZlRCSHNzQ3FyNlZjNjFSSzhQdXdWOHQ4Tm9qdWVjZzNlcjBKam53ZEYtRjVJMDlnVVlxVzdXM3pBRXZUNGMxS25fQmk1a3FfMlpseWF2RnUxYzItZXp0alNZdjdILW5UWVVMdUFIU0JBaTBncUNpeWJ6UWQ4MzJlTFhVVGFFV2VJWWt1SGhoQ0NBZ3gzUVNscWRUZnllbjkzWHdkeXp2Wk9oMFFKQjJnd21LWTZ5OUdaNUdoSGNqVkhaTGJsNnRJSUZNOFVmMzZHNTBRanBBQWYxMUnSAY4CQVVfeXFMTUNMWnBybmRaZHVmTHkxN0FUcm1PTFlzVTB6LUJOVjU5UVVqVnpPWWw0OE84MHlQOV92b1V6Vkt0cHp0RFk2eEV1anlqeVZmVzJTWnVNWlJ6YWZrLXRQUjJlV0FzaGRDS1NNdmFzc0cwNHdVckMyc2FoNzV4ZnJKckVoWEQ4a2twbUJJc3E3Nnl4bkttT3FRd2dNTnlBVEkzY2tubk5NZzRGZ3ZwZUhDcVNxMTV6dUxacWJJUDRJbG1QU0FVNHVOTDRsUlVtSGxnVmZJMURITGF4Sy0yS2lMdDNyekptU09jVl9kbHd5a3NwLU8yNjBrbE1jUktIbzFYeWNpY0t4dWdRd3lXMUpn?oc=5",
+      "source": "Pakistan Security Watch",
+      "published": "Tue, 29 Dec 2026 11:51:00 GMT",
+      "base_score": 77,
+      "candidate_score": 87,
+      "priority": "High",
+      "matched_keywords": [
+        "India",
+        "Pakistan",
+        "Turkey",
+        "defence"
+      ],
+      "content_type": "news"
+    },
+    {
       "external_id": "d697e65a6692b0dd8238f9a6",
       "mode": "geopolitico",
       "title": "Atina'dan tarihi itiraf: \"Meis ve 12 mil konusunda yasal hakkımız yok\" - TRHaber",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEZ3UFhoMjNVU19pNGwzZl83ZEdpM1BDS3F5NnNBbzdaODdadmVGQTF5NWhRM2FTcWx5NjRqZHJuZlc2cHVSdTk5Ulc3SFhYRDFnZDJ0MzBTeVo4bFlKZm4tQ1k1N2NWZTZMLUI4WGZydDZLTlRSc0h2N0dyUExqNUEzdWFlZ0FUMlVhdXRmMEhBM09UX3NHR0UzUHRrY1YzNTlwWDg5OHFfVDUtc2FHZWNtcw?oc=5",
-      "source": "Turkey Greece Breaking Watch",
+      "source": "Eastern Mediterranean Turkey Watch",
       "published": "Mon, 28 Dec 2026 14:55:00 GMT",
-      "base_score": 88,
-      "candidate_score": 94,
+      "base_score": 84,
+      "candidate_score": 87,
       "priority": "High",
       "matched_keywords": [
         "12 mil",
@@ -876,77 +852,12 @@
       "content_type": "turkey_greece"
     },
     {
-      "external_id": "6cd55c04160c64a34bbe3b38",
+      "external_id": "4aa9d665c7588229df0c243d",
       "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Abdulkadir Selvi — Bugün sandık kurulsa ne kadar oy alır? Abdulkadir Selvi, Özlem Çerçioğlu'nun son anketini paylaştı..! - Haber İskelesi",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlJVVVZqeFdGNEF2dGZYWG9IVnk5TnM5dUFkZFdGVm9Rbm1NcnczWmZGMlBLV1B1QzJUaS1nVk9CMmhhMWdHT0ROWlpWYnhXQlJFSXFYcmw4aTUyYjhrbzM4SDJZNUsxQ0xyUzJpd1QzR2Y2Q2dtd1hLaUZYd2JKaXJoNlF0eWd5WTVibG53WGw5b0xYbmJBRGNwcjFwMjRHNkFKYXVpOHc0M0ZZbzFYRjRrQTYxeUlSb0lLaExIVmZUREhIN1pxNVVSVDU?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Tue, 29 Dec 2026 07:23:00 GMT",
-      "base_score": 75,
-      "candidate_score": 90,
-      "priority": "High",
-      "matched_keywords": [
-        "Abdulkadir Selvi",
-        "Abdulkadir Selvi"
-      ],
-      "content_type": "analyst"
-    },
-    {
-      "external_id": "d1380c6c71991547ee42a133",
-      "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Abdulkadir Selvi — Abdulkadir Selvi, Aydın anketini paylaştı; Özlem Çerçioğlu anketlerde Özgür Bey’i üzecek - Elips Haber",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOak9kUXR4MXdlYjFYN3NOVXJZZWxYeEVxNU9tTnlhdkpRUlc5c3cybTRROUZZUG1MRndYUlFfdnRaa3BVbDRLUUNRdkY4RXlNWEdMRDVBWTNEbTNIell0YkF5ZE9Xb3dRQ1Z4RmdGYVVDZmd2LXF1NVpCd1RmenM5enZJQ2JYRkVfdW1zd1hnWnlxOC1BZnZ4cnk5SEJLM3VQREtkak5YWHJLbDl6OUdZZ0xB?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Tue, 29 Dec 2026 05:15:00 GMT",
-      "base_score": 75,
-      "candidate_score": 90,
-      "priority": "High",
-      "matched_keywords": [
-        "Abdulkadir Selvi",
-        "Abdulkadir Selvi"
-      ],
-      "content_type": "analyst"
-    },
-    {
-      "external_id": "6d2515e2b3e3f9287be5953a",
-      "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Abdulkadir Selvi — Özlem Çerçioğlu AK Parti'den aday olursa ne kadar destek alır? Abdulkadir Selvi anketi paylaştı - Şok Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkdnWHJscjluNVd3MUo1TjhZREs3MDlrTUQzYTlNdEdFVGkyMzhmTmQwVHN6X1pTQm5vRVBoY29ULVFsV1Z5emthbFQ0YUdackVfOWVOYW1OMXJxSnVnQTBMOXRFTGN0NFJRS19XY2t0cnFvc1lGNXZJM0JFOEV5RFUyNC02THlLb0ljRmpDaEhjN1NBMS1GNlpRWnRwX0dCRFU4NlJnNnlmeXpUNDlnanBlblp1Snp5cTBwVC1makQ3R1Nya3B2NjF0Q3hOMnA0T1YxZg?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Tue, 29 Dec 2026 04:56:20 GMT",
-      "base_score": 75,
-      "candidate_score": 90,
-      "priority": "High",
-      "matched_keywords": [
-        "Abdulkadir Selvi",
-        "Abdulkadir Selvi"
-      ],
-      "content_type": "analyst"
-    },
-    {
-      "external_id": "1e3149c362b9fcbf58a9a48a",
-      "mode": "geopolitico",
-      "title": "Pakistan's ISI Reviving Terror Network In Bangladesh, Hasina's Return May Spark Unrest, Say Indian Intel Sources - Swarajya",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVZ6TTRjd2ptcGdzTkNFb3lpbGZNQjZXWUNzRGNudjctS084MGNhRDFjdy1TMFFVNjRibTRNT3hRNXBvV1VGcy1KSGpCcURlTUx3cGZIMlVaNHBuMmU1a1d1a0tDNGNIWEhSUzJVUWNqOHdXTmF0N1ZEVzFDS0t3cmVxSG9VdHdleGxtd0J1NExubUdQWDBaWTlTNHIxYmUzZl9uYnJjUlFNQnhObEs3Yko4bnYyZ3FNak5SeVFUNF9LNUhYOTZ0NHE1NkpFbVFrT3dYY2pycWp2QWfSAesBQVVfeXFMTnJBdTA3X2lLUDU1VWx5OTJ5dy0wNkt0QnZjTkF6VUpVWHVYSC1hUjF3ZlJFbC1yQTdpTW1jUm01SDAyc1RYN1c4Q1M1RGtpbG50RE1odWgxNjFjd3RleUNFQWE2bkgydV9WTG1naF92VEQ4VDVzdkp6RU1QVVVEekJFcFp0ajNRSGtnX05pT0xMenFocnFOcDNiQmtLOEQ3NGpnNXA0a2NmQ05EUEZtRU4xWWdLNkI1dnRDemQ1STBXMjN1M1FrUjNsODRNcW1sSVNCWi1HMm5UWkJHT0lENFRpeXgzZEtUbW1TMA?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Mon, 28 Dec 2026 05:53:13 GMT",
-      "base_score": 82,
-      "candidate_score": 85,
-      "priority": "High",
-      "matched_keywords": [
-        "India",
-        "Pakistan",
-        "ISI"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "5e930057b7a9ae961ed04014",
-      "mode": "geopolitico",
-      "title": "Grip ve COVID-19 alarmı: Yunanistan’da hastanelere maske zorunluluğu getirildi - Bugün Kıbrıs",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2ZRTzRWd0JrdGkxNGpsWWNfSFJOU3ozNHkxRGROZldRc1BzQmZXd1BDUkt1Y2JGVFBtOEdPemw5c0xCTzNLUG50REppX196clZQQzdGYUs2WjBxaUY5SHV0b2U1cFItamNYNkNMd3BoMHhYS3BkeWdOUHB2ZGx2M3REZTVXYjlnZmVEU01yQllhMS1ja0NiX1NRU1J6YllkTHA4?oc=5",
+      "title": "Yunanistan’da grip ve COVID-19 vakaları arttı - Kıbrıs Türk Haber",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ibnlKS2VzS1lPeHRpbHE0MGF5cUczVnUteThsZktCdUJiYkVORXRQeDVKYWlxT1hPLTlHeFlPc29iVjZoM3JFUl9uZXRMOFdESjF3V0xwVTFVVHBiZWxRUVZ3X0UtZmQyOGNhT0lQWnY5akdFTW1CT09Saw?oc=5",
       "source": "Turkey Greece Breaking Watch",
-      "published": "Tue, 29 Dec 2026 06:23:11 GMT",
+      "published": "Tue, 29 Dec 2026 14:14:00 GMT",
       "base_score": 69,
       "candidate_score": 84,
       "priority": "High",
@@ -957,6 +868,79 @@
       "content_type": "turkey_greece"
     },
     {
+      "external_id": "cc32bf70751db5bb2ff62d42",
+      "mode": "geopolitico",
+      "title": "Rozakis: Kıta Sahanlığı ve MEB Meselesini Türkiye ile Müzakere Yoluyla Ele Almak Gerekir - Stratejik Düşünce Enstitüsü",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSzFVUU5HVm9KLWRqaTlYTEQtOXNxeTVmN0J1MHkyR1ZfVXNrWmdrdUtyUUtIajFtN29rMmlmeE16ZVBXdVcyV19GSmhjTTY2b2J2V0pvOHFWREFnck1uUmRpU3pQNzlsUUlYYVd0MnJ1YUdMdnFBY0VaOE9XSjRtSkVuekE5S0NsXzJoT1FrSmFDVG5IZHNDN3dhdlJVUnlKOFNTVW1ndXIzM0t4NzlwQjZuaXdBUE5WY1Jyb0NveHUzNEdoN1ZUQnM4TWtIeHUzR3dzRHRSZV9mYjBNbmpyckJULTZTbVZ0bGpkVkxEaUM2Y3hP?oc=5",
+      "source": "Aegean Turkey Watch",
+      "published": "Tue, 29 Dec 2026 13:25:42 GMT",
+      "base_score": 69,
+      "candidate_score": 84,
+      "priority": "High",
+      "matched_keywords": [
+        "kıta sahanlığı",
+        "MEB"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "5f6606879385de5f48de6f6f",
+      "mode": "pontos_voice",
+      "title": "Με ποντιακή μουσική και χορό ο ετήσιος χορός του Συλλόγου Ποντίων Αμαρουσίου «Νίκος Καπετανίδης» - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGdBR2w2V0Z0eFFLbHV3VVRmZXZ3bkxMSV95NXdoTWVhN184cEtkYkVCeDd3NXNtOG9NNzF3TFhyQnZiTEhMSFJBOEFGeDBYcnZVY3kwdnhod000ZHU3TGpic3VuV2xES1JoekxCWjQzWEh6UmV0ek1mNXg2VGVyY21oU2RmTi1WWDNod2lsVTZOdmk3eXN2Y3BYR09iek9JaEE?oc=5",
+      "source": "Greek Press Pontic Culture Watch",
+      "published": "Tue, 29 Dec 2026 12:25:04 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Pontos",
+        "Ποντίων",
+        "ποντιακ",
+        "ποντιακή",
+        "ποντιακή μουσική",
+        "χορός"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "f708e0f8914e82d75e5f997d",
+      "mode": "pontos_voice",
+      "title": "Οι Μωμόγεροι κατέκλυσαν την Καβάλα για 13η χρονιά – Η ποντιακή παράδοση στους δρόμους της πόλης - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalA0c0c0V3ZSTEJFNG9EanlHY01Qa0h5SXV6a3pyUFR2alNXb2pMMy04YWxUS2Z4dVhCVEZURldCMUFrNnRXT3VMRkpvZ1pKSEpxR2tiQmxwZ2VVai1mZFhBZkRQMWRFRGdWNEZIeDZ1SU9pRlRzNFBGbTdYOF95eTVDZlNqeVgzcFZEeExOT2F3LTRJRHYtOQ?oc=5",
+      "source": "Greek Press Pontic Watch",
+      "published": "Tue, 29 Dec 2026 09:33:50 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Pontos",
+        "ποντιακ",
+        "ποντιακή",
+        "Μωμόγερ",
+        "παράδοση"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "cf2a725ff8f94a7e0d1c3b76",
+      "mode": "pontos_voice",
+      "title": "Η «Παναγία Σουμελά» Κατερίνης τίμησε τον Κωνσταντίνο Καρακασίδη για την προσφορά του στον ποντιακό πολιτισμό - pontosnews.gr",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnJzbUtjUzExVHY1REVGVE5FcVJOdXVBMG1nT3lSMGxhNk41SGNlYnFFNXZLdjNTdEVGbnppQTI5RXdqcUFJblpqb0tXekFCczlOQmdPRmFqa2JERmFKcy00SU5LMWlPU0JVekhUR2pvOXdQdmhMTC0tYzVCSWprcXdpY2ZDRzNxMW9vcGZMY3pzdVpXSzRObFRpMmNxNmNXdFcwR2JfR0NsNFc4dERV?oc=5",
+      "source": "Greek Press Pontic Watch",
+      "published": "Tue, 29 Dec 2026 08:40:25 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Pontos",
+        "ποντιακ",
+        "Παναγία Σουμελά",
+        "Σουμελά"
+      ],
+      "content_type": "news"
+    },
+    {
       "external_id": "47c79302df1ba7f0496f1242",
       "mode": "pontos_voice",
       "title": "Νευροκόπι: Αναβιώνει το Ποντιακό έθιμο του «Καλαντόνερου»",
@@ -964,7 +948,7 @@
       "source": "e-Pontos",
       "published": "Mon, 28 Dec 2026 15:50:42 +0000",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Πόντος",
@@ -987,7 +971,7 @@
       "source": "e-Pontos",
       "published": "Mon, 28 Dec 2026 08:50:43 +0000",
       "base_score": 100,
-      "candidate_score": 103,
+      "candidate_score": 100,
       "priority": "URGENT",
       "matched_keywords": [
         "Ποντίων",
@@ -1004,69 +988,13 @@
       "source": "Greek Press Pontic Watch",
       "published": "Mon, 28 Dec 2026 07:22:26 GMT",
       "base_score": 100,
-      "candidate_score": 103,
+      "candidate_score": 100,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
         "ποντιακ",
         "ποντιακή",
         "ποντιακή μουσική"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "0af2322e9c1a6122266aaa2e",
-      "mode": "pontos_voice",
-      "title": "Μια ξεχωριστή βραδιά τιμής, συγκίνησης και υπερηφάνειας από την Εύξεινο Λέσχη Θεσσαλονίκης",
-      "url": "http://epontos.blogspot.com/2026/12/blog-post_742.html",
-      "source": "e-Pontos",
-      "published": "Sun, 27 Dec 2026 22:43:58 +0000",
-      "base_score": 100,
-      "candidate_score": 100,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "ποντιακ",
-        "ποντιακή",
-        "Εύξεινος Λέσχη",
-        "Ευξείνου Λέσχης",
-        "ιστορία",
-        "ιστορική μνήμη",
-        "νεολαία"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "36c10c0802a948db51b73190",
-      "mode": "pontos_voice",
-      "title": "» kozan.gr: Με παραδοσιακά τίντζια και ποντιακή μουσική η χριστουγεννιάτικη γιορτή στην Ποντοκώμη, την Κυριακή 27 Δεκεμβρίου (Βίντεο & Φωτογραφίες) - kozan.gr",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uQnBockFUeDBEUWxwUGdEV2hhTm9NRGRmaHZEV1JVT3ZJdmZhT3g5dGQ4VmVESVpzSGRGRFdsc1QydEl6ekQw?oc=5",
-      "source": "Greek Press Pontic Watch",
-      "published": "Sun, 27 Dec 2026 14:25:19 GMT",
-      "base_score": 100,
-      "candidate_score": 100,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "ποντιακ",
-        "ποντιακή",
-        "ποντιακή μουσική"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "af978578878d5749138b2c55",
-      "mode": "pontos_voice",
-      "title": "» kozan.gr: Στους ρυθμούς της ποντιακής παράδοσης κινήθηκε το πρωί της Κυριακής 27/12 η Πτολεμαΐδα, με το παραδοσιακό δρώμενο που διοργάνωσε ο Ποντιακός Σύλλογος Πτολεμαΐδας (Βίντεο) - kozan.gr",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WVmpfNW1sTEtDNnRaSDJMV2VuX2t3T2Q5dmNZd1V1TnZNOVo2Z1hPQ1h1amVCcXMyWjMtNF9jTVRCU0NXTWxJ?oc=5",
-      "source": "Kozan.gr Pontic Watch",
-      "published": "Sun, 27 Dec 2026 13:09:50 GMT",
-      "base_score": 100,
-      "candidate_score": 100,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "ποντιακ",
-        "ποντιακός",
-        "ποντιακή",
-        "παράδοση"
       ],
       "content_type": "news"
     }
