@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T17:40:35.052664+00:00",
+  "generated_at": "2026-12-30T23:01:51.920568+00:00",
   "counts": {
-    "sportdog": 15,
+    "sportdog": 14,
     "geopolitico": 8,
     "pontos_voice": 6
   },
@@ -37,7 +37,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Tue, 29 Dec 2026 14:20:51 GMT",
         "base_score": 94,
-        "candidate_score": 123,
+        "candidate_score": 120,
         "priority": "URGENT",
         "matched_keywords": [
           "Panathinaikos",
@@ -52,14 +52,76 @@
         "needs_second_source": false
       },
       {
-        "external_id": "a2d998eba763d26e0e2b3983",
+        "external_id": "a325d854aae01ec833dbd7a2",
         "mode": "sportdog",
-        "title": "Matheus Transfer from Crvena Zvezda to PAOK - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uejNFNTJNazVjY1BmeU51dU5Nd25ZSnZhTVREVnNZYV8yUmRhTy1KRkJocHVjRFVNTEZmZzhHUW5kMEJ1TTlKQkNWT0hpNm5VenUzUGZ3a0VfcUx2TVR4bmVYejdBUl9uZUR0MF85bnN1ZUhCV0VOTXRwRWFsaUE?oc=5",
+        "title": "Konstantinos Balomenos: PAOK Contract Extension - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMklqR050VHJKdHFKZUF1ZF94U0RBSmhVa0JndmUwTVZwaWsyc3JzYWQ1dWEzLTBCTGUwNzhzTjBYdWJZYWtkaklodEJDeFlxU2k2elNrTHU2djcwdG9MYkhWaktkLXRVM1NmTm42T1Vjd2hmWm1HTzZmTkNhRHlDbw?oc=5",
         "source": "TransferFeed Greek Super League",
-        "published": "Wed, 30 Dec 2026 08:52:12 GMT",
+        "published": "Wed, 30 Dec 2026 20:04:04 GMT",
+        "base_score": 69,
+        "candidate_score": 104,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "PAOK",
+          "transfer",
+          "contract"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "PAOK",
+        "readiness": "READY",
+        "needs_second_source": false
+      },
+      {
+        "external_id": "ee1c7e8a4b5659e95ec79685",
+        "mode": "sportdog",
+        "title": "Dimitrios Tsopouroglou: PAOK Contract Extension - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFlEUVBxdkh0bVJDRnhOSnZqU19mTi1MSkIxNlJac0tWRDNfN09jMGRpT0E2bWkzbkFjVEFtQkdVV1A1a3pOeWtzT2RQYjVNNnNFdEVQWmIzNkYwck12N0pnbUZ3b1k1VmMtRTRNSG40amlvRlBuSDNOOUpGWEJkQg?oc=5",
+        "source": "TransferFeed Greek Super League",
+        "published": "Wed, 30 Dec 2026 20:04:04 GMT",
+        "base_score": 69,
+        "candidate_score": 104,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "PAOK",
+          "transfer",
+          "contract"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "PAOK",
+        "readiness": "READY",
+        "needs_second_source": false
+      },
+      {
+        "external_id": "ce4fdfe78a6fbd2045350182",
+        "mode": "sportdog",
+        "title": "Morten Frendrup Transfer from Genoa to Panathinaikos - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWJRazdYTEVsOEJoOW1ST1MxRHBpNWxraXJLbmdWWTY2YzFMV21VblJ4UGdmUXlzQ3NvYWZXTXhIaWZuZ0FTVmZTb25HczVBaC15bXd5SWQzU3NEMmx2Wmlyc1lCWEhsdzFrbU5vMUYwai1nRnE0VjRXTS1KZ1paMDNlb2pNd1ZVVHdj?oc=5",
+        "source": "TransferFeed Greek Super League",
+        "published": "Wed, 30 Dec 2026 18:11:28 GMT",
         "base_score": 58,
-        "candidate_score": 84,
+        "candidate_score": 88,
+        "priority": "High",
+        "matched_keywords": [
+          "Panathinaikos",
+          "transfer"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "Panathinaikos",
+        "readiness": "READY",
+        "needs_second_source": false
+      },
+      {
+        "external_id": "995ec675a05def8415c2a33e",
+        "mode": "sportdog",
+        "title": "Taison Transfer from PAOK to Chapecoense - TransferFeed",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1odzh1M3cybUc4Q043SWRMQ3lWV2EtUERVMERwcHRqRDV0TUt6V2NacWFnWGNUM3QzdmJzaXFibURjU09VakhidkdUTDBYTUZ6MjNXQ0VqS3FYT3IyelVvbEFkQlpzY045TGJpMmRHTWFqR25YSlN0Q1FoNA?oc=5",
+        "source": "TransferFeed Greek Super League",
+        "published": "Wed, 30 Dec 2026 17:53:15 GMT",
+        "base_score": 58,
+        "candidate_score": 88,
         "priority": "High",
         "matched_keywords": [
           "PAOK",
@@ -68,8 +130,8 @@
         "content_type": "news",
         "editorial_type": "Transfer Report",
         "team": "PAOK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
+        "readiness": "READY",
+        "needs_second_source": false
       },
       {
         "external_id": "2d1ebac749e5e48ea66cd4c9",
@@ -79,7 +141,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Wed, 30 Dec 2026 01:52:37 GMT",
         "base_score": 62,
-        "candidate_score": 84,
+        "candidate_score": 81,
         "priority": "High",
         "matched_keywords": [
           "Olympiacos",
@@ -92,82 +154,22 @@
         "needs_second_source": true
       },
       {
-        "external_id": "db92fa358e267c751b96b937",
+        "external_id": "450f94de32d25f282e45cda1",
         "mode": "sportdog",
-        "title": "Freddy Mbemba Transfer from Sporting Charleroi to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVBlcWNFOFhaamx4R19hOVFoWGVnd3NmZEozeW1DN21hOFd4R0NLbG5LNXVQd21aSFZwZlYxMzRqUE5nYkNqdmtCNDA2NzROVzJnMUQ5UUtjbHpZRWdIUGl4MWZSemhkSEJ4ZGlnVmk2OHBzdzBwcWg3bmpudFlrdmpwcnNyendISExpeUNfeFFSNHo2dGpLNGNR?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Tue, 29 Dec 2026 13:40:42 GMT",
-        "base_score": 58,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "23cd42c5ec7214f5048630d2",
-        "mode": "sportdog",
-        "title": "Wendel Transfer from Zenit to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vcFdzU0JXSllhbUgwczhfYjlicEVFeE0zTU1FakZQb3otdnhpRy1VVE43V1lHekdQUzVtSGpFNkRrblNYWDdpZ1BTd2F5U1l1T0NWTG9NRF81RG9lenNGS2x1ckZpTmhkVTZXZDJ0OERqbTBSRGhnT21CeU04YVE?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Tue, 29 Dec 2026 13:24:03 GMT",
-        "base_score": 58,
-        "candidate_score": 81,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "0361fa355bd0e81a486c40fb",
-        "mode": "sportdog",
-        "title": "Caleb Okoli Transfer from Leicester City to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2FVVEJhRmZSRFBYa0EtUV9QbTdYZTJnQWZNN3hZWm9NU2syZkVmWk9HaUxnYkJNMUd1MmtZalVpMEs1dDFhSmdKd0xXT0lXb21uaUN5WVh0eVFwUUxGbndNb0J0X3M3Mjltb21QRGV3YW1CbUxMX3dIZFNaMlR2bVJlMHBMb3hDYkVKcXBOcTlaZw?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Tue, 29 Dec 2026 11:34:04 GMT",
-        "base_score": 58,
-        "candidate_score": 78,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "f3f37a9cbf10a982fc4f11ec",
-        "mode": "sportdog",
-        "title": "Tyler Dorsey Close to PAOK Deal - piratasdelbasket",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWlFVN0VvTjhPNF9mbnFTZHVmamFYdHlWZ2w5YWZ3ZlJhcnk2dndXUVpqU0NsZlYyN3J4eS12Mi1ZRDN5TEtMT3piMXl5dWN5OFRNdWoyVVdwUlBYVVNUSW5ROW9fVVU5ZnlWWkotbE5rVnR6?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Tue, 29 Dec 2026 15:56:25 GMT",
+        "title": "Olympiacos will pay 5 million euros for the transfer of Nair Tiknizyan - Radar Armenia",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wbGJPa3ZnaGdNTkZ1eEFNb3FNOTZyTDlfNHI0TjQzQ1NIWE1LNkwyQ0tZWThiM2o4bGI5RkpjSVR6dmJMVTAtcjlXOEx6Q3NtQnQwbQ?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Tue, 29 Dec 2026 19:39:05 GMT",
         "base_score": 56,
-        "candidate_score": 77,
+        "candidate_score": 79,
         "priority": "High",
         "matched_keywords": [
-          "PAOK",
-          "deal"
+          "Olympiacos",
+          "transfer"
         ],
         "content_type": "news",
         "editorial_type": "Transfer Report",
-        "team": "PAOK",
+        "team": "Olympiacos",
         "readiness": "VERIFY",
         "needs_second_source": true
       },
@@ -179,7 +181,7 @@
         "source": "Olympiacos Rumour Watch",
         "published": "Tue, 29 Dec 2026 23:50:20 GMT",
         "base_score": 62,
-        "candidate_score": 76,
+        "candidate_score": 73,
         "priority": "High",
         "matched_keywords": [
           "Olympiacos",
@@ -189,66 +191,6 @@
         "editorial_type": "Transfer Report",
         "team": "Olympiacos",
         "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "978ba2559efc76551d4b14d4",
-        "mode": "sportdog",
-        "title": "Freddy Mbemba linked with Panathinaikos move from Charleroi - AfricaSoccer.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFc4clV0cHNJek5Wa1VrYjYtYldNeDFCc09MMTd1aDlkNkl2dV9VZkxpZnBxNFIyYm43elpjclNkQURaQnNrT2xPNkxfczZ3NE13Y0wwUmhxS0U2bzVXWVpzZThHb2JQZV9BOHZjcjJLeEN4WWlwekhDNXp0QWZ3a1lKUjhBSHZRdjh0cFVB?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Tue, 29 Dec 2026 11:21:33 GMT",
-        "base_score": 62,
-        "candidate_score": 70,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "linked with"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "6ce8699b33eaa223bbcdae7f",
-        "mode": "sportdog",
-        "title": "How to get Olympiacos vs Hoffenheim tickets: Europa League prices, fixture information, last-minute sales & more - Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdV9qU0tJNVdnWGt1UE9rSUF6ejhGSExiVDYzLWpsUllwUHpkU09rTVlMLVVxeDUxengwZkNieXhnV25QNzJialFoSXRINWttWGVOOVp3QUhQeUt1YzhJS01aQV9xYVl2d1hoSm9OSFF1MjZ2Q2M4SWRCcXBZVFFiX3YyQllqbjRKcUtwSGdDY3VXSW1TMUpPVHFXVU9rbWRI?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Wed, 30 Dec 2026 02:48:11 GMT",
-        "base_score": 50,
-        "candidate_score": 64,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos",
-          "Europa League"
-        ],
-        "content_type": "news",
-        "editorial_type": "Match / Analysis",
-        "team": "Olympiacos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "29f15133f3b8f28c0db7ceca",
-        "mode": "sportdog",
-        "title": "Koulierakis rejects Panathinaikos: the defender refuses to leave Italy - We are Roma - Siamo la Roma",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWV0REZrMTUxcW54ZGoyOFd4ZkRrZk5VNEV4ekRfYmpUVUl4RXVRM1hBUHIzU0dnb1hoYkpZc1RqNko2TE5Cd29xM3N6LWJ3RkhYSXA4MHJrQUUzNWd5Ykxxb3VzOUhXblNTVm95WmFjU3AzSnhBdWV1R0JzVGdURVJlX1Exb1A1RDEtNG9tV2VUbUJTTTlpeTlUNWE2NW1FZEJyRE56am1YdXJoTFp4c2VxdVZTRDNack9PVg?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Tue, 29 Dec 2026 09:34:00 GMT",
-        "base_score": 39,
-        "candidate_score": 47,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos",
-          "defender"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "WATCH",
         "needs_second_source": true
       },
       {
@@ -260,6 +202,44 @@
         "published": "Wed, 30 Dec 2026 09:36:42 GMT",
         "base_score": 31,
         "candidate_score": 45,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Panathinaikos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Panathinaikos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "e08d6749a2f937808cf2f937",
+        "mode": "sportdog",
+        "title": "Željko Obradović dismisses Panathinaikos crisis rumours - KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTVsbU83NVJFV1JvZVhFR1dNZE5QTjROeVltcTl1WlpsSEl2Zml1N01aUkdpRDNLaEtpcGs4OUt5UTI5TTdZLWZVemtqYWlRbUMzZ0otck1KWk9EczhMdFB5a2VPRW9sSXA5eEtMWldxWEJnb2UyTzBTTUZJSWd1RktaNG5WSms2TmZiV1cwNDNLRWNia0oxRDlCVVpBLVJKbWo4dWpNN1JQYml4Zy1pV0dpOXBUVmw0?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Wed, 30 Dec 2026 03:20:53 GMT",
+        "base_score": 31,
+        "candidate_score": 42,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Panathinaikos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Panathinaikos",
+        "readiness": "WATCH",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "7316a8f296609f1a6ff3449c",
+        "mode": "sportdog",
+        "title": "Fenerbahce 76-72 Panathinaikos: Clyburn Holds Off Late Rally - TechnoSports Media Group",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc203WW5fdG9fR1pFV2xQRk1vcDI2UnJsMHNVWWhxTWlPNlpHVWJhNndXemJtdm9BVEtyaHVPRHNCekFaN0I3em1GWlBYdHFDaDB3X1BSdVVzMm43YnZLajd3Z3NZcVFzeW4yRGRPYV9HdmpRMDNhWkNkb2VQS1UzM1pHZ3lwYnBveVdESTRvSTI?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Wed, 30 Dec 2026 02:34:45 GMT",
+        "base_score": 31,
+        "candidate_score": 42,
         "priority": "Normal",
         "matched_keywords": [
           "Panathinaikos"
@@ -297,7 +277,7 @@
         "source": "PAOK Rumour Watch",
         "published": "Tue, 29 Dec 2026 15:21:00 GMT",
         "base_score": 31,
-        "candidate_score": 42,
+        "candidate_score": 39,
         "priority": "Normal",
         "matched_keywords": [
           "PAOK"
@@ -311,14 +291,51 @@
     ],
     "geopolitico": [
       {
-        "external_id": "d2c6e03cea778797612857a2",
+        "external_id": "6135d8d971035deb61527163",
+        "mode": "geopolitico",
+        "title": "Trump’tan Doğu Akdeniz yasasına imza: Güney Kıbrıs’a stratejik rol - Kıbrıs Gazetesi",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcWgyTVY3SjM5WTA5V0hhcmhFYk0xTXhSNTZCcTgyaFBhNTIzSGRlTzVuOTNrWkdtUmVzenpsbGt1WjU2Y096cHJqYmpvcFJsQktidE40bFBoN2gxVFdZZWdEM0gzT3RpcWdNblczWWtSMjBucnNfQlBHN3RiVm1nbkF1QVJzcm1NVFFFbG1yU3d1eWhPZWc?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Wed, 30 Dec 2026 21:37:27 GMT",
+        "base_score": 100,
+        "candidate_score": 115,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Doğu Akdeniz",
+          "Kıbrıs",
+          "Güney Kıbrıs"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "bc84213a43df56d483a7b436",
+        "mode": "geopolitico",
+        "title": "Trump, Doğu Akdeniz yasasını imzaladı: Güney Kıbrıs’ın enerji ve savunmadaki rolü güçleniyor - Kıbrıs Postası",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdjZNNmVmNGFKVENuazVIb1lWazZOWWNFWUhSSm5oM0dlcVdJYlRlUFU5clN6WFhyYlUtcFR3ZzlvSWpKY2pLSzlNeHZzSXRSemotbS00amNoX0liRWVjUncwbWtlQXAzblJTRUQyUXd1LUFaSVluR2J3N0REVkNvMm1qdWZEM3FIbGxnVFhXVzVIQnBTU2UtWHUydkNpcVgzTW54Mzhzbk5WQVdfVFI0eHY4cFpDMFg2U2Z0ZTZWY2xoRTVIOVYwdEJxWlRwbXlJSmV3?oc=5",
+        "source": "Turkey Greece Breaking Watch",
+        "published": "Wed, 30 Dec 2026 18:50:00 GMT",
+        "base_score": 100,
+        "candidate_score": 110,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Doğu Akdeniz",
+          "Kıbrıs",
+          "Güney Kıbrıs",
+          "ada",
+          "savunma",
+          "enerji"
+        ],
+        "content_type": "turkey_greece"
+      },
+      {
+        "external_id": "e97f6c526bc109e216ca334c",
         "mode": "geopolitico",
         "title": "China Cuts CPEC Funding to Pakistan as Worsening Terrorism and Balochistan Unrest Stall Key Projects - Defence.in",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbzJJb05QeVFqX3Y1dXNGNGpSMG5PT3ZnSWZoSi1sVnVUYkZyZW9fR0NmbU1QWXh5X2JXQWRfWUVhOWs1WFFheFhURl90OUE0N2tPTXRwZkY5TnhPekpCb1ZrXy01cHhpVm9MV0lDTU9jbTRkcEpPVVJXTUpvNklVWFBZMFZ5UWh5MERuYndwR3ZKek9zMkJTN0ZoSXB6SUlHTmxmZW52RXYyaEtLbmFwbWtBUWtFTzJ2dEUyOVhkVFlkR2lQdDEwZHQ1NzJYWC1FejRCeTlsYV9nM1BZ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjNuR0JKNmNvS0J4bG1Mb2xoSU9sZmJBVUcxOUdlRktUdlo2ZHFXWDU1RTJXM19xdEh6am1Ybzd3c2VJY0VOYnR1Z3pTX1o4Z3Q5WlQtZG1tQXotdUJKaDAtbEt5NjZLQV9kOGtYaXN0Y0dabHcyeGMtcGN5a0xYcFprTlhCSWNOVTJBQWZ3UklHbklRQzN3czU2aHllQzVGeVU0dTNsclVmSHk5VVByQVhHMHA1cTlZc0RHV3ZVZXZIZEJWeVE2VkZZaVE3SEU?oc=5",
         "source": "Pakistan Security Watch",
         "published": "Wed, 30 Dec 2026 16:25:58 GMT",
         "base_score": 99,
-        "candidate_score": 114,
+        "candidate_score": 109,
         "priority": "URGENT",
         "matched_keywords": [
           "Pakistan",
@@ -330,32 +347,14 @@
         "content_type": "news"
       },
       {
-        "external_id": "03b22b5391a32c587a3e976a",
-        "mode": "geopolitico",
-        "title": "Israel's new energy minister's first phone call is to Athens: Cyprus and the US are also on the table. - Bugün Kıbrıs",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamF0bDhqRTgwUnRHWlB6Y1RqdzgzbFRnWEU5OHJycVlxNjhTc3E4YkRqQU00aXhrU1lZSXQzUkZDQ1pKTTlnQndweW1GQ09ZN1k1NVBTOEFTdmVoUy10N0c2aTRkN21RUTV4Q0tlYmNwVF9KdWxJZnQ4SjVCVlNRWkhuUTFhQ1FHVkFhN3FxdC1JYkpyZlEzZFVFa0hnam1SMXV2V3RIX1lOelk?oc=5",
-        "source": "Greece Israel Strategic Watch",
-        "published": "Wed, 30 Dec 2026 10:57:41 GMT",
-        "base_score": 100,
-        "candidate_score": 110,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Israel",
-          "Cyprus",
-          "Kıbrıs",
-          "energy"
-        ],
-        "content_type": "news"
-      },
-      {
         "external_id": "0a315076b81ad1d8dc1fdb32",
         "mode": "geopolitico",
         "title": "Yunanistan’da F-35 krizi: Atina’nın dış politikası çıkmaza girdi - Bölge Gündemi",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT09vUENfUHdUay13WDBTR25sNzdLejczWmNSMThUYktlcVFfWHZCVDRfdWl5ekhDMEZVRXFFb1hzUllSd1NxaU0yWEI0QUN1aEZfY1FXSjlpUW9VbEU5VmpuWF9pdlhFTlBzQ2VVSDVMbEpybTdsS0c1b21WWFZNLXRybGR6bjlOQ20tN3ZEcTVMeUNLT0lKV3BxUllHb3R3MXBnMDFiZGNDbS1N?oc=5",
-        "source": "Turkish Greek Defence Watch",
+        "source": "Turkey Greece Breaking Watch",
         "published": "Wed, 30 Dec 2026 09:52:43 GMT",
         "base_score": 100,
-        "candidate_score": 110,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Yunanistan",
@@ -365,27 +364,6 @@
           "F-35"
         ],
         "content_type": "turkey_greece"
-      },
-      {
-        "external_id": "4c004b30be4bddb50cab7263",
-        "mode": "geopolitico",
-        "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
-        "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
-        "source": "Defense News",
-        "published": "Wed, 30 Dec 2026 12:01:16 +0000",
-        "base_score": 96,
-        "candidate_score": 106,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "S-400",
-          "F-35",
-          "Turkey",
-          "defence",
-          "defense",
-          "air defense",
-          "F-35"
-        ],
-        "content_type": "news"
       },
       {
         "external_id": "2920abebf8d8c60266e25ab9",
@@ -406,29 +384,11 @@
         "content_type": "news"
       },
       {
-        "external_id": "a30fac89c7b61dda503c977f",
-        "mode": "geopolitico",
-        "title": "Yunanistan ve İsrail bakanları GSI ile “3+1” ortaklığını görüştü - ΚΥΠΕ",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOakJUMXpLSmF0dm5FR1ZKZGF6NGh3bUF0NnBwclI3VDhsaEJMc05lbTRwVVhKbnR1UnJtOWtiQ3l6Zmh5Q3pvZjR5Qk9MRWFlZnFvVnROV1pCM2M4X216aExhVkhrVXg0OU50MlVUN0tuRUh5NDdLZm02ZDM5ajZnSG9KUm9OMDBzV0xMSTRYdUd1LXdNaVpQUk9tWW5BNmNQZmI3WFhoRzZkcmt3RlNxaGx2S1QzdmpnZXA1amRxZ1B6bHpZMUUtb3pfamZ3RlRKMW9sMHNZQnlyQnUzM3NVY0FQS0s?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Wed, 30 Dec 2026 07:48:00 GMT",
-        "base_score": 100,
-        "candidate_score": 106,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Yunanistan",
-          "GSI",
-          "3+1",
-          "GSI"
-        ],
-        "content_type": "turkey_greece"
-      },
-      {
         "external_id": "433534d3a8948ec9060878ec",
         "mode": "geopolitico",
         "title": "Rozakis: Meis Adası kıta sahanlığı ve MEB talepleri Türkiye ile müzakere edilmeli - ssbulten.com.tr",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUUyendZLU16bkNuRm40RjY1YjdHWmo0b0VDWmZGQU96X0cwU3ZhWlgtTFlrX1lXNmtIMHBHWG9OTGlkVU5BUWZuTmpSQ19MMzA0MnB4emhvUWMxSXZneWk0SmdmcVJ0UThfdlF4NjNCdEJ1b1NucjBFZWdDMVZqQnpvam1iLW93bzhURVdmY2wyUjMySDlFMVJvSk1YeXBtZ2lOdUxSd3l2RXVrWEc5Yk43MFZGenNZYjJmZTRPVmNndw?oc=5",
-        "source": "Aegean Turkey Watch",
+        "source": "Eastern Mediterranean Turkey Watch",
         "published": "Tue, 29 Dec 2026 21:27:56 GMT",
         "base_score": 100,
         "candidate_score": 103,
@@ -459,6 +419,25 @@
           "Erdogan"
         ],
         "content_type": "news"
+      },
+      {
+        "external_id": "21fcfb38d7360b0170745144",
+        "mode": "geopolitico",
+        "title": "Papastavrou speaks with Israel's new Energy and Infrastructure Minister on the phone: Special reference to the Great Sea Interconnector - Hellasjournal.com",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa3BUSlUwNFVJVlNKaDJseGtWSzVINm42Y0tNR0ZyeUZ4Nm1CRUJHOGNObTBGVmY1ZTZSUkVZTWxZVmp6MERvMUVrNW44YzRpMlRCdjZzSXBJMXl5YTdnT2pINUYzU0k3NXJxU1VuLXdhQzdMdnNiOTF5U3ctRUM2ZWZneFNNcXF2VEk1b2pUb3E2YXUyVHc4TmI1OGs3ZWRvVzR0NVBsVEhqUWJFNm9nMjZjTzltaVhCQm93dnhGX04zeFhobUVkMjFpSzhuYmhFM2pzMFF2Y2t2bU1YcXRDU2xrUHYzOXVweEhWNThjcFBBaFVPRF95X3E5c04?oc=5",
+        "source": "Greece Cyprus Israel Watch",
+        "published": "Tue, 29 Dec 2026 18:01:45 GMT",
+        "base_score": 100,
+        "candidate_score": 103,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Israel",
+          "Great Sea Interconnector",
+          "infrastructure",
+          "energy",
+          "Great Sea Interconnector"
+        ],
+        "content_type": "news"
       }
     ],
     "pontos_voice": [
@@ -467,7 +446,7 @@
         "mode": "pontos_voice",
         "title": "Ποντιακή λαογραφία: Όταν ο Δημήτριος Κ. Παπαδόπουλος (Σταυριώτης) έγραφε για τους «καλλικάντζαρους εν Πόντω» - pontosnews.gr",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdFNJaW1YeWlXWm9mdmtpd2xNbUtsNzZqZWpfZzJDZDVPRkJ2RmlvUFhNNnBPamI4eElOUEg0cllnQm5sV3FUMFU5eVZkbkZMcmFSbUp1TEwycnUwZFgxQVRTZ1NpWHFnQnZ6b0pWUkZHOXQ0NVFPMzI1VGZGSE5FOTRrRkExeEgyYmRJYmZMZHN3aldRakZPdUMwRm4yN25veTRDOG5yX01zSTFYZkt6aHg5TQ?oc=5",
-        "source": "Greek Press Pontic Watch",
+        "source": "Pontos News Watch",
         "published": "Wed, 30 Dec 2026 08:26:45 GMT",
         "base_score": 100,
         "candidate_score": 106,
@@ -500,6 +479,23 @@
         "content_type": "news"
       },
       {
+        "external_id": "c8bc41539cd6bdbcfb0f17b6",
+        "mode": "pontos_voice",
+        "title": "Στο «Χριστουγεννιάτικο Χωριό του Κόσμου» βρέθηκε η Ένωση Ποντίων Πιερίας",
+        "url": "http://epontos.blogspot.com/2026/12/blog-post_325.html",
+        "source": "e-Pontos",
+        "published": "Wed, 30 Dec 2026 09:13:27 +0000",
+        "base_score": 94,
+        "candidate_score": 100,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Ποντίων",
+          "Ένωση Ποντίων",
+          "λύρα"
+        ],
+        "content_type": "news"
+      },
+      {
         "external_id": "c90216407147aa15df42d344",
         "mode": "pontos_voice",
         "title": "Οι Μωμόγεροι της Καλλιφύτου ξεσήκωσαν την Καβάλα Ο Πολιτιστικός Μορφωτικός Σύλλογος παρουσίασε το ποντιακό δρώμενο στους δρόμους της πόλης, προσκεκλημένος του Ομίλου Ποντίων Χορευτών Καβάλας - Πρωινός Τύπος",
@@ -507,7 +503,7 @@
         "source": "Πρωινός Τύπος Δράμας Pontic Watch",
         "published": "Tue, 29 Dec 2026 14:03:13 GMT",
         "base_score": 100,
-        "candidate_score": 103,
+        "candidate_score": 100,
         "priority": "URGENT",
         "matched_keywords": [
           "Ποντίων",
@@ -524,7 +520,7 @@
         "source": "Greek Press Pontic Culture Watch",
         "published": "Tue, 29 Dec 2026 12:25:04 GMT",
         "base_score": 100,
-        "candidate_score": 103,
+        "candidate_score": 100,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
@@ -533,23 +529,6 @@
           "ποντιακή",
           "ποντιακή μουσική",
           "χορός"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "c8bc41539cd6bdbcfb0f17b6",
-        "mode": "pontos_voice",
-        "title": "Στο «Χριστουγεννιάτικο Χωριό του Κόσμου» βρέθηκε η Ένωση Ποντίων Πιερίας",
-        "url": "http://epontos.blogspot.com/2026/12/blog-post_325.html",
-        "source": "e-Pontos",
-        "published": "Wed, 30 Dec 2026 09:13:27 +0000",
-        "base_score": 94,
-        "candidate_score": 100,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Ποντίων",
-          "Ένωση Ποντίων",
-          "λύρα"
         ],
         "content_type": "news"
       },
@@ -605,7 +584,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Tue, 29 Dec 2026 14:20:51 GMT",
       "base_score": 94,
-      "candidate_score": 123,
+      "candidate_score": 120,
       "priority": "URGENT",
       "matched_keywords": [
         "Panathinaikos",
@@ -620,14 +599,76 @@
       "needs_second_source": false
     },
     {
-      "external_id": "a2d998eba763d26e0e2b3983",
+      "external_id": "a325d854aae01ec833dbd7a2",
       "mode": "sportdog",
-      "title": "Matheus Transfer from Crvena Zvezda to PAOK - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uejNFNTJNazVjY1BmeU51dU5Nd25ZSnZhTVREVnNZYV8yUmRhTy1KRkJocHVjRFVNTEZmZzhHUW5kMEJ1TTlKQkNWT0hpNm5VenUzUGZ3a0VfcUx2TVR4bmVYejdBUl9uZUR0MF85bnN1ZUhCV0VOTXRwRWFsaUE?oc=5",
+      "title": "Konstantinos Balomenos: PAOK Contract Extension - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMklqR050VHJKdHFKZUF1ZF94U0RBSmhVa0JndmUwTVZwaWsyc3JzYWQ1dWEzLTBCTGUwNzhzTjBYdWJZYWtkaklodEJDeFlxU2k2elNrTHU2djcwdG9MYkhWaktkLXRVM1NmTm42T1Vjd2hmWm1HTzZmTkNhRHlDbw?oc=5",
       "source": "TransferFeed Greek Super League",
-      "published": "Wed, 30 Dec 2026 08:52:12 GMT",
+      "published": "Wed, 30 Dec 2026 20:04:04 GMT",
+      "base_score": 69,
+      "candidate_score": 104,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "PAOK",
+        "transfer",
+        "contract"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "PAOK",
+      "readiness": "READY",
+      "needs_second_source": false
+    },
+    {
+      "external_id": "ee1c7e8a4b5659e95ec79685",
+      "mode": "sportdog",
+      "title": "Dimitrios Tsopouroglou: PAOK Contract Extension - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFlEUVBxdkh0bVJDRnhOSnZqU19mTi1MSkIxNlJac0tWRDNfN09jMGRpT0E2bWkzbkFjVEFtQkdVV1A1a3pOeWtzT2RQYjVNNnNFdEVQWmIzNkYwck12N0pnbUZ3b1k1VmMtRTRNSG40amlvRlBuSDNOOUpGWEJkQg?oc=5",
+      "source": "TransferFeed Greek Super League",
+      "published": "Wed, 30 Dec 2026 20:04:04 GMT",
+      "base_score": 69,
+      "candidate_score": 104,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "PAOK",
+        "transfer",
+        "contract"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "PAOK",
+      "readiness": "READY",
+      "needs_second_source": false
+    },
+    {
+      "external_id": "ce4fdfe78a6fbd2045350182",
+      "mode": "sportdog",
+      "title": "Morten Frendrup Transfer from Genoa to Panathinaikos - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWJRazdYTEVsOEJoOW1ST1MxRHBpNWxraXJLbmdWWTY2YzFMV21VblJ4UGdmUXlzQ3NvYWZXTXhIaWZuZ0FTVmZTb25HczVBaC15bXd5SWQzU3NEMmx2Wmlyc1lCWEhsdzFrbU5vMUYwai1nRnE0VjRXTS1KZ1paMDNlb2pNd1ZVVHdj?oc=5",
+      "source": "TransferFeed Greek Super League",
+      "published": "Wed, 30 Dec 2026 18:11:28 GMT",
       "base_score": 58,
-      "candidate_score": 84,
+      "candidate_score": 88,
+      "priority": "High",
+      "matched_keywords": [
+        "Panathinaikos",
+        "transfer"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "Panathinaikos",
+      "readiness": "READY",
+      "needs_second_source": false
+    },
+    {
+      "external_id": "995ec675a05def8415c2a33e",
+      "mode": "sportdog",
+      "title": "Taison Transfer from PAOK to Chapecoense - TransferFeed",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1odzh1M3cybUc4Q043SWRMQ3lWV2EtUERVMERwcHRqRDV0TUt6V2NacWFnWGNUM3QzdmJzaXFibURjU09VakhidkdUTDBYTUZ6MjNXQ0VqS3FYT3IyelVvbEFkQlpzY045TGJpMmRHTWFqR25YSlN0Q1FoNA?oc=5",
+      "source": "TransferFeed Greek Super League",
+      "published": "Wed, 30 Dec 2026 17:53:15 GMT",
+      "base_score": 58,
+      "candidate_score": 88,
       "priority": "High",
       "matched_keywords": [
         "PAOK",
@@ -636,8 +677,8 @@
       "content_type": "news",
       "editorial_type": "Transfer Report",
       "team": "PAOK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
+      "readiness": "READY",
+      "needs_second_source": false
     },
     {
       "external_id": "2d1ebac749e5e48ea66cd4c9",
@@ -647,7 +688,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Wed, 30 Dec 2026 01:52:37 GMT",
       "base_score": 62,
-      "candidate_score": 84,
+      "candidate_score": 81,
       "priority": "High",
       "matched_keywords": [
         "Olympiacos",
@@ -660,82 +701,22 @@
       "needs_second_source": true
     },
     {
-      "external_id": "db92fa358e267c751b96b937",
+      "external_id": "450f94de32d25f282e45cda1",
       "mode": "sportdog",
-      "title": "Freddy Mbemba Transfer from Sporting Charleroi to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVBlcWNFOFhaamx4R19hOVFoWGVnd3NmZEozeW1DN21hOFd4R0NLbG5LNXVQd21aSFZwZlYxMzRqUE5nYkNqdmtCNDA2NzROVzJnMUQ5UUtjbHpZRWdIUGl4MWZSemhkSEJ4ZGlnVmk2OHBzdzBwcWg3bmpudFlrdmpwcnNyendISExpeUNfeFFSNHo2dGpLNGNR?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Tue, 29 Dec 2026 13:40:42 GMT",
-      "base_score": 58,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "23cd42c5ec7214f5048630d2",
-      "mode": "sportdog",
-      "title": "Wendel Transfer from Zenit to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vcFdzU0JXSllhbUgwczhfYjlicEVFeE0zTU1FakZQb3otdnhpRy1VVE43V1lHekdQUzVtSGpFNkRrblNYWDdpZ1BTd2F5U1l1T0NWTG9NRF81RG9lenNGS2x1ckZpTmhkVTZXZDJ0OERqbTBSRGhnT21CeU04YVE?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Tue, 29 Dec 2026 13:24:03 GMT",
-      "base_score": 58,
-      "candidate_score": 81,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "0361fa355bd0e81a486c40fb",
-      "mode": "sportdog",
-      "title": "Caleb Okoli Transfer from Leicester City to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2FVVEJhRmZSRFBYa0EtUV9QbTdYZTJnQWZNN3hZWm9NU2syZkVmWk9HaUxnYkJNMUd1MmtZalVpMEs1dDFhSmdKd0xXT0lXb21uaUN5WVh0eVFwUUxGbndNb0J0X3M3Mjltb21QRGV3YW1CbUxMX3dIZFNaMlR2bVJlMHBMb3hDYkVKcXBOcTlaZw?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Tue, 29 Dec 2026 11:34:04 GMT",
-      "base_score": 58,
-      "candidate_score": 78,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "f3f37a9cbf10a982fc4f11ec",
-      "mode": "sportdog",
-      "title": "Tyler Dorsey Close to PAOK Deal - piratasdelbasket",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWlFVN0VvTjhPNF9mbnFTZHVmamFYdHlWZ2w5YWZ3ZlJhcnk2dndXUVpqU0NsZlYyN3J4eS12Mi1ZRDN5TEtMT3piMXl5dWN5OFRNdWoyVVdwUlBYVVNUSW5ROW9fVVU5ZnlWWkotbE5rVnR6?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Tue, 29 Dec 2026 15:56:25 GMT",
+      "title": "Olympiacos will pay 5 million euros for the transfer of Nair Tiknizyan - Radar Armenia",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wbGJPa3ZnaGdNTkZ1eEFNb3FNOTZyTDlfNHI0TjQzQ1NIWE1LNkwyQ0tZWThiM2o4bGI5RkpjSVR6dmJMVTAtcjlXOEx6Q3NtQnQwbQ?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Tue, 29 Dec 2026 19:39:05 GMT",
       "base_score": 56,
-      "candidate_score": 77,
+      "candidate_score": 79,
       "priority": "High",
       "matched_keywords": [
-        "PAOK",
-        "deal"
+        "Olympiacos",
+        "transfer"
       ],
       "content_type": "news",
       "editorial_type": "Transfer Report",
-      "team": "PAOK",
+      "team": "Olympiacos",
       "readiness": "VERIFY",
       "needs_second_source": true
     },
@@ -747,7 +728,7 @@
       "source": "Olympiacos Rumour Watch",
       "published": "Tue, 29 Dec 2026 23:50:20 GMT",
       "base_score": 62,
-      "candidate_score": 76,
+      "candidate_score": 73,
       "priority": "High",
       "matched_keywords": [
         "Olympiacos",
@@ -757,66 +738,6 @@
       "editorial_type": "Transfer Report",
       "team": "Olympiacos",
       "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "978ba2559efc76551d4b14d4",
-      "mode": "sportdog",
-      "title": "Freddy Mbemba linked with Panathinaikos move from Charleroi - AfricaSoccer.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFc4clV0cHNJek5Wa1VrYjYtYldNeDFCc09MMTd1aDlkNkl2dV9VZkxpZnBxNFIyYm43elpjclNkQURaQnNrT2xPNkxfczZ3NE13Y0wwUmhxS0U2bzVXWVpzZThHb2JQZV9BOHZjcjJLeEN4WWlwekhDNXp0QWZ3a1lKUjhBSHZRdjh0cFVB?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Tue, 29 Dec 2026 11:21:33 GMT",
-      "base_score": 62,
-      "candidate_score": 70,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "linked with"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "6ce8699b33eaa223bbcdae7f",
-      "mode": "sportdog",
-      "title": "How to get Olympiacos vs Hoffenheim tickets: Europa League prices, fixture information, last-minute sales & more - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdV9qU0tJNVdnWGt1UE9rSUF6ejhGSExiVDYzLWpsUllwUHpkU09rTVlMLVVxeDUxengwZkNieXhnV25QNzJialFoSXRINWttWGVOOVp3QUhQeUt1YzhJS01aQV9xYVl2d1hoSm9OSFF1MjZ2Q2M4SWRCcXBZVFFiX3YyQllqbjRKcUtwSGdDY3VXSW1TMUpPVHFXVU9rbWRI?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Wed, 30 Dec 2026 02:48:11 GMT",
-      "base_score": 50,
-      "candidate_score": 64,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos",
-        "Europa League"
-      ],
-      "content_type": "news",
-      "editorial_type": "Match / Analysis",
-      "team": "Olympiacos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "29f15133f3b8f28c0db7ceca",
-      "mode": "sportdog",
-      "title": "Koulierakis rejects Panathinaikos: the defender refuses to leave Italy - We are Roma - Siamo la Roma",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWV0REZrMTUxcW54ZGoyOFd4ZkRrZk5VNEV4ekRfYmpUVUl4RXVRM1hBUHIzU0dnb1hoYkpZc1RqNko2TE5Cd29xM3N6LWJ3RkhYSXA4MHJrQUUzNWd5Ykxxb3VzOUhXblNTVm95WmFjU3AzSnhBdWV1R0JzVGdURVJlX1Exb1A1RDEtNG9tV2VUbUJTTTlpeTlUNWE2NW1FZEJyRE56am1YdXJoTFp4c2VxdVZTRDNack9PVg?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Tue, 29 Dec 2026 09:34:00 GMT",
-      "base_score": 39,
-      "candidate_score": 47,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos",
-        "defender"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "WATCH",
       "needs_second_source": true
     },
     {
@@ -828,6 +749,44 @@
       "published": "Wed, 30 Dec 2026 09:36:42 GMT",
       "base_score": 31,
       "candidate_score": 45,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Panathinaikos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Panathinaikos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "e08d6749a2f937808cf2f937",
+      "mode": "sportdog",
+      "title": "Željko Obradović dismisses Panathinaikos crisis rumours - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTVsbU83NVJFV1JvZVhFR1dNZE5QTjROeVltcTl1WlpsSEl2Zml1N01aUkdpRDNLaEtpcGs4OUt5UTI5TTdZLWZVemtqYWlRbUMzZ0otck1KWk9EczhMdFB5a2VPRW9sSXA5eEtMWldxWEJnb2UyTzBTTUZJSWd1RktaNG5WSms2TmZiV1cwNDNLRWNia0oxRDlCVVpBLVJKbWo4dWpNN1JQYml4Zy1pV0dpOXBUVmw0?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Wed, 30 Dec 2026 03:20:53 GMT",
+      "base_score": 31,
+      "candidate_score": 42,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Panathinaikos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Panathinaikos",
+      "readiness": "WATCH",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "7316a8f296609f1a6ff3449c",
+      "mode": "sportdog",
+      "title": "Fenerbahce 76-72 Panathinaikos: Clyburn Holds Off Late Rally - TechnoSports Media Group",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc203WW5fdG9fR1pFV2xQRk1vcDI2UnJsMHNVWWhxTWlPNlpHVWJhNndXemJtdm9BVEtyaHVPRHNCekFaN0I3em1GWlBYdHFDaDB3X1BSdVVzMm43YnZLajd3Z3NZcVFzeW4yRGRPYV9HdmpRMDNhWkNkb2VQS1UzM1pHZ3lwYnBveVdESTRvSTI?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Wed, 30 Dec 2026 02:34:45 GMT",
+      "base_score": 31,
+      "candidate_score": 42,
       "priority": "Normal",
       "matched_keywords": [
         "Panathinaikos"
@@ -865,7 +824,7 @@
       "source": "PAOK Rumour Watch",
       "published": "Tue, 29 Dec 2026 15:21:00 GMT",
       "base_score": 31,
-      "candidate_score": 42,
+      "candidate_score": 39,
       "priority": "Normal",
       "matched_keywords": [
         "PAOK"
@@ -877,14 +836,51 @@
       "needs_second_source": true
     },
     {
-      "external_id": "d2c6e03cea778797612857a2",
+      "external_id": "6135d8d971035deb61527163",
+      "mode": "geopolitico",
+      "title": "Trump’tan Doğu Akdeniz yasasına imza: Güney Kıbrıs’a stratejik rol - Kıbrıs Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcWgyTVY3SjM5WTA5V0hhcmhFYk0xTXhSNTZCcTgyaFBhNTIzSGRlTzVuOTNrWkdtUmVzenpsbGt1WjU2Y096cHJqYmpvcFJsQktidE40bFBoN2gxVFdZZWdEM0gzT3RpcWdNblczWWtSMjBucnNfQlBHN3RiVm1nbkF1QVJzcm1NVFFFbG1yU3d1eWhPZWc?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Wed, 30 Dec 2026 21:37:27 GMT",
+      "base_score": 100,
+      "candidate_score": 115,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Doğu Akdeniz",
+        "Kıbrıs",
+        "Güney Kıbrıs"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "bc84213a43df56d483a7b436",
+      "mode": "geopolitico",
+      "title": "Trump, Doğu Akdeniz yasasını imzaladı: Güney Kıbrıs’ın enerji ve savunmadaki rolü güçleniyor - Kıbrıs Postası",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdjZNNmVmNGFKVENuazVIb1lWazZOWWNFWUhSSm5oM0dlcVdJYlRlUFU5clN6WFhyYlUtcFR3ZzlvSWpKY2pLSzlNeHZzSXRSemotbS00amNoX0liRWVjUncwbWtlQXAzblJTRUQyUXd1LUFaSVluR2J3N0REVkNvMm1qdWZEM3FIbGxnVFhXVzVIQnBTU2UtWHUydkNpcVgzTW54Mzhzbk5WQVdfVFI0eHY4cFpDMFg2U2Z0ZTZWY2xoRTVIOVYwdEJxWlRwbXlJSmV3?oc=5",
+      "source": "Turkey Greece Breaking Watch",
+      "published": "Wed, 30 Dec 2026 18:50:00 GMT",
+      "base_score": 100,
+      "candidate_score": 110,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Doğu Akdeniz",
+        "Kıbrıs",
+        "Güney Kıbrıs",
+        "ada",
+        "savunma",
+        "enerji"
+      ],
+      "content_type": "turkey_greece"
+    },
+    {
+      "external_id": "e97f6c526bc109e216ca334c",
       "mode": "geopolitico",
       "title": "China Cuts CPEC Funding to Pakistan as Worsening Terrorism and Balochistan Unrest Stall Key Projects - Defence.in",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbzJJb05QeVFqX3Y1dXNGNGpSMG5PT3ZnSWZoSi1sVnVUYkZyZW9fR0NmbU1QWXh5X2JXQWRfWUVhOWs1WFFheFhURl90OUE0N2tPTXRwZkY5TnhPekpCb1ZrXy01cHhpVm9MV0lDTU9jbTRkcEpPVVJXTUpvNklVWFBZMFZ5UWh5MERuYndwR3ZKek9zMkJTN0ZoSXB6SUlHTmxmZW52RXYyaEtLbmFwbWtBUWtFTzJ2dEUyOVhkVFlkR2lQdDEwZHQ1NzJYWC1FejRCeTlsYV9nM1BZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjNuR0JKNmNvS0J4bG1Mb2xoSU9sZmJBVUcxOUdlRktUdlo2ZHFXWDU1RTJXM19xdEh6am1Ybzd3c2VJY0VOYnR1Z3pTX1o4Z3Q5WlQtZG1tQXotdUJKaDAtbEt5NjZLQV9kOGtYaXN0Y0dabHcyeGMtcGN5a0xYcFprTlhCSWNOVTJBQWZ3UklHbklRQzN3czU2aHllQzVGeVU0dTNsclVmSHk5VVByQVhHMHA1cTlZc0RHV3ZVZXZIZEJWeVE2VkZZaVE3SEU?oc=5",
       "source": "Pakistan Security Watch",
       "published": "Wed, 30 Dec 2026 16:25:58 GMT",
       "base_score": 99,
-      "candidate_score": 114,
+      "candidate_score": 109,
       "priority": "URGENT",
       "matched_keywords": [
         "Pakistan",
@@ -896,32 +892,14 @@
       "content_type": "news"
     },
     {
-      "external_id": "03b22b5391a32c587a3e976a",
-      "mode": "geopolitico",
-      "title": "Israel's new energy minister's first phone call is to Athens: Cyprus and the US are also on the table. - Bugün Kıbrıs",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamF0bDhqRTgwUnRHWlB6Y1RqdzgzbFRnWEU5OHJycVlxNjhTc3E4YkRqQU00aXhrU1lZSXQzUkZDQ1pKTTlnQndweW1GQ09ZN1k1NVBTOEFTdmVoUy10N0c2aTRkN21RUTV4Q0tlYmNwVF9KdWxJZnQ4SjVCVlNRWkhuUTFhQ1FHVkFhN3FxdC1JYkpyZlEzZFVFa0hnam1SMXV2V3RIX1lOelk?oc=5",
-      "source": "Greece Israel Strategic Watch",
-      "published": "Wed, 30 Dec 2026 10:57:41 GMT",
-      "base_score": 100,
-      "candidate_score": 110,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Israel",
-        "Cyprus",
-        "Kıbrıs",
-        "energy"
-      ],
-      "content_type": "news"
-    },
-    {
       "external_id": "0a315076b81ad1d8dc1fdb32",
       "mode": "geopolitico",
       "title": "Yunanistan’da F-35 krizi: Atina’nın dış politikası çıkmaza girdi - Bölge Gündemi",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT09vUENfUHdUay13WDBTR25sNzdLejczWmNSMThUYktlcVFfWHZCVDRfdWl5ekhDMEZVRXFFb1hzUllSd1NxaU0yWEI0QUN1aEZfY1FXSjlpUW9VbEU5VmpuWF9pdlhFTlBzQ2VVSDVMbEpybTdsS0c1b21WWFZNLXRybGR6bjlOQ20tN3ZEcTVMeUNLT0lKV3BxUllHb3R3MXBnMDFiZGNDbS1N?oc=5",
-      "source": "Turkish Greek Defence Watch",
+      "source": "Turkey Greece Breaking Watch",
       "published": "Wed, 30 Dec 2026 09:52:43 GMT",
       "base_score": 100,
-      "candidate_score": 110,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Yunanistan",
@@ -931,27 +909,6 @@
         "F-35"
       ],
       "content_type": "turkey_greece"
-    },
-    {
-      "external_id": "4c004b30be4bddb50cab7263",
-      "mode": "geopolitico",
-      "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
-      "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
-      "source": "Defense News",
-      "published": "Wed, 30 Dec 2026 12:01:16 +0000",
-      "base_score": 96,
-      "candidate_score": 106,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "S-400",
-        "F-35",
-        "Turkey",
-        "defence",
-        "defense",
-        "air defense",
-        "F-35"
-      ],
-      "content_type": "news"
     },
     {
       "external_id": "2920abebf8d8c60266e25ab9",
@@ -972,29 +929,11 @@
       "content_type": "news"
     },
     {
-      "external_id": "a30fac89c7b61dda503c977f",
-      "mode": "geopolitico",
-      "title": "Yunanistan ve İsrail bakanları GSI ile “3+1” ortaklığını görüştü - ΚΥΠΕ",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOakJUMXpLSmF0dm5FR1ZKZGF6NGh3bUF0NnBwclI3VDhsaEJMc05lbTRwVVhKbnR1UnJtOWtiQ3l6Zmh5Q3pvZjR5Qk9MRWFlZnFvVnROV1pCM2M4X216aExhVkhrVXg0OU50MlVUN0tuRUh5NDdLZm02ZDM5ajZnSG9KUm9OMDBzV0xMSTRYdUd1LXdNaVpQUk9tWW5BNmNQZmI3WFhoRzZkcmt3RlNxaGx2S1QzdmpnZXA1amRxZ1B6bHpZMUUtb3pfamZ3RlRKMW9sMHNZQnlyQnUzM3NVY0FQS0s?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Wed, 30 Dec 2026 07:48:00 GMT",
-      "base_score": 100,
-      "candidate_score": 106,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Yunanistan",
-        "GSI",
-        "3+1",
-        "GSI"
-      ],
-      "content_type": "turkey_greece"
-    },
-    {
       "external_id": "433534d3a8948ec9060878ec",
       "mode": "geopolitico",
       "title": "Rozakis: Meis Adası kıta sahanlığı ve MEB talepleri Türkiye ile müzakere edilmeli - ssbulten.com.tr",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUUyendZLU16bkNuRm40RjY1YjdHWmo0b0VDWmZGQU96X0cwU3ZhWlgtTFlrX1lXNmtIMHBHWG9OTGlkVU5BUWZuTmpSQ19MMzA0MnB4emhvUWMxSXZneWk0SmdmcVJ0UThfdlF4NjNCdEJ1b1NucjBFZWdDMVZqQnpvam1iLW93bzhURVdmY2wyUjMySDlFMVJvSk1YeXBtZ2lOdUxSd3l2RXVrWEc5Yk43MFZGenNZYjJmZTRPVmNndw?oc=5",
-      "source": "Aegean Turkey Watch",
+      "source": "Eastern Mediterranean Turkey Watch",
       "published": "Tue, 29 Dec 2026 21:27:56 GMT",
       "base_score": 100,
       "candidate_score": 103,
@@ -1027,11 +966,30 @@
       "content_type": "news"
     },
     {
+      "external_id": "21fcfb38d7360b0170745144",
+      "mode": "geopolitico",
+      "title": "Papastavrou speaks with Israel's new Energy and Infrastructure Minister on the phone: Special reference to the Great Sea Interconnector - Hellasjournal.com",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa3BUSlUwNFVJVlNKaDJseGtWSzVINm42Y0tNR0ZyeUZ4Nm1CRUJHOGNObTBGVmY1ZTZSUkVZTWxZVmp6MERvMUVrNW44YzRpMlRCdjZzSXBJMXl5YTdnT2pINUYzU0k3NXJxU1VuLXdhQzdMdnNiOTF5U3ctRUM2ZWZneFNNcXF2VEk1b2pUb3E2YXUyVHc4TmI1OGs3ZWRvVzR0NVBsVEhqUWJFNm9nMjZjTzltaVhCQm93dnhGX04zeFhobUVkMjFpSzhuYmhFM2pzMFF2Y2t2bU1YcXRDU2xrUHYzOXVweEhWNThjcFBBaFVPRF95X3E5c04?oc=5",
+      "source": "Greece Cyprus Israel Watch",
+      "published": "Tue, 29 Dec 2026 18:01:45 GMT",
+      "base_score": 100,
+      "candidate_score": 103,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Israel",
+        "Great Sea Interconnector",
+        "infrastructure",
+        "energy",
+        "Great Sea Interconnector"
+      ],
+      "content_type": "news"
+    },
+    {
       "external_id": "5d6d59b855dbf44a43d6dd42",
       "mode": "pontos_voice",
       "title": "Ποντιακή λαογραφία: Όταν ο Δημήτριος Κ. Παπαδόπουλος (Σταυριώτης) έγραφε για τους «καλλικάντζαρους εν Πόντω» - pontosnews.gr",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdFNJaW1YeWlXWm9mdmtpd2xNbUtsNzZqZWpfZzJDZDVPRkJ2RmlvUFhNNnBPamI4eElOUEg0cllnQm5sV3FUMFU5eVZkbkZMcmFSbUp1TEwycnUwZFgxQVRTZ1NpWHFnQnZ6b0pWUkZHOXQ0NVFPMzI1VGZGSE5FOTRrRkExeEgyYmRJYmZMZHN3aldRakZPdUMwRm4yN25veTRDOG5yX01zSTFYZkt6aHg5TQ?oc=5",
-      "source": "Greek Press Pontic Watch",
+      "source": "Pontos News Watch",
       "published": "Wed, 30 Dec 2026 08:26:45 GMT",
       "base_score": 100,
       "candidate_score": 106,
@@ -1064,6 +1022,23 @@
       "content_type": "news"
     },
     {
+      "external_id": "c8bc41539cd6bdbcfb0f17b6",
+      "mode": "pontos_voice",
+      "title": "Στο «Χριστουγεννιάτικο Χωριό του Κόσμου» βρέθηκε η Ένωση Ποντίων Πιερίας",
+      "url": "http://epontos.blogspot.com/2026/12/blog-post_325.html",
+      "source": "e-Pontos",
+      "published": "Wed, 30 Dec 2026 09:13:27 +0000",
+      "base_score": 94,
+      "candidate_score": 100,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Ποντίων",
+        "Ένωση Ποντίων",
+        "λύρα"
+      ],
+      "content_type": "news"
+    },
+    {
       "external_id": "c90216407147aa15df42d344",
       "mode": "pontos_voice",
       "title": "Οι Μωμόγεροι της Καλλιφύτου ξεσήκωσαν την Καβάλα Ο Πολιτιστικός Μορφωτικός Σύλλογος παρουσίασε το ποντιακό δρώμενο στους δρόμους της πόλης, προσκεκλημένος του Ομίλου Ποντίων Χορευτών Καβάλας - Πρωινός Τύπος",
@@ -1071,7 +1046,7 @@
       "source": "Πρωινός Τύπος Δράμας Pontic Watch",
       "published": "Tue, 29 Dec 2026 14:03:13 GMT",
       "base_score": 100,
-      "candidate_score": 103,
+      "candidate_score": 100,
       "priority": "URGENT",
       "matched_keywords": [
         "Ποντίων",
@@ -1088,7 +1063,7 @@
       "source": "Greek Press Pontic Culture Watch",
       "published": "Tue, 29 Dec 2026 12:25:04 GMT",
       "base_score": 100,
-      "candidate_score": 103,
+      "candidate_score": 100,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
@@ -1097,23 +1072,6 @@
         "ποντιακή",
         "ποντιακή μουσική",
         "χορός"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "c8bc41539cd6bdbcfb0f17b6",
-      "mode": "pontos_voice",
-      "title": "Στο «Χριστουγεννιάτικο Χωριό του Κόσμου» βρέθηκε η Ένωση Ποντίων Πιερίας",
-      "url": "http://epontos.blogspot.com/2026/12/blog-post_325.html",
-      "source": "e-Pontos",
-      "published": "Wed, 30 Dec 2026 09:13:27 +0000",
-      "base_score": 94,
-      "candidate_score": 100,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Ποντίων",
-        "Ένωση Ποντίων",
-        "λύρα"
       ],
       "content_type": "news"
     },
