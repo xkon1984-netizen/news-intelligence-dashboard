@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:12:47.810715+00:00",
+  "generated_at": "2026-12-30T02:51:28.563209+00:00",
   "counts": {
     "sportdog": 15,
     "geopolitico": 8,
@@ -8,6 +8,28 @@
   "modes": {
     "sportdog": [
       {
+        "external_id": "eae532aacc24de9bcc812d6e",
+        "mode": "sportdog",
+        "title": "CONFIRMED: Daniel Podence signs for Olympiacos Piraeus - www.footballtransfers.com",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0hrMklGT1FrOU5kbDNCVjFqWENvOEItdk01b3RXSmxLMjVMb1lvS1I3QXA5V2lpWkc4NzdFeU16VjhvRmNTREhIRzZGQ09PbU9sbDFDRkpucTBHUzlDeDJUNVhnelZwdHNUUm1uTFk2RnRfQmR1bU41S1dwMk9NV2I5bzRPdTl0MmIweGFPUWdXVjBYc3RQRzA0VVRPOVJkYnVRMGctYi0?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Tue, 29 Dec 2026 20:02:53 GMT",
+        "base_score": 91,
+        "candidate_score": 130,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Olympiacos",
+          "transfer",
+          "transfers",
+          "football"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "Olympiacos",
+        "readiness": "READY",
+        "needs_second_source": false
+      },
+      {
         "external_id": "74b9548fade703a0de516103",
         "mode": "sportdog",
         "title": "Omer Yurtseven returns to Greece: Former Panathinaikos big agrees to multi-year deal with PAOK - basketballsphere.com",
@@ -15,7 +37,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Tue, 29 Dec 2026 14:20:51 GMT",
         "base_score": 94,
-        "candidate_score": 130,
+        "candidate_score": 126,
         "priority": "URGENT",
         "matched_keywords": [
           "Panathinaikos",
@@ -30,6 +52,26 @@
         "needs_second_source": false
       },
       {
+        "external_id": "2d1ebac749e5e48ea66cd4c9",
+        "mode": "sportdog",
+        "title": "Olympiacos Face Panathinaikos Competition for Newell’s Captain Luca Regiardo - roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXRxeXZTbG5ROEVsN2JuUlhQNGlyYzJ4emtFbVg2M1JQclhFeFQ3aElWTXNTcENGem16bVZqY0staWRkTDNPX2F1M3hLbURFREdhYUlRN0JFWHhlS3BwcWFYWk5oLWZ5M242LUdOeEtkWU43bUNUeHc2TU41RElrOExiRXdwaU9LZ0FTam8zUEhSWTl1UWdCSlpnVG1JdzBVSmdzV05VVy1oN05LdmM3NEpkbDVPYU93LXBmb2E5TjdXY3B3U0NlQXpqaVBlVXBpWXpkVg?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Wed, 30 Dec 2026 01:52:37 GMT",
+        "base_score": 62,
+        "candidate_score": 93,
+        "priority": "High",
+        "matched_keywords": [
+          "Olympiacos",
+          "Panathinaikos"
+        ],
+        "content_type": "news",
+        "editorial_type": "Team News",
+        "team": "Olympiacos",
+        "readiness": "READY",
+        "needs_second_source": false
+      },
+      {
         "external_id": "ac5c113c9d2523798d6c4968",
         "mode": "sportdog",
         "title": "Luca Regiardo Transfer from Newell's Old Boys to Panathinaikos - TransferFeed",
@@ -37,7 +79,7 @@
         "source": "TransferFeed Greek Super League",
         "published": "Tue, 29 Dec 2026 18:28:07 GMT",
         "base_score": 58,
-        "candidate_score": 88,
+        "candidate_score": 84,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
@@ -46,30 +88,8 @@
         "content_type": "news",
         "editorial_type": "Transfer Report",
         "team": "Panathinaikos",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "060f9558a641017055e14ec2",
-        "mode": "sportdog",
-        "title": "Panathinaikos interested in Roma defender Konstantinos Koulierakis, approach his agent - 懂球帝",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DNWdWM05YbzRSV0lTNkdoZEw3VkJwTkZvX0NIWmxiUlRiV0dTZ1lRbVlKNzFlNmp5MHZHSE1fdHh4Y00tcnh3ZGpwTlVyamp3NHJ6WGtaZw?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Mon, 28 Dec 2026 10:29:00 GMT",
-        "base_score": 80,
-        "candidate_score": 88,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "interested in",
-          "defender",
-          "agent"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "READY",
-        "needs_second_source": false
+        "readiness": "VERIFY",
+        "needs_second_source": true
       },
       {
         "external_id": "23cd42c5ec7214f5048630d2",
@@ -132,6 +152,46 @@
         "needs_second_source": true
       },
       {
+        "external_id": "24b321c535f65b35c5bc25bd",
+        "mode": "sportdog",
+        "title": "Edson Alvarez Linked With Potential Armando Gonzalez Reunion at Olympiacos - roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX3JmRmxIYUZZRXZ1Uks4OElGa3UyR0l2bzF4ZjB6aHhvMnhDNnJkRkFSZ1RDcHFSMWdNcEJHVDdsemlOZXNHd25jZHhzSVJWUjR5QmhuUUJYYXJ6SGM3N1VsZjU1a2NjLTl3TUZVQV9ESDR4M0tVOWtZbFk4S2RlcUZaNEhlU3lHNHlEdWxmQlVVR0JIX3ZfNThFYVNwSWIxaHZkR2pZR05TcDBiZFNpYzBXclFkOFRmRFNfUzJzcnVLeE1ERk1nMXBEcmxFeTVHS1E?oc=5",
+        "source": "Olympiacos Rumour Watch",
+        "published": "Tue, 29 Dec 2026 23:50:20 GMT",
+        "base_score": 62,
+        "candidate_score": 80,
+        "priority": "High",
+        "matched_keywords": [
+          "Olympiacos",
+          "linked with"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "Olympiacos",
+        "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
+        "external_id": "f3f37a9cbf10a982fc4f11ec",
+        "mode": "sportdog",
+        "title": "Tyler Dorsey Close to PAOK Deal - piratasdelbasket",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWlFVN0VvTjhPNF9mbnFTZHVmamFYdHlWZ2w5YWZ3ZlJhcnk2dndXUVpqU0NsZlYyN3J4eS12Mi1ZRDN5TEtMT3piMXl5dWN5OFRNdWoyVVdwUlBYVVNUSW5ROW9fVVU5ZnlWWkotbE5rVnR6?oc=5",
+        "source": "PAOK Rumour Watch",
+        "published": "Tue, 29 Dec 2026 15:56:25 GMT",
+        "base_score": 56,
+        "candidate_score": 80,
+        "priority": "High",
+        "matched_keywords": [
+          "PAOK",
+          "deal"
+        ],
+        "content_type": "news",
+        "editorial_type": "Transfer Report",
+        "team": "PAOK",
+        "readiness": "VERIFY",
+        "needs_second_source": true
+      },
+      {
         "external_id": "978ba2559efc76551d4b14d4",
         "mode": "sportdog",
         "title": "Freddy Mbemba linked with Panathinaikos move from Charleroi - AfricaSoccer.com",
@@ -159,7 +219,7 @@
         "source": "Panathinaikos Rumour Watch",
         "published": "Mon, 28 Dec 2026 17:26:48 GMT",
         "base_score": 62,
-        "candidate_score": 73,
+        "candidate_score": 70,
         "priority": "High",
         "matched_keywords": [
           "Panathinaikos",
@@ -172,38 +232,36 @@
         "needs_second_source": true
       },
       {
-        "external_id": "c49162d3a08ce90d46af64b8",
+        "external_id": "7316a8f296609f1a6ff3449c",
         "mode": "sportdog",
-        "title": "Giannis Konstantelias continues injury rehab at PAOK facilities during Christmas break - 懂球帝",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Nc21GNUZxV0liWE5HY2FpTWFvU25PSDBWSjNhUlFyM0JkSHlzckZiS2VIRjAxU0xlekZSZ19acnNiTTlwSGN2NnU0bU9zQ1VGcndHd0ZiSQ?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Mon, 28 Dec 2026 13:40:00 GMT",
-        "base_score": 41,
-        "candidate_score": 58,
+        "title": "Fenerbahce 76-72 Panathinaikos: Clyburn Holds Off Late Rally - TechnoSports Media Group",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc203WW5fdG9fR1pFV2xQRk1vcDI2UnJsMHNVWWhxTWlPNlpHVWJhNndXemJtdm9BVEtyaHVPRHNCekFaN0I3em1GWlBYdHFDaDB3X1BSdVVzMm43YnZLajd3Z3NZcVFzeW4yRGRPYV9HdmpRMDNhWkNkb2VQS1UzM1pHZ3lwYnBveVdESTRvSTI?oc=5",
+        "source": "Panathinaikos Rumour Watch",
+        "published": "Wed, 30 Dec 2026 02:34:45 GMT",
+        "base_score": 31,
+        "candidate_score": 54,
         "priority": "Normal",
         "matched_keywords": [
-          "PAOK",
-          "injury"
+          "Panathinaikos"
         ],
         "content_type": "news",
-        "editorial_type": "Injury",
-        "team": "PAOK",
+        "editorial_type": "Team News",
+        "team": "Panathinaikos",
         "readiness": "WATCH",
         "needs_second_source": true
       },
       {
-        "external_id": "48acb0cc439910ac1b78ca0d",
+        "external_id": "37baac9f5704df30e47f8a94",
         "mode": "sportdog",
-        "title": "Olympiacos prepare to offload Super Eagles defender in January | - The Eagle Online",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUZLWnMwTFFobGY4NDNvVXdKY3NyVzFHcTVhT212TExEUWFRcHBfc3N3dzhNQjZnc09ETzZWa0NOakFpb2JPd3NycmZMUzIyTVRDOEFyTENGeUp0dXFTWEpxUnYxa2hzNm8xcXJSY3hMakdFT3otdU5FSlI1eVAwTjJFeTZvYlFJZlpyV1lVQXktLVlJQ0VTaQ?oc=5",
+        "title": "Armando Gonzalez Gives Olympiacos Another Reason to Start Him - roundtable.io",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUm80cmlGTVRXR3hyajNjYU95aFVid1Y3UktaUHJGcm9DTnNRZ3dERU5uVkRabVgtVlhDeXlPLV9UX0x4WnRWYXlva2VjUThNdjl3bmZaaXdSTkhDTzA3MXpfa1FIYlVFR0ZxZEFGczhXbGdNOUJKcmtpOTdESGxmZnRwdkwycTloSnJES3ljYmE0YVZEaFpiZkhma1puM1N0ajdQMlNyal9MWllTaHdyRWp5ZjJQMmZFQ2Y1M0xR?oc=5",
         "source": "Olympiacos Rumour Watch",
-        "published": "Tue, 29 Dec 2026 12:15:43 GMT",
-        "base_score": 39,
-        "candidate_score": 53,
+        "published": "Wed, 30 Dec 2026 02:14:39 GMT",
+        "base_score": 31,
+        "candidate_score": 54,
         "priority": "Normal",
         "matched_keywords": [
-          "Olympiacos",
-          "defender"
+          "Olympiacos"
         ],
         "content_type": "news",
         "editorial_type": "Team News",
@@ -219,7 +277,7 @@
         "source": "AEK Rumour Watch",
         "published": "Tue, 29 Dec 2026 17:16:51 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "AEK"
@@ -238,7 +296,7 @@
         "source": "PAOK Rumour Watch",
         "published": "Tue, 29 Dec 2026 15:21:00 GMT",
         "base_score": 31,
-        "candidate_score": 49,
+        "candidate_score": 45,
         "priority": "Normal",
         "matched_keywords": [
           "PAOK"
@@ -246,63 +304,6 @@
         "content_type": "news",
         "editorial_type": "Team News",
         "team": "PAOK",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "baf8f7e43fe129ec407f2c7a",
-        "mode": "sportdog",
-        "title": "Olympiacos fans provoke Kosovo from Serbia - Bota Sot",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGQ3OWxnc2xQRUNpZmwtRGUyLVY1TEg4dk5Kc0dkbVJjSnVrc2VFRnp4V2NZb0JUX1YyempTZXc0RTFRb28zMUFzaUhnX2NkLTRyVmhVVzFiYmZ1LTNWZENSY21vZFZ0eEdjOTlGazNBTTV5Z2tNX3lqLTJYU3ZaRUdQQ2hsQVBVUHdGUWtsWUdvdEpFWkZDR3hzN21MZUJCVTY4MzZzdw?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Tue, 29 Dec 2026 03:48:41 GMT",
-        "base_score": 31,
-        "candidate_score": 42,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "2bc7b9c83b8750e1166edd8a",
-        "mode": "sportdog",
-        "title": "Olympiacos set to offload Onyemaechi in January - Punch Newspapers",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yenhFY1NFYzltcWVqQUFlY2hWWm9ya0wwNEtYeTFPUmdNbUhkSGhFR2JsZW5kd2p2aVVRQlpOSlp3bGpON3hhWjF1U2xNOVJVdjZvVHRFRXp5MTRhNURVbmtmdzdrUThqNG1uRXJnTWlZZlYyQVRv?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Tue, 29 Dec 2026 02:33:28 GMT",
-        "base_score": 31,
-        "candidate_score": 42,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "ed7d5922535e908b1430229d",
-        "mode": "sportdog",
-        "title": "Could Edson Álvarez Say Goodbye to West Ham This January? Ajax, Betis, PSV, or Olympiacos in the Mix! - Soy Futbol",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMGxtZGo4dkV5bXdweUtmZzMyTkMya0I4aDNLNlNsYWRkMTl1M2VWUWlrMDBJYWlPX1k5VDJYUy1tdXNoLUVKT2xFSU5xcURwZnFXb1p0NVJUdDJTQ0hNRnd1Vi01aVRWTmRZa3JyeHVhSVZ1MnRnZnFZNkxiVVU5eVhXeVZrLXVTemx3cWFtLUFjUVphSHBNbTVNS0gwNTQzTnkwZS1fM0xyXy1naFF2U0FGSjBSUm9fRDRobk12WmttMUloMDF1YVNyMEdFanJlb1BQUWV3WWRXMnFqd2w4dFgzbVQ5OGc?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Tue, 29 Dec 2026 01:26:31 GMT",
-        "base_score": 31,
-        "candidate_score": 42,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
         "readiness": "WATCH",
         "needs_second_source": true
       }
@@ -314,9 +315,9 @@
         "title": "Rozakis: Meis Adası kıta sahanlığı ve MEB talepleri Türkiye ile müzakere edilmeli - ssbulten.com.tr",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUUyendZLU16bkNuRm40RjY1YjdHWmo0b0VDWmZGQU96X0cwU3ZhWlgtTFlrX1lXNmtIMHBHWG9OTGlkVU5BUWZuTmpSQ19MMzA0MnB4emhvUWMxSXZneWk0SmdmcVJ0UThfdlF4NjNCdEJ1b1NucjBFZWdDMVZqQnpvam1iLW93bzhURVdmY2wyUjMySDlFMVJvSk1YeXBtZ2lOdUxSd3l2RXVrWEc5Yk43MFZGenNZYjJmZTRPVmNndw?oc=5",
         "source": "Turkey Greece Breaking Watch",
-        "published": "Tue, 29 Dec 2026 21:25:25 GMT",
+        "published": "Tue, 29 Dec 2026 21:27:56 GMT",
         "base_score": 100,
-        "candidate_score": 115,
+        "candidate_score": 110,
         "priority": "URGENT",
         "matched_keywords": [
           "kıta sahanlığı",
@@ -334,7 +335,7 @@
         "source": "Greece Israel Strategic Watch",
         "published": "Tue, 29 Dec 2026 20:01:05 GMT",
         "base_score": 100,
-        "candidate_score": 115,
+        "candidate_score": 110,
         "priority": "URGENT",
         "matched_keywords": [
           "Greece",
@@ -353,7 +354,7 @@
         "source": "Greece Israel Strategic Watch",
         "published": "Tue, 29 Dec 2026 18:01:45 GMT",
         "base_score": 100,
-        "candidate_score": 110,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Israel",
@@ -365,20 +366,38 @@
         "content_type": "news"
       },
       {
-        "external_id": "7c0a5171e06929b2b351c056",
+        "external_id": "7c5e530615e92411c422e30e",
         "mode": "geopolitico",
-        "title": "Greece And Israel Discuss Energy Cooperation And Eastern Mediterranean Links - POLITIS - To the point",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX2Y0YWtRVlh3OXFkNkRLbjVfV1FNQ0FIbkQ2RkQyeXhzZ21OWVJVcUJjOHlmcjhhemsxajhWVnpjTzJtMGlTS0hQZGZfMHg5ekVCN3lRU2p3d1gtU3dzNFNwWlIzeWZld3YzbnYzdjF5SGFKSk1RNnFodjhvSVMtOGFqYXNmLUxwQkxfVzIxX3FIYTd1U1EyLVc5MzdPRWZOY2ZWVVZGNjJSanl6RlIteXFoaXRWTHJoRkFiRGwxakQ5dw?oc=5",
+        "title": "Greece and Israel energy ministers discuss Cyprus electricity link in first call - Cyprus Inform",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYUkxOFBQR3gycjQxZzV4VGNMR2VKWndndTVvLTVrcmlQWTMtQy11UnNBZG0ycVdESGpTTlJzRzJaSmVvbU90X0VRNnZTOGNTT21ZUUxJcm9SUnNqek44anhKOE56UEQ0NnFETmg0LU1abEV3LTVXaHNzVGpUQnR2SlpHR3ZielBoVjBpdXo5NlhIQTBzb2NleWF6cUZPQ0xROHpZZG9LVnhpOFluakZsTzEtaTZSVjA?oc=5",
         "source": "Greece Israel Strategic Watch",
-        "published": "Tue, 29 Dec 2026 17:33:00 GMT",
-        "base_score": 98,
-        "candidate_score": 108,
+        "published": "Tue, 29 Dec 2026 12:47:19 GMT",
+        "base_score": 100,
+        "candidate_score": 106,
         "priority": "URGENT",
         "matched_keywords": [
           "Greece",
           "Israel",
-          "Eastern Mediterranean",
+          "Cyprus",
           "energy"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "6c9ed4b6385b9c58f0184986",
+        "mode": "geopolitico",
+        "title": "Why India’s Ban on Pakistani Serials is a Belated Response to Cross-Border Terrorism - India Narrative",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM1luTzhFSHlPOFpFZGZqdHg5OExDYTBESzNicksxVnVWdXpqTUNzbHJTY0czQi14NmprYWRqdHNjSlByWGdZMEJmdzdKcjdrU1JJQXRrUXo2aUNnVUtvZE1sVlFFMExzVThBVlc2Z0JVNFVRUHNLNDIzVk0yLTlGVlZ2bzhOeTJZcEdJbnFKREdvSXJLS3hXdUQ1OGhNb3RxVVE4bVV6dHc3NTQ5VDkwMi15YWxZUHQ5ek9MeXZJSFY?oc=5",
+        "source": "Pakistan Security Watch",
+        "published": "Tue, 29 Dec 2026 23:31:00 GMT",
+        "base_score": 94,
+        "candidate_score": 104,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "India",
+          "Pakistan",
+          "Pakistani",
+          "terrorism"
         ],
         "content_type": "news"
       },
@@ -390,7 +409,7 @@
         "source": "Turkey Greece Breaking Watch",
         "published": "Tue, 29 Dec 2026 05:52:12 GMT",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Doğu Akdeniz",
@@ -425,7 +444,7 @@
         "source": "Aegean Turkey Watch",
         "published": "Tue, 29 Dec 2026 18:37:36 GMT",
         "base_score": 81,
-        "candidate_score": 91,
+        "candidate_score": 87,
         "priority": "High",
         "matched_keywords": [
           "Yunanistan",
@@ -433,22 +452,6 @@
           "Fransa"
         ],
         "content_type": "turkey_greece"
-      },
-      {
-        "external_id": "731c91c23c8fccb72e3ee082",
-        "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Abdulkadir Selvi — Abdulkadir Selvi Aydın anketini yazdı! Özlem Çerçioğlu her alanda yükseldi - Aydın Hedef Gazetesi",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZExLTklmYUd0T2NBYndfeUM5UVdWZ1hfRS1tNlhFTm1jdXlyalUtbjFKYkxBRjZnSzYwb3JQRnpYNVNpVU5zbFBWY3VhaG5yMzFqV19lcmhlNW1nZnhXSjg2OHFKNDZvMlpsVXlNYkh5bEJHSE9oMkhNT1JKeUlLd2FQOWFnbDNvdFNUMlBXSnZjU1c5VXdlX2ZBVm1ybnhiZkNqMXNR?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Tue, 29 Dec 2026 16:20:00 GMT",
-        "base_score": 75,
-        "candidate_score": 85,
-        "priority": "High",
-        "matched_keywords": [
-          "Abdulkadir Selvi",
-          "Abdulkadir Selvi"
-        ],
-        "content_type": "analyst"
       }
     ],
     "pontos_voice": [
@@ -458,7 +461,7 @@
         "title": "Οι Μωμόγεροι της Καλλιφύτου ξεσήκωσαν την Καβάλα Ο Πολιτιστικός Μορφωτικός Σύλλογος παρουσίασε το ποντιακό δρώμενο στους δρόμους της πόλης, προσκεκλημένος του Ομίλου Ποντίων Χορευτών Καβάλας - Πρωινός Τύπος",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaEhCYjBUd0xqcUoxZTV5SE1JWWdEZGRMNDhCdE5yUmtWQksyYU0tTHp3d2xYSlBZeDFxU09PdE5tbzJRa0dQN3lyWUNZX2lGcHlBVk92TXpYUFI3cWpYSDFxOWVwRFFLVmZxVFB4ZDMwUUE2ZUtqWDJ6ZEl0b0xnZ1JR?oc=5",
         "source": "Πρωινός Τύπος Δράμας Pontic Watch",
-        "published": "Tue, 29 Dec 2026 14:03:55 GMT",
+        "published": "Tue, 29 Dec 2026 14:02:36 GMT",
         "base_score": 100,
         "candidate_score": 106,
         "priority": "URGENT",
@@ -516,7 +519,7 @@
         "source": "Greek Press Pontic Watch",
         "published": "Tue, 29 Dec 2026 08:40:25 GMT",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Pontos",
@@ -570,6 +573,28 @@
   },
   "items": [
     {
+      "external_id": "eae532aacc24de9bcc812d6e",
+      "mode": "sportdog",
+      "title": "CONFIRMED: Daniel Podence signs for Olympiacos Piraeus - www.footballtransfers.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0hrMklGT1FrOU5kbDNCVjFqWENvOEItdk01b3RXSmxLMjVMb1lvS1I3QXA5V2lpWkc4NzdFeU16VjhvRmNTREhIRzZGQ09PbU9sbDFDRkpucTBHUzlDeDJUNVhnelZwdHNUUm1uTFk2RnRfQmR1bU41S1dwMk9NV2I5bzRPdTl0MmIweGFPUWdXVjBYc3RQRzA0VVRPOVJkYnVRMGctYi0?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Tue, 29 Dec 2026 20:02:53 GMT",
+      "base_score": 91,
+      "candidate_score": 130,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Olympiacos",
+        "transfer",
+        "transfers",
+        "football"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "Olympiacos",
+      "readiness": "READY",
+      "needs_second_source": false
+    },
+    {
       "external_id": "74b9548fade703a0de516103",
       "mode": "sportdog",
       "title": "Omer Yurtseven returns to Greece: Former Panathinaikos big agrees to multi-year deal with PAOK - basketballsphere.com",
@@ -577,7 +602,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Tue, 29 Dec 2026 14:20:51 GMT",
       "base_score": 94,
-      "candidate_score": 130,
+      "candidate_score": 126,
       "priority": "URGENT",
       "matched_keywords": [
         "Panathinaikos",
@@ -592,6 +617,26 @@
       "needs_second_source": false
     },
     {
+      "external_id": "2d1ebac749e5e48ea66cd4c9",
+      "mode": "sportdog",
+      "title": "Olympiacos Face Panathinaikos Competition for Newell’s Captain Luca Regiardo - roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXRxeXZTbG5ROEVsN2JuUlhQNGlyYzJ4emtFbVg2M1JQclhFeFQ3aElWTXNTcENGem16bVZqY0staWRkTDNPX2F1M3hLbURFREdhYUlRN0JFWHhlS3BwcWFYWk5oLWZ5M242LUdOeEtkWU43bUNUeHc2TU41RElrOExiRXdwaU9LZ0FTam8zUEhSWTl1UWdCSlpnVG1JdzBVSmdzV05VVy1oN05LdmM3NEpkbDVPYU93LXBmb2E5TjdXY3B3U0NlQXpqaVBlVXBpWXpkVg?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Wed, 30 Dec 2026 01:52:37 GMT",
+      "base_score": 62,
+      "candidate_score": 93,
+      "priority": "High",
+      "matched_keywords": [
+        "Olympiacos",
+        "Panathinaikos"
+      ],
+      "content_type": "news",
+      "editorial_type": "Team News",
+      "team": "Olympiacos",
+      "readiness": "READY",
+      "needs_second_source": false
+    },
+    {
       "external_id": "ac5c113c9d2523798d6c4968",
       "mode": "sportdog",
       "title": "Luca Regiardo Transfer from Newell's Old Boys to Panathinaikos - TransferFeed",
@@ -599,7 +644,7 @@
       "source": "TransferFeed Greek Super League",
       "published": "Tue, 29 Dec 2026 18:28:07 GMT",
       "base_score": 58,
-      "candidate_score": 88,
+      "candidate_score": 84,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
@@ -608,30 +653,8 @@
       "content_type": "news",
       "editorial_type": "Transfer Report",
       "team": "Panathinaikos",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "060f9558a641017055e14ec2",
-      "mode": "sportdog",
-      "title": "Panathinaikos interested in Roma defender Konstantinos Koulierakis, approach his agent - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DNWdWM05YbzRSV0lTNkdoZEw3VkJwTkZvX0NIWmxiUlRiV0dTZ1lRbVlKNzFlNmp5MHZHSE1fdHh4Y00tcnh3ZGpwTlVyamp3NHJ6WGtaZw?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Mon, 28 Dec 2026 10:29:00 GMT",
-      "base_score": 80,
-      "candidate_score": 88,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "interested in",
-        "defender",
-        "agent"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "READY",
-      "needs_second_source": false
+      "readiness": "VERIFY",
+      "needs_second_source": true
     },
     {
       "external_id": "23cd42c5ec7214f5048630d2",
@@ -694,6 +717,46 @@
       "needs_second_source": true
     },
     {
+      "external_id": "24b321c535f65b35c5bc25bd",
+      "mode": "sportdog",
+      "title": "Edson Alvarez Linked With Potential Armando Gonzalez Reunion at Olympiacos - roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX3JmRmxIYUZZRXZ1Uks4OElGa3UyR0l2bzF4ZjB6aHhvMnhDNnJkRkFSZ1RDcHFSMWdNcEJHVDdsemlOZXNHd25jZHhzSVJWUjR5QmhuUUJYYXJ6SGM3N1VsZjU1a2NjLTl3TUZVQV9ESDR4M0tVOWtZbFk4S2RlcUZaNEhlU3lHNHlEdWxmQlVVR0JIX3ZfNThFYVNwSWIxaHZkR2pZR05TcDBiZFNpYzBXclFkOFRmRFNfUzJzcnVLeE1ERk1nMXBEcmxFeTVHS1E?oc=5",
+      "source": "Olympiacos Rumour Watch",
+      "published": "Tue, 29 Dec 2026 23:50:20 GMT",
+      "base_score": 62,
+      "candidate_score": 80,
+      "priority": "High",
+      "matched_keywords": [
+        "Olympiacos",
+        "linked with"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "Olympiacos",
+      "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
+      "external_id": "f3f37a9cbf10a982fc4f11ec",
+      "mode": "sportdog",
+      "title": "Tyler Dorsey Close to PAOK Deal - piratasdelbasket",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWlFVN0VvTjhPNF9mbnFTZHVmamFYdHlWZ2w5YWZ3ZlJhcnk2dndXUVpqU0NsZlYyN3J4eS12Mi1ZRDN5TEtMT3piMXl5dWN5OFRNdWoyVVdwUlBYVVNUSW5ROW9fVVU5ZnlWWkotbE5rVnR6?oc=5",
+      "source": "PAOK Rumour Watch",
+      "published": "Tue, 29 Dec 2026 15:56:25 GMT",
+      "base_score": 56,
+      "candidate_score": 80,
+      "priority": "High",
+      "matched_keywords": [
+        "PAOK",
+        "deal"
+      ],
+      "content_type": "news",
+      "editorial_type": "Transfer Report",
+      "team": "PAOK",
+      "readiness": "VERIFY",
+      "needs_second_source": true
+    },
+    {
       "external_id": "978ba2559efc76551d4b14d4",
       "mode": "sportdog",
       "title": "Freddy Mbemba linked with Panathinaikos move from Charleroi - AfricaSoccer.com",
@@ -721,7 +784,7 @@
       "source": "Panathinaikos Rumour Watch",
       "published": "Mon, 28 Dec 2026 17:26:48 GMT",
       "base_score": 62,
-      "candidate_score": 73,
+      "candidate_score": 70,
       "priority": "High",
       "matched_keywords": [
         "Panathinaikos",
@@ -734,38 +797,36 @@
       "needs_second_source": true
     },
     {
-      "external_id": "c49162d3a08ce90d46af64b8",
+      "external_id": "7316a8f296609f1a6ff3449c",
       "mode": "sportdog",
-      "title": "Giannis Konstantelias continues injury rehab at PAOK facilities during Christmas break - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Nc21GNUZxV0liWE5HY2FpTWFvU25PSDBWSjNhUlFyM0JkSHlzckZiS2VIRjAxU0xlekZSZ19acnNiTTlwSGN2NnU0bU9zQ1VGcndHd0ZiSQ?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Mon, 28 Dec 2026 13:40:00 GMT",
-      "base_score": 41,
-      "candidate_score": 58,
+      "title": "Fenerbahce 76-72 Panathinaikos: Clyburn Holds Off Late Rally - TechnoSports Media Group",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc203WW5fdG9fR1pFV2xQRk1vcDI2UnJsMHNVWWhxTWlPNlpHVWJhNndXemJtdm9BVEtyaHVPRHNCekFaN0I3em1GWlBYdHFDaDB3X1BSdVVzMm43YnZLajd3Z3NZcVFzeW4yRGRPYV9HdmpRMDNhWkNkb2VQS1UzM1pHZ3lwYnBveVdESTRvSTI?oc=5",
+      "source": "Panathinaikos Rumour Watch",
+      "published": "Wed, 30 Dec 2026 02:34:45 GMT",
+      "base_score": 31,
+      "candidate_score": 54,
       "priority": "Normal",
       "matched_keywords": [
-        "PAOK",
-        "injury"
+        "Panathinaikos"
       ],
       "content_type": "news",
-      "editorial_type": "Injury",
-      "team": "PAOK",
+      "editorial_type": "Team News",
+      "team": "Panathinaikos",
       "readiness": "WATCH",
       "needs_second_source": true
     },
     {
-      "external_id": "48acb0cc439910ac1b78ca0d",
+      "external_id": "37baac9f5704df30e47f8a94",
       "mode": "sportdog",
-      "title": "Olympiacos prepare to offload Super Eagles defender in January | - The Eagle Online",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUZLWnMwTFFobGY4NDNvVXdKY3NyVzFHcTVhT212TExEUWFRcHBfc3N3dzhNQjZnc09ETzZWa0NOakFpb2JPd3NycmZMUzIyTVRDOEFyTENGeUp0dXFTWEpxUnYxa2hzNm8xcXJSY3hMakdFT3otdU5FSlI1eVAwTjJFeTZvYlFJZlpyV1lVQXktLVlJQ0VTaQ?oc=5",
+      "title": "Armando Gonzalez Gives Olympiacos Another Reason to Start Him - roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUm80cmlGTVRXR3hyajNjYU95aFVid1Y3UktaUHJGcm9DTnNRZ3dERU5uVkRabVgtVlhDeXlPLV9UX0x4WnRWYXlva2VjUThNdjl3bmZaaXdSTkhDTzA3MXpfa1FIYlVFR0ZxZEFGczhXbGdNOUJKcmtpOTdESGxmZnRwdkwycTloSnJES3ljYmE0YVZEaFpiZkhma1puM1N0ajdQMlNyal9MWllTaHdyRWp5ZjJQMmZFQ2Y1M0xR?oc=5",
       "source": "Olympiacos Rumour Watch",
-      "published": "Tue, 29 Dec 2026 12:15:43 GMT",
-      "base_score": 39,
-      "candidate_score": 53,
+      "published": "Wed, 30 Dec 2026 02:14:39 GMT",
+      "base_score": 31,
+      "candidate_score": 54,
       "priority": "Normal",
       "matched_keywords": [
-        "Olympiacos",
-        "defender"
+        "Olympiacos"
       ],
       "content_type": "news",
       "editorial_type": "Team News",
@@ -781,7 +842,7 @@
       "source": "AEK Rumour Watch",
       "published": "Tue, 29 Dec 2026 17:16:51 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "AEK"
@@ -800,7 +861,7 @@
       "source": "PAOK Rumour Watch",
       "published": "Tue, 29 Dec 2026 15:21:00 GMT",
       "base_score": 31,
-      "candidate_score": 49,
+      "candidate_score": 45,
       "priority": "Normal",
       "matched_keywords": [
         "PAOK"
@@ -812,71 +873,14 @@
       "needs_second_source": true
     },
     {
-      "external_id": "baf8f7e43fe129ec407f2c7a",
-      "mode": "sportdog",
-      "title": "Olympiacos fans provoke Kosovo from Serbia - Bota Sot",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGQ3OWxnc2xQRUNpZmwtRGUyLVY1TEg4dk5Kc0dkbVJjSnVrc2VFRnp4V2NZb0JUX1YyempTZXc0RTFRb28zMUFzaUhnX2NkLTRyVmhVVzFiYmZ1LTNWZENSY21vZFZ0eEdjOTlGazNBTTV5Z2tNX3lqLTJYU3ZaRUdQQ2hsQVBVUHdGUWtsWUdvdEpFWkZDR3hzN21MZUJCVTY4MzZzdw?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Tue, 29 Dec 2026 03:48:41 GMT",
-      "base_score": 31,
-      "candidate_score": 42,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "2bc7b9c83b8750e1166edd8a",
-      "mode": "sportdog",
-      "title": "Olympiacos set to offload Onyemaechi in January - Punch Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yenhFY1NFYzltcWVqQUFlY2hWWm9ya0wwNEtYeTFPUmdNbUhkSGhFR2JsZW5kd2p2aVVRQlpOSlp3bGpON3hhWjF1U2xNOVJVdjZvVHRFRXp5MTRhNURVbmtmdzdrUThqNG1uRXJnTWlZZlYyQVRv?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Tue, 29 Dec 2026 02:33:28 GMT",
-      "base_score": 31,
-      "candidate_score": 42,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "ed7d5922535e908b1430229d",
-      "mode": "sportdog",
-      "title": "Could Edson Álvarez Say Goodbye to West Ham This January? Ajax, Betis, PSV, or Olympiacos in the Mix! - Soy Futbol",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMGxtZGo4dkV5bXdweUtmZzMyTkMya0I4aDNLNlNsYWRkMTl1M2VWUWlrMDBJYWlPX1k5VDJYUy1tdXNoLUVKT2xFSU5xcURwZnFXb1p0NVJUdDJTQ0hNRnd1Vi01aVRWTmRZa3JyeHVhSVZ1MnRnZnFZNkxiVVU5eVhXeVZrLXVTemx3cWFtLUFjUVphSHBNbTVNS0gwNTQzTnkwZS1fM0xyXy1naFF2U0FGSjBSUm9fRDRobk12WmttMUloMDF1YVNyMEdFanJlb1BQUWV3WWRXMnFqd2w4dFgzbVQ5OGc?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Tue, 29 Dec 2026 01:26:31 GMT",
-      "base_score": 31,
-      "candidate_score": 42,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
       "external_id": "433534d3a8948ec9060878ec",
       "mode": "geopolitico",
       "title": "Rozakis: Meis Adası kıta sahanlığı ve MEB talepleri Türkiye ile müzakere edilmeli - ssbulten.com.tr",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUUyendZLU16bkNuRm40RjY1YjdHWmo0b0VDWmZGQU96X0cwU3ZhWlgtTFlrX1lXNmtIMHBHWG9OTGlkVU5BUWZuTmpSQ19MMzA0MnB4emhvUWMxSXZneWk0SmdmcVJ0UThfdlF4NjNCdEJ1b1NucjBFZWdDMVZqQnpvam1iLW93bzhURVdmY2wyUjMySDlFMVJvSk1YeXBtZ2lOdUxSd3l2RXVrWEc5Yk43MFZGenNZYjJmZTRPVmNndw?oc=5",
       "source": "Turkey Greece Breaking Watch",
-      "published": "Tue, 29 Dec 2026 21:25:25 GMT",
+      "published": "Tue, 29 Dec 2026 21:27:56 GMT",
       "base_score": 100,
-      "candidate_score": 115,
+      "candidate_score": 110,
       "priority": "URGENT",
       "matched_keywords": [
         "kıta sahanlığı",
@@ -894,7 +898,7 @@
       "source": "Greece Israel Strategic Watch",
       "published": "Tue, 29 Dec 2026 20:01:05 GMT",
       "base_score": 100,
-      "candidate_score": 115,
+      "candidate_score": 110,
       "priority": "URGENT",
       "matched_keywords": [
         "Greece",
@@ -913,7 +917,7 @@
       "source": "Greece Israel Strategic Watch",
       "published": "Tue, 29 Dec 2026 18:01:45 GMT",
       "base_score": 100,
-      "candidate_score": 110,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Israel",
@@ -925,20 +929,38 @@
       "content_type": "news"
     },
     {
-      "external_id": "7c0a5171e06929b2b351c056",
+      "external_id": "7c5e530615e92411c422e30e",
       "mode": "geopolitico",
-      "title": "Greece And Israel Discuss Energy Cooperation And Eastern Mediterranean Links - POLITIS - To the point",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX2Y0YWtRVlh3OXFkNkRLbjVfV1FNQ0FIbkQ2RkQyeXhzZ21OWVJVcUJjOHlmcjhhemsxajhWVnpjTzJtMGlTS0hQZGZfMHg5ekVCN3lRU2p3d1gtU3dzNFNwWlIzeWZld3YzbnYzdjF5SGFKSk1RNnFodjhvSVMtOGFqYXNmLUxwQkxfVzIxX3FIYTd1U1EyLVc5MzdPRWZOY2ZWVVZGNjJSanl6RlIteXFoaXRWTHJoRkFiRGwxakQ5dw?oc=5",
+      "title": "Greece and Israel energy ministers discuss Cyprus electricity link in first call - Cyprus Inform",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYUkxOFBQR3gycjQxZzV4VGNMR2VKWndndTVvLTVrcmlQWTMtQy11UnNBZG0ycVdESGpTTlJzRzJaSmVvbU90X0VRNnZTOGNTT21ZUUxJcm9SUnNqek44anhKOE56UEQ0NnFETmg0LU1abEV3LTVXaHNzVGpUQnR2SlpHR3ZielBoVjBpdXo5NlhIQTBzb2NleWF6cUZPQ0xROHpZZG9LVnhpOFluakZsTzEtaTZSVjA?oc=5",
       "source": "Greece Israel Strategic Watch",
-      "published": "Tue, 29 Dec 2026 17:33:00 GMT",
-      "base_score": 98,
-      "candidate_score": 108,
+      "published": "Tue, 29 Dec 2026 12:47:19 GMT",
+      "base_score": 100,
+      "candidate_score": 106,
       "priority": "URGENT",
       "matched_keywords": [
         "Greece",
         "Israel",
-        "Eastern Mediterranean",
+        "Cyprus",
         "energy"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "6c9ed4b6385b9c58f0184986",
+      "mode": "geopolitico",
+      "title": "Why India’s Ban on Pakistani Serials is a Belated Response to Cross-Border Terrorism - India Narrative",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM1luTzhFSHlPOFpFZGZqdHg5OExDYTBESzNicksxVnVWdXpqTUNzbHJTY0czQi14NmprYWRqdHNjSlByWGdZMEJmdzdKcjdrU1JJQXRrUXo2aUNnVUtvZE1sVlFFMExzVThBVlc2Z0JVNFVRUHNLNDIzVk0yLTlGVlZ2bzhOeTJZcEdJbnFKREdvSXJLS3hXdUQ1OGhNb3RxVVE4bVV6dHc3NTQ5VDkwMi15YWxZUHQ5ek9MeXZJSFY?oc=5",
+      "source": "Pakistan Security Watch",
+      "published": "Tue, 29 Dec 2026 23:31:00 GMT",
+      "base_score": 94,
+      "candidate_score": 104,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "India",
+        "Pakistan",
+        "Pakistani",
+        "terrorism"
       ],
       "content_type": "news"
     },
@@ -950,7 +972,7 @@
       "source": "Turkey Greece Breaking Watch",
       "published": "Tue, 29 Dec 2026 05:52:12 GMT",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Doğu Akdeniz",
@@ -985,7 +1007,7 @@
       "source": "Aegean Turkey Watch",
       "published": "Tue, 29 Dec 2026 18:37:36 GMT",
       "base_score": 81,
-      "candidate_score": 91,
+      "candidate_score": 87,
       "priority": "High",
       "matched_keywords": [
         "Yunanistan",
@@ -995,28 +1017,12 @@
       "content_type": "turkey_greece"
     },
     {
-      "external_id": "731c91c23c8fccb72e3ee082",
-      "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Abdulkadir Selvi — Abdulkadir Selvi Aydın anketini yazdı! Özlem Çerçioğlu her alanda yükseldi - Aydın Hedef Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZExLTklmYUd0T2NBYndfeUM5UVdWZ1hfRS1tNlhFTm1jdXlyalUtbjFKYkxBRjZnSzYwb3JQRnpYNVNpVU5zbFBWY3VhaG5yMzFqV19lcmhlNW1nZnhXSjg2OHFKNDZvMlpsVXlNYkh5bEJHSE9oMkhNT1JKeUlLd2FQOWFnbDNvdFNUMlBXSnZjU1c5VXdlX2ZBVm1ybnhiZkNqMXNR?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Tue, 29 Dec 2026 16:20:00 GMT",
-      "base_score": 75,
-      "candidate_score": 85,
-      "priority": "High",
-      "matched_keywords": [
-        "Abdulkadir Selvi",
-        "Abdulkadir Selvi"
-      ],
-      "content_type": "analyst"
-    },
-    {
       "external_id": "c90216407147aa15df42d344",
       "mode": "pontos_voice",
       "title": "Οι Μωμόγεροι της Καλλιφύτου ξεσήκωσαν την Καβάλα Ο Πολιτιστικός Μορφωτικός Σύλλογος παρουσίασε το ποντιακό δρώμενο στους δρόμους της πόλης, προσκεκλημένος του Ομίλου Ποντίων Χορευτών Καβάλας - Πρωινός Τύπος",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaEhCYjBUd0xqcUoxZTV5SE1JWWdEZGRMNDhCdE5yUmtWQksyYU0tTHp3d2xYSlBZeDFxU09PdE5tbzJRa0dQN3lyWUNZX2lGcHlBVk92TXpYUFI3cWpYSDFxOWVwRFFLVmZxVFB4ZDMwUUE2ZUtqWDJ6ZEl0b0xnZ1JR?oc=5",
       "source": "Πρωινός Τύπος Δράμας Pontic Watch",
-      "published": "Tue, 29 Dec 2026 14:03:55 GMT",
+      "published": "Tue, 29 Dec 2026 14:02:36 GMT",
       "base_score": 100,
       "candidate_score": 106,
       "priority": "URGENT",
@@ -1074,7 +1080,7 @@
       "source": "Greek Press Pontic Watch",
       "published": "Tue, 29 Dec 2026 08:40:25 GMT",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Pontos",
