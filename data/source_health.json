@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T22:59:35.481151+00:00",
+  "generated_at": "2026-12-31T03:38:57.855091+00:00",
   "sources": [
     {
       "source": "NATO News",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:35.481164+00:00",
+      "checked_at": "2026-12-31T03:38:57.855099+00:00",
       "status": "error",
       "entries": 0,
       "accepted": 0,
@@ -13,7 +13,7 @@
     {
       "source": "Defense News",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:37.313937+00:00",
+      "checked_at": "2026-12-31T03:39:00.200103+00:00",
       "status": "ok",
       "entries": 10,
       "accepted": 4,
@@ -22,16 +22,16 @@
     {
       "source": "Breaking Defense Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:37.368792+00:00",
+      "checked_at": "2026-12-31T03:39:00.532866+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 36,
+      "accepted": 35,
       "error": ""
     },
     {
       "source": "Janes Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:38.004309+00:00",
+      "checked_at": "2026-12-31T03:39:01.147028+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 72,
@@ -40,7 +40,7 @@
     {
       "source": "The War Zone Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:38.535517+00:00",
+      "checked_at": "2026-12-31T03:39:01.744061+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 27,
@@ -49,7 +49,7 @@
     {
       "source": "RUSI Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:39.103480+00:00",
+      "checked_at": "2026-12-31T03:39:02.311419+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 24,
@@ -58,7 +58,7 @@
     {
       "source": "ISW Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:39.703541+00:00",
+      "checked_at": "2026-12-31T03:39:02.874677+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 1,
@@ -67,16 +67,16 @@
     {
       "source": "Middle East Forum Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:40.293600+00:00",
-      "status": "ok",
-      "entries": 100,
-      "accepted": 15,
-      "error": ""
+      "checked_at": "2026-12-31T03:39:03.495100+00:00",
+      "status": "error",
+      "entries": 0,
+      "accepted": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "source": "Hudson Institute Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:40.906043+00:00",
+      "checked_at": "2026-12-31T03:39:04.020521+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 24,
@@ -85,7 +85,7 @@
     {
       "source": "RIEAS Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:41.538484+00:00",
+      "checked_at": "2026-12-31T03:39:04.621219+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 36,
@@ -94,7 +94,7 @@
     {
       "source": "The National Interest Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:42.173511+00:00",
+      "checked_at": "2026-12-31T03:39:05.178429+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 15,
@@ -103,25 +103,25 @@
     {
       "source": "Observer Research Foundation ORF",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:42.791348+00:00",
+      "checked_at": "2026-12-31T03:39:05.791432+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 30,
+      "accepted": 29,
       "error": ""
     },
     {
       "source": "European Centre for Law and Justice ECLJ",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:43.441637+00:00",
-      "status": "ok",
-      "entries": 100,
-      "accepted": 2,
-      "error": ""
+      "checked_at": "2026-12-31T03:39:06.473885+00:00",
+      "status": "error",
+      "entries": 0,
+      "accepted": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "source": "Foreign Policy Research Institute FPRI",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:44.108226+00:00",
+      "checked_at": "2026-12-31T03:39:07.000787+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 9,
@@ -130,7 +130,7 @@
     {
       "source": "Nordic Monitor",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:44.642914+00:00",
+      "checked_at": "2026-12-31T03:39:07.562811+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 16,
@@ -139,7 +139,7 @@
     {
       "source": "EU Institute for Security Studies EUISS",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:45.264487+00:00",
+      "checked_at": "2026-12-31T03:39:08.154706+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 10,
@@ -148,7 +148,7 @@
     {
       "source": "CSIS Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:45.839181+00:00",
+      "checked_at": "2026-12-31T03:39:08.786608+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 6,
@@ -157,7 +157,7 @@
     {
       "source": "Belgrade Centre for Security Policy BCSP",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:46.395695+00:00",
+      "checked_at": "2026-12-31T03:39:09.392490+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -166,7 +166,7 @@
     {
       "source": "Council on Foreign Relations CFR",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:46.966254+00:00",
+      "checked_at": "2026-12-31T03:39:10.006264+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 5,
@@ -175,16 +175,16 @@
     {
       "source": "Foundation for Defense of Democracies FDD",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:47.548940+00:00",
+      "checked_at": "2026-12-31T03:39:10.564422+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 44,
+      "accepted": 43,
       "error": ""
     },
     {
       "source": "Yetkin Report Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:48.220923+00:00",
+      "checked_at": "2026-12-31T03:39:11.126177+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 14,
@@ -193,7 +193,7 @@
     {
       "source": "DefenceXP India Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:48.756582+00:00",
+      "checked_at": "2026-12-31T03:39:11.719526+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 65,
@@ -202,16 +202,16 @@
     {
       "source": "Line of State Shay Gal Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:49.284380+00:00",
+      "checked_at": "2026-12-31T03:39:12.321298+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 42,
+      "accepted": 43,
       "error": ""
     },
     {
       "source": "SouthFront Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:49.867692+00:00",
+      "checked_at": "2026-12-31T03:39:12.964108+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -220,7 +220,7 @@
     {
       "source": "Greece Turkey Aegean Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:50.365299+00:00",
+      "checked_at": "2026-12-31T03:39:13.401461+00:00",
       "status": "ok",
       "entries": 20,
       "accepted": 15,
@@ -229,7 +229,7 @@
     {
       "source": "Cyprus Eastern Mediterranean Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:50.677409+00:00",
+      "checked_at": "2026-12-31T03:39:13.723348+00:00",
       "status": "ok",
       "entries": 77,
       "accepted": 60,
@@ -238,7 +238,7 @@
     {
       "source": "Greece India Strategic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:51.227204+00:00",
+      "checked_at": "2026-12-31T03:39:14.278934+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 73,
@@ -247,7 +247,7 @@
     {
       "source": "Greece Israel Strategic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:51.884688+00:00",
+      "checked_at": "2026-12-31T03:39:14.903012+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 73,
@@ -256,25 +256,25 @@
     {
       "source": "Greece Cyprus Israel Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:52.660432+00:00",
+      "checked_at": "2026-12-31T03:39:15.602234+00:00",
       "status": "ok",
-      "entries": 37,
+      "entries": 36,
       "accepted": 21,
       "error": ""
     },
     {
       "source": "Pakistan Security Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:53.117082+00:00",
+      "checked_at": "2026-12-31T03:39:16.062382+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 40,
+      "accepted": 41,
       "error": ""
     },
     {
       "source": "Pakistan Turkey Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:53.734361+00:00",
+      "checked_at": "2026-12-31T03:39:16.692298+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 52,
@@ -283,34 +283,34 @@
     {
       "source": "Pakistan Greece Migration Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:54.340503+00:00",
+      "checked_at": "2026-12-31T03:39:17.328512+00:00",
       "status": "ok",
-      "entries": 70,
-      "accepted": 55,
+      "entries": 63,
+      "accepted": 51,
       "error": ""
     },
     {
       "source": "China Strategic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:54.869408+00:00",
+      "checked_at": "2026-12-31T03:39:17.791902+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 31,
+      "accepted": 32,
       "error": ""
     },
     {
       "source": "F35 Drone Navy Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:55.604755+00:00",
+      "checked_at": "2026-12-31T03:39:18.414958+00:00",
       "status": "ok",
-      "entries": 83,
-      "accepted": 20,
+      "entries": 82,
+      "accepted": 21,
       "error": ""
     },
     {
       "source": "61Saat Trabzon",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:56.260260+00:00",
+      "checked_at": "2026-12-31T03:39:18.985938+00:00",
       "status": "ok",
       "entries": 31,
       "accepted": 7,
@@ -319,25 +319,25 @@
     {
       "source": "Sayfa61 Trabzon",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:56.333472+00:00",
+      "checked_at": "2026-12-31T03:39:19.278052+00:00",
       "status": "ok",
-      "entries": 24,
+      "entries": 22,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Haber61 Trabzon",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:56.666727+00:00",
+      "checked_at": "2026-12-31T03:39:19.576021+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 21,
+      "accepted": 20,
       "error": ""
     },
     {
       "source": "Gumushane.gen.tr",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:57.182065+00:00",
+      "checked_at": "2026-12-31T03:39:20.055647+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -346,7 +346,7 @@
     {
       "source": "Ordu Yorum",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:57.675585+00:00",
+      "checked_at": "2026-12-31T03:39:20.532156+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -355,7 +355,7 @@
     {
       "source": "Greek Press Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:58.155142+00:00",
+      "checked_at": "2026-12-31T03:39:20.992188+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 75,
@@ -364,7 +364,7 @@
     {
       "source": "Greek Press Pontic Genocide Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:58.728621+00:00",
+      "checked_at": "2026-12-31T03:39:21.502943+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 75,
@@ -373,7 +373,7 @@
     {
       "source": "Greek Press Pontic Culture Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:59.337766+00:00",
+      "checked_at": "2026-12-31T03:39:22.081780+00:00",
       "status": "ok",
       "entries": 48,
       "accepted": 43,
@@ -382,7 +382,7 @@
     {
       "source": "Greek Press Pontic Heritage Watch",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:59.775684+00:00",
+      "checked_at": "2026-12-31T03:39:22.573284+00:00",
       "status": "ok",
       "entries": 10,
       "accepted": 8,
@@ -391,7 +391,7 @@
     {
       "source": "Efxinos Pontos Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:00.057131+00:00",
+      "checked_at": "2026-12-31T03:39:22.860060+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 75,
@@ -400,7 +400,7 @@
     {
       "source": "Pontos News Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:00.557140+00:00",
+      "checked_at": "2026-12-31T03:39:23.282939+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 75,
@@ -409,7 +409,7 @@
     {
       "source": "Kathimerini Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:01.057517+00:00",
+      "checked_at": "2026-12-31T03:39:23.752166+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 28,
@@ -418,25 +418,25 @@
     {
       "source": "ERT Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:01.498272+00:00",
+      "checked_at": "2026-12-31T03:39:24.172555+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 46,
+      "accepted": 49,
       "error": ""
     },
     {
       "source": "ANA MPA Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:02.201993+00:00",
+      "checked_at": "2026-12-31T03:39:24.736943+00:00",
       "status": "ok",
-      "entries": 55,
-      "accepted": 14,
+      "entries": 57,
+      "accepted": 16,
       "error": ""
     },
     {
       "source": "e-Pontos",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:02.537374+00:00",
+      "checked_at": "2026-12-31T03:39:25.020727+00:00",
       "status": "ok",
       "entries": 25,
       "accepted": 25,
@@ -445,7 +445,7 @@
     {
       "source": "Παμποντιακή Ομοσπονδία Ελλάδος (ΠΟΕ) Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:03.014480+00:00",
+      "checked_at": "2026-12-31T03:39:26.048512+00:00",
       "status": "ok",
       "entries": 82,
       "accepted": 75,
@@ -454,16 +454,16 @@
     {
       "source": "Πανελλήνια Ομοσπονδία Ποντιακών Σωματείων (ΠΟΠΣ) Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:03.485948+00:00",
+      "checked_at": "2026-12-31T03:39:26.510714+00:00",
       "status": "ok",
-      "entries": 18,
-      "accepted": 15,
+      "entries": 17,
+      "accepted": 14,
       "error": ""
     },
     {
       "source": "Εύξεινος Λέσχη Θεσσαλονίκης Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:04.071416+00:00",
+      "checked_at": "2026-12-31T03:39:26.947298+00:00",
       "status": "ok",
       "entries": 33,
       "accepted": 32,
@@ -472,7 +472,7 @@
     {
       "source": "Επιτροπή Ποντιακών Μελετών Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:04.372794+00:00",
+      "checked_at": "2026-12-31T03:39:27.643479+00:00",
       "status": "ok",
       "entries": 1,
       "accepted": 1,
@@ -481,16 +481,16 @@
     {
       "source": "Ίδρυμα Παναγία Σουμελά Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:04.703091+00:00",
+      "checked_at": "2026-12-31T03:39:27.948086+00:00",
       "status": "ok",
-      "entries": 98,
+      "entries": 97,
       "accepted": 17,
       "error": ""
     },
     {
       "source": "Μακεδονία Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:05.141466+00:00",
+      "checked_at": "2026-12-31T03:39:28.383359+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 6,
@@ -499,25 +499,25 @@
     {
       "source": "Voria Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:05.613699+00:00",
-      "status": "error",
-      "entries": 0,
-      "accepted": 0,
-      "error": "<unknown>:2:252: not well-formed (invalid token)"
+      "checked_at": "2026-12-31T03:39:28.840260+00:00",
+      "status": "ok",
+      "entries": 100,
+      "accepted": 35,
+      "error": ""
     },
     {
       "source": "ThessToday Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:06.059069+00:00",
+      "checked_at": "2026-12-31T03:39:29.370267+00:00",
       "status": "ok",
-      "entries": 33,
-      "accepted": 6,
+      "entries": 34,
+      "accepted": 7,
       "error": ""
     },
     {
       "source": "Kozan.gr Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:06.370769+00:00",
+      "checked_at": "2026-12-31T03:39:29.667182+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 38,
@@ -526,25 +526,25 @@
     {
       "source": "Eordaia.org Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:06.860989+00:00",
+      "checked_at": "2026-12-31T03:39:30.186510+00:00",
       "status": "ok",
-      "entries": 27,
-      "accepted": 8,
+      "entries": 26,
+      "accepted": 6,
       "error": ""
     },
     {
       "source": "Πρωινός Τύπος Δράμας Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:07.207080+00:00",
+      "checked_at": "2026-12-31T03:39:30.481281+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 11,
+      "accepted": 10,
       "error": ""
     },
     {
       "source": "Χρονικά Δράμας Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:07.692311+00:00",
+      "checked_at": "2026-12-31T03:39:30.879772+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 11,
@@ -553,7 +553,7 @@
     {
       "source": "Μαχητής Κιλκίς Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:08.138213+00:00",
+      "checked_at": "2026-12-31T03:39:31.268071+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 6,
@@ -562,16 +562,16 @@
     {
       "source": "Χρόνος Κομοτηνής Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:08.670960+00:00",
+      "checked_at": "2026-12-31T03:39:31.713806+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 15,
+      "accepted": 16,
       "error": ""
     },
     {
       "source": "ThrakiToday Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:09.080733+00:00",
+      "checked_at": "2026-12-31T03:39:32.154438+00:00",
       "status": "ok",
       "entries": 5,
       "accepted": 0,
@@ -580,16 +580,16 @@
     {
       "source": "Neos Kosmos Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:09.408952+00:00",
+      "checked_at": "2026-12-31T03:39:32.386701+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 37,
+      "accepted": 38,
       "error": ""
     },
     {
       "source": "Εθνικός Κήρυκας Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:09.958161+00:00",
+      "checked_at": "2026-12-31T03:39:32.854054+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 20,
@@ -598,7 +598,7 @@
     {
       "source": "Εφημερίδα των Συντακτών Pontos Tag",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:10.450247+00:00",
+      "checked_at": "2026-12-31T03:39:33.271606+00:00",
       "status": "ok",
       "entries": 12,
       "accepted": 11,
@@ -607,7 +607,7 @@
     {
       "source": "Παμποντιακή Ομοσπονδία Ελλάδος RSS",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:10.753704+00:00",
+      "checked_at": "2026-12-31T03:39:33.749904+00:00",
       "status": "ok",
       "entries": 10,
       "accepted": 10,
@@ -616,7 +616,7 @@
     {
       "source": "Μακεδονικά Νέα Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:11.670724+00:00",
+      "checked_at": "2026-12-31T03:39:34.972758+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 9,
@@ -625,25 +625,25 @@
     {
       "source": "Thestival Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:12.168620+00:00",
+      "checked_at": "2026-12-31T03:39:35.500832+00:00",
       "status": "ok",
-      "entries": 87,
-      "accepted": 6,
+      "entries": 88,
+      "accepted": 7,
       "error": ""
     },
     {
       "source": "RThess Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:12.575664+00:00",
-      "status": "error",
-      "entries": 0,
-      "accepted": 0,
-      "error": "<unknown>:2:252: not well-formed (invalid token)"
+      "checked_at": "2026-12-31T03:39:35.849075+00:00",
+      "status": "ok",
+      "entries": 100,
+      "accepted": 6,
+      "error": ""
     },
     {
       "source": "Τύπος Θεσσαλονίκης Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:12.866956+00:00",
+      "checked_at": "2026-12-31T03:39:36.289498+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 6,
@@ -652,7 +652,7 @@
     {
       "source": "Parallaxi Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:13.305966+00:00",
+      "checked_at": "2026-12-31T03:39:36.669493+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 14,
@@ -661,16 +661,16 @@
     {
       "source": "Οδηγός Πιερίας Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:13.819513+00:00",
+      "checked_at": "2026-12-31T03:39:37.111557+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 6,
+      "accepted": 7,
       "error": ""
     },
     {
       "source": "Ολύμπιο Βήμα Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:14.290989+00:00",
+      "checked_at": "2026-12-31T03:39:37.523564+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 8,
@@ -679,16 +679,16 @@
     {
       "source": "Kozani.tv Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:14.801880+00:00",
+      "checked_at": "2026-12-31T03:39:38.054602+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 33,
+      "accepted": 32,
       "error": ""
     },
     {
       "source": "Ο Χρόνος Κοζάνης Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:15.233224+00:00",
+      "checked_at": "2026-12-31T03:39:38.451935+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 15,
@@ -697,25 +697,25 @@
     {
       "source": "E-ptolemeos Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:15.730239+00:00",
+      "checked_at": "2026-12-31T03:39:38.875729+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 25,
+      "accepted": 27,
       "error": ""
     },
     {
       "source": "Πρωινός Λόγος Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:16.230285+00:00",
+      "checked_at": "2026-12-31T03:39:39.399018+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 10,
+      "accepted": 11,
       "error": ""
     },
     {
       "source": "Βεροιώτης Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:16.823217+00:00",
+      "checked_at": "2026-12-31T03:39:39.958548+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 26,
@@ -724,34 +724,34 @@
     {
       "source": "Faretra Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:17.251254+00:00",
+      "checked_at": "2026-12-31T03:39:40.360345+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 22,
+      "accepted": 17,
       "error": ""
     },
     {
       "source": "Alpha News Δράμας Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:17.851328+00:00",
+      "checked_at": "2026-12-31T03:39:40.828720+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 11,
+      "accepted": 10,
       "error": ""
     },
     {
       "source": "Kavala Post Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:18.390561+00:00",
+      "checked_at": "2026-12-31T03:39:41.247783+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 7,
+      "accepted": 6,
       "error": ""
     },
     {
       "source": "Παρατηρητής της Θράκης Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:18.823281+00:00",
+      "checked_at": "2026-12-31T03:39:41.646591+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 27,
@@ -760,7 +760,7 @@
     {
       "source": "Alexpolis Online Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:19.286965+00:00",
+      "checked_at": "2026-12-31T03:39:42.132592+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 2,
@@ -769,16 +769,16 @@
     {
       "source": "Ορθόδοξος Τύπος Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:19.757390+00:00",
+      "checked_at": "2026-12-31T03:39:42.627506+00:00",
       "status": "ok",
-      "entries": 93,
+      "entries": 96,
       "accepted": 14,
       "error": ""
     },
     {
       "source": "Ορθοδοξία Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:20.156861+00:00",
+      "checked_at": "2026-12-31T03:39:43.025073+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 16,
@@ -787,16 +787,16 @@
     {
       "source": "Πρακτορείο Ορθοδοξία Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:20.554310+00:00",
+      "checked_at": "2026-12-31T03:39:43.453868+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 27,
+      "accepted": 29,
       "error": ""
     },
     {
       "source": "Dogma Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:21.018512+00:00",
+      "checked_at": "2026-12-31T03:39:43.910996+00:00",
       "status": "ok",
       "entries": 35,
       "accepted": 8,
@@ -805,16 +805,16 @@
     {
       "source": "Δρόμος της Αριστεράς Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:21.369281+00:00",
+      "checked_at": "2026-12-31T03:39:44.186636+00:00",
       "status": "ok",
-      "entries": 96,
+      "entries": 97,
       "accepted": 7,
       "error": ""
     },
     {
       "source": "HuffPost Greece Pontic Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:21.752849+00:00",
+      "checked_at": "2026-12-31T03:39:44.552932+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 14,
@@ -823,52 +823,52 @@
     {
       "source": "Sportdog Greek Transfer Scenarios",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:22.182466+00:00",
+      "checked_at": "2026-12-31T03:39:44.969668+00:00",
       "status": "ok",
-      "entries": 77,
+      "entries": 78,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Olympiacos Rumour Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:22.703852+00:00",
+      "checked_at": "2026-12-31T03:39:45.546268+00:00",
       "status": "ok",
       "entries": 29,
-      "accepted": 12,
+      "accepted": 15,
       "error": ""
     },
     {
       "source": "Panathinaikos Rumour Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:23.122377+00:00",
+      "checked_at": "2026-12-31T03:39:45.916912+00:00",
       "status": "ok",
-      "entries": 32,
-      "accepted": 19,
+      "entries": 35,
+      "accepted": 20,
       "error": ""
     },
     {
       "source": "AEK Rumour Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:23.481649+00:00",
+      "checked_at": "2026-12-31T03:39:46.278583+00:00",
       "status": "ok",
-      "entries": 14,
+      "entries": 15,
       "accepted": 3,
       "error": ""
     },
     {
       "source": "PAOK Rumour Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:23.808022+00:00",
+      "checked_at": "2026-12-31T03:39:46.668445+00:00",
       "status": "ok",
       "entries": 9,
-      "accepted": 5,
+      "accepted": 6,
       "error": ""
     },
     {
       "source": "Aris Rumour Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:24.109004+00:00",
+      "checked_at": "2026-12-31T03:39:46.967742+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -877,25 +877,25 @@
     {
       "source": "Transfer Insiders Greece Only",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:24.365607+00:00",
+      "checked_at": "2026-12-31T03:39:47.248122+00:00",
       "status": "ok",
-      "entries": 50,
+      "entries": 49,
       "accepted": 1,
       "error": ""
     },
     {
       "source": "TransferFeed Greek Super League",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:24.821456+00:00",
+      "checked_at": "2026-12-31T03:39:47.717118+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 15,
+      "accepted": 18,
       "error": ""
     },
     {
       "source": "Turkey Greece Breaking Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:25.424508+00:00",
+      "checked_at": "2026-12-31T03:39:48.388119+00:00",
       "status": "ok",
       "entries": 34,
       "accepted": 26,
@@ -904,25 +904,25 @@
     {
       "source": "Aegean Turkey Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:26.279871+00:00",
+      "checked_at": "2026-12-31T03:39:49.255690+00:00",
       "status": "ok",
-      "entries": 4,
+      "entries": 3,
       "accepted": 1,
       "error": ""
     },
     {
       "source": "Eastern Mediterranean Turkey Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:26.948176+00:00",
+      "checked_at": "2026-12-31T03:39:49.739935+00:00",
       "status": "ok",
-      "entries": 29,
-      "accepted": 11,
+      "entries": 32,
+      "accepted": 15,
       "error": ""
     },
     {
       "source": "Anadolu Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:27.738891+00:00",
+      "checked_at": "2026-12-31T03:39:50.504416+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -931,25 +931,25 @@
     {
       "source": "TRT Haber Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:28.665813+00:00",
+      "checked_at": "2026-12-31T03:39:51.312813+00:00",
       "status": "ok",
-      "entries": 13,
+      "entries": 10,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "CNN Turk Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:29.300159+00:00",
+      "checked_at": "2026-12-31T03:39:51.896887+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 3,
+      "accepted": 4,
       "error": ""
     },
     {
       "source": "Hurriyet Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:30.235230+00:00",
+      "checked_at": "2026-12-31T03:39:52.772429+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 5,
@@ -958,7 +958,7 @@
     {
       "source": "Milliyet Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:31.153742+00:00",
+      "checked_at": "2026-12-31T03:39:53.570881+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 2,
@@ -967,7 +967,7 @@
     {
       "source": "Sabah Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:31.988769+00:00",
+      "checked_at": "2026-12-31T03:39:54.585869+00:00",
       "status": "ok",
       "entries": 20,
       "accepted": 3,
@@ -976,7 +976,7 @@
     {
       "source": "Yeni Safak Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:32.652978+00:00",
+      "checked_at": "2026-12-31T03:39:55.330595+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 2,
@@ -985,16 +985,16 @@
     {
       "source": "Sozcu Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:33.602661+00:00",
+      "checked_at": "2026-12-31T03:39:56.158887+00:00",
       "status": "ok",
-      "entries": 86,
+      "entries": 87,
       "accepted": 1,
       "error": ""
     },
     {
       "source": "Cumhuriyet Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:34.408809+00:00",
+      "checked_at": "2026-12-31T03:39:56.917856+00:00",
       "status": "ok",
       "entries": 19,
       "accepted": 0,
@@ -1003,34 +1003,34 @@
     {
       "source": "NTV Turkey Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:35.162192+00:00",
+      "checked_at": "2026-12-31T03:39:57.621403+00:00",
       "status": "ok",
-      "entries": 3,
+      "entries": 1,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Haber7 Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:35.643637+00:00",
-      "status": "ok",
-      "entries": 100,
-      "accepted": 5,
-      "error": ""
+      "checked_at": "2026-12-31T03:39:57.909792+00:00",
+      "status": "error",
+      "entries": 0,
+      "accepted": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "source": "Yeni Akit Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:36.555343+00:00",
+      "checked_at": "2026-12-31T03:39:58.210989+00:00",
       "status": "ok",
-      "entries": 81,
+      "entries": 76,
       "accepted": 2,
       "error": ""
     },
     {
       "source": "Haber Global Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:37.359325+00:00",
+      "checked_at": "2026-12-31T03:39:58.986150+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1039,16 +1039,16 @@
     {
       "source": "TGRT Haber Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:37.611872+00:00",
-      "status": "ok",
-      "entries": 27,
-      "accepted": 1,
-      "error": ""
+      "checked_at": "2026-12-31T03:39:59.167438+00:00",
+      "status": "error",
+      "entries": 0,
+      "accepted": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "source": "Turkiye Gazetesi Greece Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:38.385426+00:00",
+      "checked_at": "2026-12-31T03:39:59.621028+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 2,
@@ -1057,52 +1057,52 @@
     {
       "source": "Turkish Greek Defence Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:39.469761+00:00",
+      "checked_at": "2026-12-31T03:40:00.614945+00:00",
       "status": "ok",
-      "entries": 72,
-      "accepted": 48,
+      "entries": 69,
+      "accepted": 45,
       "error": ""
     },
     {
       "source": "Turkish Greek Relations Deep Watch",
       "category": "turkey_greece",
-      "checked_at": "2026-12-30T23:00:40.518565+00:00",
+      "checked_at": "2026-12-31T03:40:01.534920+00:00",
       "status": "ok",
-      "entries": 7,
-      "accepted": 6,
+      "entries": 6,
+      "accepted": 5,
       "error": ""
     },
     {
       "source": "Walla Israel Greece Turkey Cyprus IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:40.972951+00:00",
+      "checked_at": "2026-12-31T03:40:02.077711+00:00",
       "status": "ok",
-      "entries": 52,
+      "entries": 51,
       "accepted": 1,
       "error": ""
     },
     {
       "source": "INSS Eastern Mediterranean IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:41.372702+00:00",
+      "checked_at": "2026-12-31T03:40:02.418435+00:00",
       "status": "ok",
-      "entries": 44,
-      "accepted": 3,
+      "entries": 42,
+      "accepted": 2,
       "error": ""
     },
     {
       "source": "JISS Eastern Mediterranean IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:41.694666+00:00",
-      "status": "ok",
-      "entries": 6,
-      "accepted": 2,
-      "error": ""
+      "checked_at": "2026-12-31T03:40:02.773832+00:00",
+      "status": "error",
+      "entries": 0,
+      "accepted": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
       "source": "BESA Center Eastern Mediterranean Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:42.039674+00:00",
+      "checked_at": "2026-12-31T03:40:03.201289+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1111,7 +1111,7 @@
     {
       "source": "Mitvim Eastern Mediterranean Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:42.320525+00:00",
+      "checked_at": "2026-12-31T03:40:03.441250+00:00",
       "status": "ok",
       "entries": 4,
       "accepted": 0,
@@ -1120,7 +1120,7 @@
     {
       "source": "Alma Research Israel Regional Security Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:42.644841+00:00",
+      "checked_at": "2026-12-31T03:40:03.721139+00:00",
       "status": "ok",
       "entries": 7,
       "accepted": 5,
@@ -1129,25 +1129,25 @@
     {
       "source": "Greek National Issues Breaking Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:42.920174+00:00",
+      "checked_at": "2026-12-31T03:40:04.002876+00:00",
       "status": "ok",
-      "entries": 5,
-      "accepted": 0,
+      "entries": 6,
+      "accepted": 1,
       "error": ""
     },
     {
       "source": "Greek Defence Security Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:43.131247+00:00",
+      "checked_at": "2026-12-31T03:40:04.222565+00:00",
       "status": "ok",
-      "entries": 34,
+      "entries": 36,
       "accepted": 4,
       "error": ""
     },
     {
       "source": "Greek Cyprus Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:43.515922+00:00",
+      "checked_at": "2026-12-31T03:40:04.660843+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 3,
@@ -1156,16 +1156,16 @@
     {
       "source": "Kathimerini National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:44.076614+00:00",
+      "checked_at": "2026-12-31T03:40:05.156420+00:00",
       "status": "ok",
-      "entries": 100,
+      "entries": 95,
       "accepted": 1,
       "error": ""
     },
     {
       "source": "To Vima National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:44.513855+00:00",
+      "checked_at": "2026-12-31T03:40:05.639882+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -1174,7 +1174,7 @@
     {
       "source": "Ta Nea National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:45.014494+00:00",
+      "checked_at": "2026-12-31T03:40:06.243680+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -1183,7 +1183,7 @@
     {
       "source": "Naftemporiki National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:45.511071+00:00",
+      "checked_at": "2026-12-31T03:40:06.716899+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -1192,7 +1192,7 @@
     {
       "source": "Proto Thema National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:46.052447+00:00",
+      "checked_at": "2026-12-31T03:40:07.253010+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 1,
@@ -1201,7 +1201,7 @@
     {
       "source": "Capital National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:46.681546+00:00",
+      "checked_at": "2026-12-31T03:40:07.823619+00:00",
       "status": "ok",
       "entries": 70,
       "accepted": 0,
@@ -1210,7 +1210,7 @@
     {
       "source": "Liberal National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:47.059613+00:00",
+      "checked_at": "2026-12-31T03:40:08.190469+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 2,
@@ -1219,16 +1219,16 @@
     {
       "source": "Newsbreak National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:47.466337+00:00",
+      "checked_at": "2026-12-31T03:40:08.606320+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 2,
+      "accepted": 1,
       "error": ""
     },
     {
       "source": "Militaire National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:47.897109+00:00",
+      "checked_at": "2026-12-31T03:40:09.048811+00:00",
       "status": "ok",
       "entries": 50,
       "accepted": 0,
@@ -1237,7 +1237,7 @@
     {
       "source": "Defence Point National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:48.226085+00:00",
+      "checked_at": "2026-12-31T03:40:09.381395+00:00",
       "status": "ok",
       "entries": 85,
       "accepted": 2,
@@ -1246,16 +1246,16 @@
     {
       "source": "Defence Review National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:48.602301+00:00",
+      "checked_at": "2026-12-31T03:40:09.771292+00:00",
       "status": "ok",
-      "entries": 26,
+      "entries": 28,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Doureios National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:48.867408+00:00",
+      "checked_at": "2026-12-31T03:40:10.058519+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1264,7 +1264,7 @@
     {
       "source": "Geostratigika National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:49.054819+00:00",
+      "checked_at": "2026-12-31T03:40:10.209251+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1273,25 +1273,25 @@
     {
       "source": "SLpress National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:49.258470+00:00",
+      "checked_at": "2026-12-31T03:40:10.373927+00:00",
       "status": "ok",
-      "entries": 33,
+      "entries": 37,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Hellas Journal National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:49.569204+00:00",
+      "checked_at": "2026-12-31T03:40:10.635757+00:00",
       "status": "ok",
-      "entries": 66,
+      "entries": 67,
       "accepted": 2,
       "error": ""
     },
     {
       "source": "Pentapostagma National Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:49.967639+00:00",
+      "checked_at": "2026-12-31T03:40:11.042301+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -1300,7 +1300,7 @@
     {
       "source": "The Cipher Brief Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:50.457758+00:00",
+      "checked_at": "2026-12-31T03:40:11.516419+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 0,
@@ -1309,7 +1309,7 @@
     {
       "source": "OSINT613 Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:51.094044+00:00",
+      "checked_at": "2026-12-31T03:40:12.130284+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 4,
@@ -1318,34 +1318,34 @@
     {
       "source": "Jerusalem Post Greece Turkey Cyprus IMEC Analysis",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:51.586288+00:00",
+      "checked_at": "2026-12-31T03:40:12.606646+00:00",
       "status": "ok",
-      "entries": 58,
+      "entries": 56,
       "accepted": 9,
       "error": ""
     },
     {
       "source": "Israel Hayom Greece Turkey Cyprus IMEC Analysis",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:52.049503+00:00",
+      "checked_at": "2026-12-31T03:40:13.028498+00:00",
       "status": "ok",
-      "entries": 35,
+      "entries": 34,
       "accepted": 2,
       "error": ""
     },
     {
       "source": "Ynet Greece Turkey Cyprus IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:52.433117+00:00",
+      "checked_at": "2026-12-31T03:40:13.361804+00:00",
       "status": "ok",
-      "entries": 32,
-      "accepted": 6,
+      "entries": 33,
+      "accepted": 7,
       "error": ""
     },
     {
       "source": "i24NEWS Greece Turkey Cyprus IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:52.770283+00:00",
+      "checked_at": "2026-12-31T03:40:13.687375+00:00",
       "status": "ok",
       "entries": 24,
       "accepted": 2,
@@ -1354,7 +1354,7 @@
     {
       "source": "Globes Israel Greece Turkey Cyprus IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:53.070491+00:00",
+      "checked_at": "2026-12-31T03:40:13.963381+00:00",
       "status": "ok",
       "entries": 100,
       "accepted": 1,
@@ -1363,61 +1363,61 @@
     {
       "source": "Times of Israel Greece Turkey Cyprus IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:53.560068+00:00",
+      "checked_at": "2026-12-31T03:40:14.441624+00:00",
       "status": "ok",
       "entries": 100,
-      "accepted": 8,
+      "accepted": 9,
       "error": ""
     },
     {
       "source": "Maariv Greece Turkey Cyprus IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:54.080083+00:00",
+      "checked_at": "2026-12-31T03:40:15.001973+00:00",
       "status": "ok",
-      "entries": 69,
+      "entries": 67,
       "accepted": 1,
       "error": ""
     },
     {
       "source": "Aegean Islands Local Issues Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:54.494446+00:00",
+      "checked_at": "2026-12-31T03:40:15.488642+00:00",
       "status": "ok",
-      "entries": 76,
+      "entries": 77,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "North Aegean Security Migration Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:55.044982+00:00",
+      "checked_at": "2026-12-31T03:40:16.006842+00:00",
       "status": "ok",
-      "entries": 21,
+      "entries": 20,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Dodecanese Security Migration Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:55.466167+00:00",
-      "status": "error",
-      "entries": 0,
-      "accepted": 0,
-      "error": "<unknown>:2:252: not well-formed (invalid token)"
+      "checked_at": "2026-12-31T03:40:16.324048+00:00",
+      "status": "ok",
+      "entries": 4,
+      "accepted": 1,
+      "error": ""
     },
     {
       "source": "Gavdos South Border Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:55.893833+00:00",
+      "checked_at": "2026-12-31T03:40:16.619704+00:00",
       "status": "ok",
-      "entries": 56,
+      "entries": 54,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Chios News Island Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:56.390065+00:00",
+      "checked_at": "2026-12-31T03:40:17.149209+00:00",
       "status": "ok",
       "entries": 6,
       "accepted": 0,
@@ -1426,7 +1426,7 @@
     {
       "source": "Chiospen Island Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:56.753962+00:00",
+      "checked_at": "2026-12-31T03:40:17.404615+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1435,34 +1435,34 @@
     {
       "source": "Samos Today Island Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:56.919934+00:00",
+      "checked_at": "2026-12-31T03:40:17.578189+00:00",
       "status": "ok",
-      "entries": 14,
+      "entries": 13,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Samos24 Island Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:57.230825+00:00",
+      "checked_at": "2026-12-31T03:40:17.914145+00:00",
       "status": "ok",
-      "entries": 27,
+      "entries": 25,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Sky Rodos Island Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:57.464605+00:00",
+      "checked_at": "2026-12-31T03:40:18.200069+00:00",
       "status": "ok",
-      "entries": 42,
+      "entries": 43,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Gazeteci Konstantinidis Turkish 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1471,16 +1471,16 @@
     {
       "source": "Christos Konstantinidis Global 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
-      "status": "error",
-      "entries": 0,
-      "accepted": 0,
-      "error": "<unknown>:2:252: not well-formed (invalid token)"
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
+      "status": "ok",
+      "entries": 9,
+      "accepted": 1,
+      "error": ""
     },
     {
       "source": "Hristos Konstantinidis Turkish 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1489,7 +1489,7 @@
     {
       "source": "Hristo Konstantinidis Turkish 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1498,7 +1498,7 @@
     {
       "source": "Khristos Konstantinidis Global 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1507,25 +1507,25 @@
     {
       "source": "Christos Constantinidis Global 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
       "status": "ok",
-      "entries": 1,
+      "entries": 2,
       "accepted": 0,
       "error": ""
     },
     {
       "source": "Greek name 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
-      "status": "error",
-      "entries": 0,
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
+      "status": "ok",
+      "entries": 9,
       "accepted": 0,
-      "error": "<unknown>:2:252: not well-formed (invalid token)"
+      "error": ""
     },
     {
       "source": "Greek unaccented name 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
       "status": "ok",
       "entries": 2,
       "accepted": 0,
@@ -1534,7 +1534,7 @@
     {
       "source": "Konstantinidis Geopolitico Turkish 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
       "status": "ok",
       "entries": 0,
       "accepted": 0,
@@ -1543,9 +1543,9 @@
     {
       "source": "Geopolitico Turkish media 30d",
       "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:18.499557+00:00",
       "status": "ok",
-      "entries": 7,
+      "entries": 8,
       "accepted": 0,
       "error": ""
     }
@@ -1554,52 +1554,52 @@
     {
       "source": "NATO News",
       "category": "news",
-      "checked_at": "2026-12-30T22:59:35.481164+00:00",
+      "checked_at": "2026-12-31T03:38:57.855099+00:00",
       "status": "error",
       "entries": 0,
       "accepted": 0,
       "error": "<unknown>:20:18: not well-formed (invalid token)"
     },
     {
-      "source": "Voria Pontic Watch",
+      "source": "Middle East Forum Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:05.613699+00:00",
+      "checked_at": "2026-12-31T03:39:03.495100+00:00",
       "status": "error",
       "entries": 0,
       "accepted": 0,
       "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
-      "source": "RThess Pontic Watch",
+      "source": "European Centre for Law and Justice ECLJ",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:12.575664+00:00",
+      "checked_at": "2026-12-31T03:39:06.473885+00:00",
       "status": "error",
       "entries": 0,
       "accepted": 0,
       "error": "<unknown>:2:252: not well-formed (invalid token)"
     },
     {
-      "source": "Dodecanese Security Migration Watch",
+      "source": "Haber7 Greece Watch",
+      "category": "turkey_greece",
+      "checked_at": "2026-12-31T03:39:57.909792+00:00",
+      "status": "error",
+      "entries": 0,
+      "accepted": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
+    },
+    {
+      "source": "TGRT Haber Greece Watch",
+      "category": "turkey_greece",
+      "checked_at": "2026-12-31T03:39:59.167438+00:00",
+      "status": "error",
+      "entries": 0,
+      "accepted": 0,
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
+    },
+    {
+      "source": "JISS Eastern Mediterranean IMEC Watch",
       "category": "news",
-      "checked_at": "2026-12-30T23:00:55.466167+00:00",
-      "status": "error",
-      "entries": 0,
-      "accepted": 0,
-      "error": "<unknown>:2:252: not well-formed (invalid token)"
-    },
-    {
-      "source": "Christos Konstantinidis Global 30d",
-      "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
-      "status": "error",
-      "entries": 0,
-      "accepted": 0,
-      "error": "<unknown>:2:252: not well-formed (invalid token)"
-    },
-    {
-      "source": "Greek name 30d",
-      "category": "mentions",
-      "checked_at": "2026-12-30T23:00:57.817925+00:00",
+      "checked_at": "2026-12-31T03:40:02.773832+00:00",
       "status": "error",
       "entries": 0,
       "accepted": 0,
