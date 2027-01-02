@@ -1,455 +1,28 @@
 {
-  "generated_at": "2027-01-02T02:47:48.719170+00:00",
+  "generated_at": "2027-01-02T10:01:34.983728+00:00",
   "counts": {
-    "sportdog": 15,
-    "geopolitico": 8,
+    "sportdog": 0,
+    "geopolitico": 1,
     "pontos_voice": 6
   },
   "modes": {
-    "sportdog": [
-      {
-        "external_id": "ca69ce3c168887b15f3ea235",
-        "mode": "sportdog",
-        "title": "CONFIRMED: Abdul Rahman Baba signs for PAOK Thessaloniki - www.footballtransfers.com",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hnMzRTRjJnRlJSN1N4MkstYjVMSC01RjVISUZ1c0o2X1lrRTdOMHJmSlRFVElNM1poN1B4S004Y3dTZFdCSlQ5Z1NuSTNZR1gyaWc0UDB1blJQWWJMdmRvWjR4NHVWNU9DTkdZYklsYnN4ZUE0WUJzdUp5LXVMWVg3OFZWM0d0eEF1Y2xhemNiMm1fa1RHbGJOanBYbngtOFE?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Sat, 02 Jan 2027 00:15:23 GMT",
-        "base_score": 91,
-        "candidate_score": 130,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "PAOK",
-          "transfer",
-          "transfers",
-          "football"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "PAOK",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "762b8f7e4b4b341dbf1b01bc",
-        "mode": "sportdog",
-        "title": "CONFIRMED: Pajtim Kasami signs for Olympiacos Piraeus - www.footballtransfers.com",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUndNdFctMWFWYlM2WUZpT0ZJZXFFWnlBbWh0Wk8tZ2NoYXB4Rm4tbWZ6WVJELUFRRTdrSTlPQnlmcE4xaXV5RGcxbHlJdFdySDBWaEZnMXJWMGZXUHVRSVFYWl9lTnFPempOZEtreGhoVXhqWU41WXR5ZExha01VYjU2UUZOckdTaUhZaUZYUmlCOXpYaEdkTXpfNnp5VEU?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Fri, 01 Jan 2027 21:37:21 GMT",
-        "base_score": 91,
-        "candidate_score": 130,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Olympiacos",
-          "transfer",
-          "transfers",
-          "football"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Olympiacos",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "46114259d7e450b958ddc26a",
-        "mode": "sportdog",
-        "title": "CONFIRMED: Daniele Verde signs for AEK Athens - www.footballtransfers.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2FMTlB2eTdiSnphZ2lfd056blNoTDZtRG9mc2dydm9uWGpfTkZkc1J2Yk5vVVdZSTk0akVMbTBsQlJIamlYNjkzZzVNaTI0TnNXb2NlM0pqZFlUdlFwRVRJQUpRcVpQOHFDdlllUWUyeFpyWGREYUVPM2JoNEk0a2VRSGM2aUlmakxLYkc0RVFCa1UxQzU0OGgzTQ?oc=5",
-        "source": "AEK Rumour Watch",
-        "published": "Fri, 01 Jan 2027 08:26:57 GMT",
-        "base_score": 91,
-        "candidate_score": 124,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "AEK",
-          "transfer",
-          "transfers",
-          "football"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "AEK",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "3e88c81ca020550846005e76",
-        "mode": "sportdog",
-        "title": "PAOK eye Rui Silva as Sporting’s preference for permanent deal complicates talks - jadwallive.com",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Qb2I1MEw1MmpucEtOSkZiLXpDcFRhcktBMnBQNzdqOWJSNjdCMzBCQnJDT0ZLUk5lRXJMbDYwWnhqODlYYk55OHV0Qzk?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Fri, 01 Jan 2027 21:37:18 GMT",
-        "base_score": 69,
-        "candidate_score": 97,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "PAOK",
-          "deal",
-          "talks"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "PAOK",
-        "readiness": "READY",
-        "needs_second_source": false
-      },
-      {
-        "external_id": "eeef6687cd193231d2ea70d7",
-        "mode": "sportdog",
-        "title": "Jorge Pombo Transfer from Kifisia to PAOK - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kZm1lN3dneC1FZ29XLTVZU0VudFpzZDZPWmExc2NETC03enEyZmVxb3h5MGxRV2daLXJxVl9yd2Y3UFJrZHktemlCRTVSLVJRZXNUc3ZEYVJhZDJpNjhyVDJJYmhiSzVFTHFQVEI4R2V0SDNjWmE0TGV1NkE?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Fri, 01 Jan 2027 15:20:59 GMT",
-        "base_score": 58,
-        "candidate_score": 84,
-        "priority": "High",
-        "matched_keywords": [
-          "PAOK",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "PAOK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "ce4fdfe78a6fbd2045350182",
-        "mode": "sportdog",
-        "title": "Morten Frendrup Transfer from Genoa to Panathinaikos - TransferFeed",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWJRazdYTEVsOEJoOW1ST1MxRHBpNWxraXJLbmdWWTY2YzFMV21VblJ4UGdmUXlzQ3NvYWZXTXhIaWZuZ0FTVmZTb25HczVBaC15bXd5SWQzU3NEMmx2Wmlyc1lCWEhsdzFrbU5vMUYwai1nRnE0VjRXTS1KZ1paMDNlb2pNd1ZVVHdj?oc=5",
-        "source": "TransferFeed Greek Super League",
-        "published": "Thu, 31 Dec 2026 18:45:36 GMT",
-        "base_score": 58,
-        "candidate_score": 78,
-        "priority": "High",
-        "matched_keywords": [
-          "Panathinaikos",
-          "transfer"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "Panathinaikos",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "7a7667a37550eec657ec9c8f",
-        "mode": "sportdog",
-        "title": "Three Bundesliga clubs tracking AEK Athens winger Aboubakary Koita - AfricaSoccer.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDhNZnkzQ296UmxENEFPV0hmdWZrT1RMdElDQU14UHp0YjVoVFBUWTRhb2Qyc0JkdUFuU3h5RGtfaWhtWTRMc1I2RkRvR1gxMVRYWHYtdWtqYWhtck9wa1NPeUsyX3EwWEg5RmE4NENLYVZEVXZsN3RUZHQyQmduUmh0NDR4T0Q2aFRTYzV2SlkxSkJ6d05z?oc=5",
-        "source": "AEK Rumour Watch",
-        "published": "Sat, 02 Jan 2027 00:42:31 GMT",
-        "base_score": 39,
-        "candidate_score": 62,
-        "priority": "Normal",
-        "matched_keywords": [
-          "AEK",
-          "winger"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "AEK",
-        "readiness": "VERIFY",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "b18b045488a36445a04310ff",
-        "mode": "sportdog",
-        "title": "PAOK eye loan for Sporting's Rui Silva, but Sporting close door on January exit - 懂球帝",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CQ241MExoak56Z3lNdlVWU2VsQ2pNb3lhblFSb29ZQUliRnFYVzdGX25nWlE1dkYwLXFDRWYwRkdpVC0zZTZHWlo5cm94RGs?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Fri, 01 Jan 2027 09:48:00 GMT",
-        "base_score": 44,
-        "candidate_score": 58,
-        "priority": "Normal",
-        "matched_keywords": [
-          "PAOK",
-          "loan"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "PAOK",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "00d3cfc2c5a948362a773439",
-        "mode": "sportdog",
-        "title": "Roger Hinojo: Olympiacos keeps pushing after two official bids - Tu Futbolero",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmp6TjVGMjlVaUhrdWZzc0Y0WHBFZzAwOExPYW1JTXJpb2NuSzBnQV8wZHY2ZmNuRW1URW9oZFQzWDZ3VnpXVmdCcHNqa2hlVGZIQlVWSDBKSkJLbUV0U1RCRmpkSnNxY1ZySk1PSmJRWFBNZ0ZFTF9INTB5NmV1YjZKa0R3RmVYaENaRTFwR2Q5aU10TUNtTDdqWkM5VFZu?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Thu, 31 Dec 2026 15:25:05 GMT",
-        "base_score": 50,
-        "candidate_score": 58,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos",
-          "bid"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "d29f07ea70cebefd8e144939",
-        "mode": "sportdog",
-        "title": "Olympiacos – Kalamata – live · stream · lineups | Greek Cup | All Football - 懂球帝",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55WGpkMGRtWkpRbk9OcXFtVDlaQWg2YWx5Z3dSNjVrWTJqTkxxbjRPbkxvaHdOeHVHNG43MlM3bFZuMEg0R0xOU09PdlNOVjNC?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Fri, 01 Jan 2027 11:31:21 GMT",
-        "base_score": 41,
-        "candidate_score": 55,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos",
-          "football"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "2cfc7c527224030727a40e4d",
-        "mode": "sportdog",
-        "title": "Rui Silva on PAOK's radar: loan with a buy option - Tu Futbolero",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYS1ZenlXMlI5QXNqN29WcW9hMGo3SFhvd0JIY2IxNnJabGhzWEJVd2xXSUZZQjlsem5zaU9VR1p0dVRjYlM5SWtFcXZQVkp4bHpjaDhVaVA2endPTkFZajV6SmJIZnExYk9zS09YYU5jQTM0TVkyYi1mYTBidldZeWt5cWQzQWZpY0hjZlJYVGhFTmZsNmc?oc=5",
-        "source": "PAOK Rumour Watch",
-        "published": "Thu, 31 Dec 2026 15:31:36 GMT",
-        "base_score": 44,
-        "candidate_score": 52,
-        "priority": "Normal",
-        "matched_keywords": [
-          "PAOK",
-          "loan"
-        ],
-        "content_type": "news",
-        "editorial_type": "Transfer Report",
-        "team": "PAOK",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "ccc906910efcc688726aec69",
-        "mode": "sportdog",
-        "title": "Fenerbahçe beat Panathinaikos 76-72 for seventh straight EuroLeague win and 12-0 home record - 懂球帝",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JZFAyNXVuUzROdGRsSnVuTjFOQUdIZ3dESVV3M1lzZlk0YnhDZl9oMnRzRE9rSVpMM1RFclA1Qi03ZkhVLWFLNkRuczQ1M3M?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Fri, 01 Jan 2027 18:32:00 GMT",
-        "base_score": 31,
-        "candidate_score": 45,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "7b2c027dbf13b0b0ad439241",
-        "mode": "sportdog",
-        "title": "Roger Hinojo’s Espanyol future attracts Olympiacos interest amid Saudi approaches - AfricaSoccer.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0JDNlItRVp4SFlvZ0RsVEtqQTN3X3R6SHF5TF9ORmo3Vkd4cmRxSmswNFBLYnRYa3QzU01NNEY2NkFNN1ZtSm1ad3BaQ241emlTWVZkRlNRRzBmM3FnQjFNSmdhNXotRnd4Y1VnbXdBaDczUTlQeDdGUVJWMUhBdE1nYXZudjE4WElXbmk2bERRN0FNTVVnOW9PNDhyMG0wU3BJbFg1RE1JQQ?oc=5",
-        "source": "Olympiacos Rumour Watch",
-        "published": "Fri, 01 Jan 2027 08:33:13 GMT",
-        "base_score": 31,
-        "candidate_score": 42,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Olympiacos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Olympiacos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "7a752b4742d05c3a2cae1c22",
-        "mode": "sportdog",
-        "title": "Elmin Rastoder- Panathinaikos - ligue1.com",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hRGNiREY2MHl6OWU3TVBGek5SamxYT0RyemVDb0FkYXZscE5lZnJrMHFkN19nRXcyQVpBQTN5SGNBMzdEbWhSNkFJZ3B4cS1ZOEl0azdTbkNITGUyZ0Zad2tNOW9YSlB1N29fMlZn?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Fri, 01 Jan 2027 07:18:10 GMT",
-        "base_score": 31,
-        "candidate_score": 42,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      },
-      {
-        "external_id": "2c9631bd1f5bca37389f9682",
-        "mode": "sportdog",
-        "title": "Panathinaikos thank fans as EuroLeague home average hits 18,031 - 懂球帝",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TS1lZS2ROWmRyYjl6MkhILXY4Z001MlppdldDSUlVQXpXbEVNLXg4amM3N3FlejBKZnNYZzFuLVBXY2RQQ3phanFBWlhwNzA?oc=5",
-        "source": "Panathinaikos Rumour Watch",
-        "published": "Thu, 31 Dec 2026 18:47:00 GMT",
-        "base_score": 31,
-        "candidate_score": 39,
-        "priority": "Normal",
-        "matched_keywords": [
-          "Panathinaikos"
-        ],
-        "content_type": "news",
-        "editorial_type": "Team News",
-        "team": "Panathinaikos",
-        "readiness": "WATCH",
-        "needs_second_source": true
-      }
-    ],
+    "sportdog": [],
     "geopolitico": [
       {
-        "external_id": "a80e5c53b209874b46af4b78",
+        "external_id": "b1b1a06a2a9467f1bbfc9c60",
         "mode": "geopolitico",
-        "title": "Yunanistan'ın gözünden S-400 süreci: Atina F-35'lerin müttefik ülkelere karşı kullanılmamasını talep edecek - Gazete Oksijen",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVjNvd2ZKTG5GRENYZmRWVm81Q1NjNHMtX3Fid3VtX0Zqd1NhRUlybFdaYi1Nb3ZiU0s1a2NudDYtTi11eVlqSlpEQkxsT0Q1cEpZeWExOVJFdmFxcS1kb3RTbHEwT2E0cnZzbGV2bFFfTUZYTEQyQ1dJMFc5VXJOdkg4dFliZGotT2RsbUxtdVdKb3MzX3laVXp1X1daMTVBVnlGdDNiOXlpOGx6b3k5aFQ5eXYtLXlLTFZPMm1IYlVoQWNaNDFjckJiXzFBZGlpa2I2bklsU29MRlE?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Sat, 02 Jan 2027 01:31:23 GMT",
-        "base_score": 100,
-        "candidate_score": 115,
-        "priority": "URGENT",
+        "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+        "url": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+        "source": "Defense News",
+        "published": "Sat, 02 Jan 2027 01:05:47 +0000",
+        "base_score": 44,
+        "candidate_score": 50,
+        "priority": "Normal",
         "matched_keywords": [
-          "Yunanistan",
-          "S-400",
-          "F-35",
-          "Atina",
-          "F-35"
-        ],
-        "content_type": "turkey_greece"
-      },
-      {
-        "external_id": "2e5e9d2ecc6ae99a406968d8",
-        "mode": "geopolitico",
-        "title": "ABD’nin Doğu Akdeniz planı şekillendi: Güney Kıbrıs merkezde, Türkiye dışarıda - Bağımsız Gazete",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0E5WFVDc1M2eHB6UHdhRHpPUExySDFpQkpmeDZJVUVvMXFUUS04UElqN1BxR0ZzdThFVlptbjJabVZoQmk0OV92d1BpY2VCZC1OM1hCUUExcGhwcWFHOEJaZkhVSmRrVXVsekxmLS1jeUZnb2dQTWkxT3UxU2JxMTE0eGFubHFvUlVQakxhX1ctZnhPYWJEN3FhbmtsdDJpN3c?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Fri, 01 Jan 2027 10:39:00 GMT",
-        "base_score": 100,
-        "candidate_score": 106,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Doğu Akdeniz",
-          "Kıbrıs",
-          "Güney Kıbrıs"
-        ],
-        "content_type": "turkey_greece"
-      },
-      {
-        "external_id": "84d614d269f41dc7bbbf3d4c",
-        "mode": "geopolitico",
-        "title": "Egypt Joins Trump’s Deal With Israel, Greece and Cyprus - Egyptian Streets",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlEwQnFsZjhjM1ZhSzBleEh5TnpCNHdNSTY5Z3o4eXhRREYtYlNiQ1dwYUE1eF9TdWlYNEowMWNIeTRPT0xXRE41ZmlDUXkwSDhBRmtrRlc2Wmp1ZmpTc1d0SmEtbUp4SHhQSHBLWUg4ZHFlWlcxU2JQYm9sbkt3Q3RSV2hMSDJpMEhrQ0s4bV9XZFpRMDYwOQ?oc=5",
-        "source": "Greece Israel Strategic Watch",
-        "published": "Fri, 01 Jan 2027 18:48:59 GMT",
-        "base_score": 90,
-        "candidate_score": 100,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Greece",
           "Israel",
-          "Cyprus"
+          "Iran"
         ],
         "content_type": "news"
-      },
-      {
-        "external_id": "6cf0b239893b139d6e64d698",
-        "mode": "geopolitico",
-        "title": "Saudi-Pakistan Defense Pact: The Nuclear Question Riyadh and Islamabad Leave Open - The Defense Post",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDNnbjk4dy1xX1NZOXd3a1BZRHJsLU90Z2ZXc3c3Mk5CRXdaTzJCZHRQZlJHSTNEd3VrSmZNT3FyNE05SnVaR3ZxY25mQzJYWjE4SFVQV3Q5Qnd1bm0xMkZWUkp3V21yVk1BX0FEWS1NTWlpaWNIcGNjR3pib0pmcVVleUNLTG1vVElVa3hSSDdLTzRUVG1iNlpEZjBTcWpUcHFISFJkSEc3ekZ0czlPdXk1dTJXRl9wSDA0?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Thu, 31 Dec 2026 21:48:02 GMT",
-        "base_score": 94,
-        "candidate_score": 97,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Pakistan",
-          "Pakistan defense",
-          "Islamabad",
-          "defense"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "b9fc061cac13403de02c44a1",
-        "mode": "geopolitico",
-        "title": "Trump Signs Act Making Egypt, Greece, Cyprus and Israel US Partners: 8 outlets compared - NewsCord",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZTFNVVhNY3hKY015RDY4bnFIck96b2xzQlRBZVdmWE1mZ2YwU1lTRm1OT2JlMDdOUl9ELTBQQVF3T2RBSW9xQmtwUVFfMGFXajBuaTJKOHktTTVPTm83Z0ZJN3lyekNTLTNycU8tWlBNUzhsVUdyRGIxR1pvb0g0bFlxV1JUbGFzdDQ2YjlVNEFsSmxtOWd5NWlQU0htVmNoTzdCcFhKOTJPU2JELVBlT3FrNUZuS1NkV0VkRDFaNHdiY21kelIyNGtQWlR1QjhlbG9YOEdB?oc=5",
-        "source": "Cyprus Eastern Mediterranean Watch",
-        "published": "Fri, 01 Jan 2027 20:24:26 GMT",
-        "base_score": 86,
-        "candidate_score": 96,
-        "priority": "URGENT",
-        "matched_keywords": [
-          "Greece",
-          "Israel",
-          "Cyprus"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "71ab3db2944fc3b53178f0ce",
-        "mode": "geopolitico",
-        "title": "China Reaffirms Support for Pakistan's Counterterrorism Efforts - thekabultribune.com",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hS2RHdTRPcTRWT080X0paMnpHUi12NWxzM3I2b2FFV3FWX3NQdkVwdWItUW15U3czc1I2QUl1M3Jhemo3SDdkOVV3aDRONm8?oc=5",
-        "source": "Pakistan Security Watch",
-        "published": "Fri, 01 Jan 2027 11:04:42 GMT",
-        "base_score": 88,
-        "candidate_score": 94,
-        "priority": "High",
-        "matched_keywords": [
-          "Pakistan",
-          "China",
-          "terrorism",
-          "counterterrorism"
-        ],
-        "content_type": "news"
-      },
-      {
-        "external_id": "29a11f68526bd1d7c4c551ce",
-        "mode": "geopolitico",
-        "title": "Erdoğan’dan yeni yıl mesajında Doğu Akdeniz çıkışı - Bugün Kıbrıs",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96RjltRnJlbjVjdVNkck5SaXhzU081ZU1teHZlLXQ2ZU1fcWpBM2ViVWc1SmJGZlJVWS1QV1ZZenNFSm9rcHl2RWVPeC1zdlVobHA1WElSOThYZkwxdFl4bWhhMFpmRm9MVWxvdGlHYm5vMmFxZENmOUEtdTJBUHM?oc=5",
-        "source": "Turkey Greece Breaking Watch",
-        "published": "Fri, 01 Jan 2027 06:14:23 GMT",
-        "base_score": 84,
-        "candidate_score": 87,
-        "priority": "High",
-        "matched_keywords": [
-          "Doğu Akdeniz",
-          "Kıbrıs",
-          "Erdoğan"
-        ],
-        "content_type": "turkey_greece"
-      },
-      {
-        "external_id": "46061fbd20c937805449b789",
-        "mode": "geopolitico",
-        "title": "[ANALYST WATCH] Namık Tan — Namık Tan | S-400: Stratejik tercihlerin ağır maliyeti ve belirsizliğe açılan bir süreç - T24",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0NQOV9EQXdScy1hUjlOeXIxeDN6MExmWEk5azg4dW5jUGhqWjM0Qnd1RFRhbGRTSktrRS1od0x2Nzc2V1FZZHpvNG5DMEVTU0haZEh6d2ozWTVzbFpjUUN5YzI1VXdIWVcyd2xsTG9HdlJNbEhjX1hWRkFpMHJHQ29CU1psdm12X3pPMWhTUzRTdmZGbzFjWXdoSHVwS2RydXVWVTVQZTdycUVfRm1nM1NYc0xzQUVYc0E?oc=5",
-        "source": "Analysts Watch · Turkey",
-        "published": "Fri, 01 Jan 2027 21:00:00 GMT",
-        "base_score": 75,
-        "candidate_score": 85,
-        "priority": "High",
-        "matched_keywords": [
-          "Namık Tan",
-          "Namık Tan"
-        ],
-        "content_type": "analyst"
       }
     ],
     "pontos_voice": [
@@ -482,7 +55,7 @@
         "source": "e-Pontos",
         "published": "Fri, 01 Jan 2027 15:31:57 +0000",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Πόντου",
@@ -501,7 +74,7 @@
         "source": "e-Pontos",
         "published": "Fri, 01 Jan 2027 10:50:24 +0000",
         "base_score": 100,
-        "candidate_score": 106,
+        "candidate_score": 103,
         "priority": "URGENT",
         "matched_keywords": [
           "Πόντου",
@@ -521,54 +94,57 @@
         "content_type": "news"
       },
       {
-        "external_id": "028ae3f2274985123be3c00c",
+        "external_id": "fcff7ce38b281250e3876aab",
         "mode": "pontos_voice",
-        "title": "Αλέξης Τσίπρας: Κάλαντα από την Εύξεινο Λέσχη Αθηνών με ποντιακή λύρα - Pieria24",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZk5BOGhHS2szcG1MVkREZU1RNEo0T2c5UHhtblJ4RVJHTkNoRXNZZlhUUnNzQUhNdzU4NERjeGl2S2xHd0R3MkdMQm9WWlFkcWlkQy1IbkF2QzhyUENHUER2bS03aGdyX0JaTVpfNnJjTUVkSmZNSlUtNlctMVR5eklhWld6NkpZTWxrYWZVcW5pVmxYakE?oc=5",
-        "source": "Greek Press Pontic Watch",
-        "published": "Fri, 01 Jan 2027 06:30:38 GMT",
-        "base_score": 100,
-        "candidate_score": 103,
-        "priority": "URGENT",
+        "title": "Trabzon'dan yaban keçisi avı tartışmasına farklı bir yaklaşım!",
+        "url": "https://www.61saat.com/trabzondan-yaban-kecisi-avi-tartismasina-farkli-bir-yaklasim",
+        "source": "61Saat Trabzon",
+        "published": "Sat, 02 Jan 2027 11:42:00 +0300",
+        "base_score": 60,
+        "candidate_score": 75,
+        "priority": "High",
         "matched_keywords": [
-          "ποντιακ",
-          "ποντιακή",
-          "ποντιακή λύρα",
-          "λύρα"
+          "Trabzon",
+          "Of",
+          "tepki",
+          "tartışma",
+          "Trabzon"
         ],
         "content_type": "news"
       },
       {
-        "external_id": "3d89277e4d0bd849e9710003",
+        "external_id": "f0f71b3f372c536364b456ca",
         "mode": "pontos_voice",
-        "title": "Τριάντα χρόνια Πόντος και Μικρά Ασία στα Τρίκαλα – Η Εύξεινος Λέσχη τίμησε την ιστορική της διαδρομή - pontosnews.gr",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWxTS05yWnhFNlc0M043aVVESjZUS0luVTFwY3lLS1RqT05jLUVwMWZYQ25icm5nMERiNk9UbDcwOE0yZnI5c3d4SEFUQk81Q1pHXzBibFdyNDBxSmJwdmVCSW5WdE55MWdsakl0clhseGp5VTMtNWlLNThDS1duS0w5ay1PakxueGhWTW5hWHA2QlU0MHhv?oc=5",
-        "source": "Greek Press Pontic Watch",
-        "published": "Thu, 31 Dec 2026 19:46:43 GMT",
-        "base_score": 100,
-        "candidate_score": 100,
-        "priority": "URGENT",
+        "title": "Trabzon’da geliştirildi, üç ülkede kullanılacak! Çiftçilere yeni mücadele yöntemi",
+        "url": "https://www.61saat.com/trabzonda-gelistirildi-uc-ulkede-kullanilacak-ciftcilere-yeni-mucadele-yontemi",
+        "source": "61Saat Trabzon",
+        "published": "Sat, 02 Jan 2027 11:27:00 +0300",
+        "base_score": 60,
+        "candidate_score": 75,
+        "priority": "High",
         "matched_keywords": [
-          "Pontos",
-          "Πόντος",
-          "Εύξεινος Λέσχη"
+          "Trabzon",
+          "Giresun",
+          "Trabzon",
+          "dil",
+          "vali"
         ],
         "content_type": "news"
       },
       {
-        "external_id": "9f4448312d9766765c9f8848",
+        "external_id": "a04012dca2a9c673cab77509",
         "mode": "pontos_voice",
-        "title": "«Η μικρέσσα η κόκκινεσσα η κοσσάρα»: Ένα λαϊκό παραμύθι στην ποντιακή διάλεκτο - pontosnews.gr",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVRBVFFXS1JnYWFQZkFMaWxBeWs4alRteW56UXdLLWVwVUxDbmhpcjQtcTcwek5BUVRVQmNXWHBqVTVXQjg3a0x6cU5Db3BuVURaSFQ5Sko0OFMyREJTeTRQcWhlbUZQYm53SjBhVVRVN2FoOEozR25PS3A5SVpaTmJ5bkdrNXVYeGdGeDhoU091V2E2bE5VU1Z5bUFrcEh1?oc=5",
-        "source": "Greek Press Pontic Watch",
-        "published": "Thu, 31 Dec 2026 09:22:48 GMT",
-        "base_score": 100,
-        "candidate_score": 100,
-        "priority": "URGENT",
+        "title": "Trabzon'da kadınlar için yeni dönem! Başvurular başladı",
+        "url": "https://www.61saat.com/trabzonda-kadinlar-icin-yeni-donem-basvurular-basladi",
+        "source": "61Saat Trabzon",
+        "published": "Sat, 02 Jan 2027 11:36:00 +0300",
+        "base_score": 46,
+        "candidate_score": 61,
+        "priority": "Normal",
         "matched_keywords": [
-          "Pontos",
-          "ποντιακ",
-          "ποντιακή"
+          "Trabzon",
+          "kültür",
+          "Trabzon"
         ],
         "content_type": "news"
       }
@@ -576,446 +152,20 @@
   },
   "items": [
     {
-      "external_id": "ca69ce3c168887b15f3ea235",
-      "mode": "sportdog",
-      "title": "CONFIRMED: Abdul Rahman Baba signs for PAOK Thessaloniki - www.footballtransfers.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hnMzRTRjJnRlJSN1N4MkstYjVMSC01RjVISUZ1c0o2X1lrRTdOMHJmSlRFVElNM1poN1B4S004Y3dTZFdCSlQ5Z1NuSTNZR1gyaWc0UDB1blJQWWJMdmRvWjR4NHVWNU9DTkdZYklsYnN4ZUE0WUJzdUp5LXVMWVg3OFZWM0d0eEF1Y2xhemNiMm1fa1RHbGJOanBYbngtOFE?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Sat, 02 Jan 2027 00:15:23 GMT",
-      "base_score": 91,
-      "candidate_score": 130,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "PAOK",
-        "transfer",
-        "transfers",
-        "football"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "PAOK",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "762b8f7e4b4b341dbf1b01bc",
-      "mode": "sportdog",
-      "title": "CONFIRMED: Pajtim Kasami signs for Olympiacos Piraeus - www.footballtransfers.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUndNdFctMWFWYlM2WUZpT0ZJZXFFWnlBbWh0Wk8tZ2NoYXB4Rm4tbWZ6WVJELUFRRTdrSTlPQnlmcE4xaXV5RGcxbHlJdFdySDBWaEZnMXJWMGZXUHVRSVFYWl9lTnFPempOZEtreGhoVXhqWU41WXR5ZExha01VYjU2UUZOckdTaUhZaUZYUmlCOXpYaEdkTXpfNnp5VEU?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Fri, 01 Jan 2027 21:37:21 GMT",
-      "base_score": 91,
-      "candidate_score": 130,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Olympiacos",
-        "transfer",
-        "transfers",
-        "football"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Olympiacos",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "46114259d7e450b958ddc26a",
-      "mode": "sportdog",
-      "title": "CONFIRMED: Daniele Verde signs for AEK Athens - www.footballtransfers.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2FMTlB2eTdiSnphZ2lfd056blNoTDZtRG9mc2dydm9uWGpfTkZkc1J2Yk5vVVdZSTk0akVMbTBsQlJIamlYNjkzZzVNaTI0TnNXb2NlM0pqZFlUdlFwRVRJQUpRcVpQOHFDdlllUWUyeFpyWGREYUVPM2JoNEk0a2VRSGM2aUlmakxLYkc0RVFCa1UxQzU0OGgzTQ?oc=5",
-      "source": "AEK Rumour Watch",
-      "published": "Fri, 01 Jan 2027 08:26:57 GMT",
-      "base_score": 91,
-      "candidate_score": 124,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "AEK",
-        "transfer",
-        "transfers",
-        "football"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "AEK",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "3e88c81ca020550846005e76",
-      "mode": "sportdog",
-      "title": "PAOK eye Rui Silva as Sporting’s preference for permanent deal complicates talks - jadwallive.com",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Qb2I1MEw1MmpucEtOSkZiLXpDcFRhcktBMnBQNzdqOWJSNjdCMzBCQnJDT0ZLUk5lRXJMbDYwWnhqODlYYk55OHV0Qzk?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Fri, 01 Jan 2027 21:37:18 GMT",
-      "base_score": 69,
-      "candidate_score": 97,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "PAOK",
-        "deal",
-        "talks"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "PAOK",
-      "readiness": "READY",
-      "needs_second_source": false
-    },
-    {
-      "external_id": "eeef6687cd193231d2ea70d7",
-      "mode": "sportdog",
-      "title": "Jorge Pombo Transfer from Kifisia to PAOK - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kZm1lN3dneC1FZ29XLTVZU0VudFpzZDZPWmExc2NETC03enEyZmVxb3h5MGxRV2daLXJxVl9yd2Y3UFJrZHktemlCRTVSLVJRZXNUc3ZEYVJhZDJpNjhyVDJJYmhiSzVFTHFQVEI4R2V0SDNjWmE0TGV1NkE?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Fri, 01 Jan 2027 15:20:59 GMT",
-      "base_score": 58,
-      "candidate_score": 84,
-      "priority": "High",
-      "matched_keywords": [
-        "PAOK",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "PAOK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "ce4fdfe78a6fbd2045350182",
-      "mode": "sportdog",
-      "title": "Morten Frendrup Transfer from Genoa to Panathinaikos - TransferFeed",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWJRazdYTEVsOEJoOW1ST1MxRHBpNWxraXJLbmdWWTY2YzFMV21VblJ4UGdmUXlzQ3NvYWZXTXhIaWZuZ0FTVmZTb25HczVBaC15bXd5SWQzU3NEMmx2Wmlyc1lCWEhsdzFrbU5vMUYwai1nRnE0VjRXTS1KZ1paMDNlb2pNd1ZVVHdj?oc=5",
-      "source": "TransferFeed Greek Super League",
-      "published": "Thu, 31 Dec 2026 18:45:36 GMT",
-      "base_score": 58,
-      "candidate_score": 78,
-      "priority": "High",
-      "matched_keywords": [
-        "Panathinaikos",
-        "transfer"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "Panathinaikos",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "7a7667a37550eec657ec9c8f",
-      "mode": "sportdog",
-      "title": "Three Bundesliga clubs tracking AEK Athens winger Aboubakary Koita - AfricaSoccer.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDhNZnkzQ296UmxENEFPV0hmdWZrT1RMdElDQU14UHp0YjVoVFBUWTRhb2Qyc0JkdUFuU3h5RGtfaWhtWTRMc1I2RkRvR1gxMVRYWHYtdWtqYWhtck9wa1NPeUsyX3EwWEg5RmE4NENLYVZEVXZsN3RUZHQyQmduUmh0NDR4T0Q2aFRTYzV2SlkxSkJ6d05z?oc=5",
-      "source": "AEK Rumour Watch",
-      "published": "Sat, 02 Jan 2027 00:42:31 GMT",
-      "base_score": 39,
-      "candidate_score": 62,
-      "priority": "Normal",
-      "matched_keywords": [
-        "AEK",
-        "winger"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "AEK",
-      "readiness": "VERIFY",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "b18b045488a36445a04310ff",
-      "mode": "sportdog",
-      "title": "PAOK eye loan for Sporting's Rui Silva, but Sporting close door on January exit - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CQ241MExoak56Z3lNdlVWU2VsQ2pNb3lhblFSb29ZQUliRnFYVzdGX25nWlE1dkYwLXFDRWYwRkdpVC0zZTZHWlo5cm94RGs?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Fri, 01 Jan 2027 09:48:00 GMT",
+      "external_id": "b1b1a06a2a9467f1bbfc9c60",
+      "mode": "geopolitico",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "url": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "source": "Defense News",
+      "published": "Sat, 02 Jan 2027 01:05:47 +0000",
       "base_score": 44,
-      "candidate_score": 58,
+      "candidate_score": 50,
       "priority": "Normal",
       "matched_keywords": [
-        "PAOK",
-        "loan"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "PAOK",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "00d3cfc2c5a948362a773439",
-      "mode": "sportdog",
-      "title": "Roger Hinojo: Olympiacos keeps pushing after two official bids - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmp6TjVGMjlVaUhrdWZzc0Y0WHBFZzAwOExPYW1JTXJpb2NuSzBnQV8wZHY2ZmNuRW1URW9oZFQzWDZ3VnpXVmdCcHNqa2hlVGZIQlVWSDBKSkJLbUV0U1RCRmpkSnNxY1ZySk1PSmJRWFBNZ0ZFTF9INTB5NmV1YjZKa0R3RmVYaENaRTFwR2Q5aU10TUNtTDdqWkM5VFZu?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Thu, 31 Dec 2026 15:25:05 GMT",
-      "base_score": 50,
-      "candidate_score": 58,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos",
-        "bid"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "d29f07ea70cebefd8e144939",
-      "mode": "sportdog",
-      "title": "Olympiacos – Kalamata – live · stream · lineups | Greek Cup | All Football - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55WGpkMGRtWkpRbk9OcXFtVDlaQWg2YWx5Z3dSNjVrWTJqTkxxbjRPbkxvaHdOeHVHNG43MlM3bFZuMEg0R0xOU09PdlNOVjNC?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Fri, 01 Jan 2027 11:31:21 GMT",
-      "base_score": 41,
-      "candidate_score": 55,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos",
-        "football"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "2cfc7c527224030727a40e4d",
-      "mode": "sportdog",
-      "title": "Rui Silva on PAOK's radar: loan with a buy option - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYS1ZenlXMlI5QXNqN29WcW9hMGo3SFhvd0JIY2IxNnJabGhzWEJVd2xXSUZZQjlsem5zaU9VR1p0dVRjYlM5SWtFcXZQVkp4bHpjaDhVaVA2endPTkFZajV6SmJIZnExYk9zS09YYU5jQTM0TVkyYi1mYTBidldZeWt5cWQzQWZpY0hjZlJYVGhFTmZsNmc?oc=5",
-      "source": "PAOK Rumour Watch",
-      "published": "Thu, 31 Dec 2026 15:31:36 GMT",
-      "base_score": 44,
-      "candidate_score": 52,
-      "priority": "Normal",
-      "matched_keywords": [
-        "PAOK",
-        "loan"
-      ],
-      "content_type": "news",
-      "editorial_type": "Transfer Report",
-      "team": "PAOK",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "ccc906910efcc688726aec69",
-      "mode": "sportdog",
-      "title": "Fenerbahçe beat Panathinaikos 76-72 for seventh straight EuroLeague win and 12-0 home record - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JZFAyNXVuUzROdGRsSnVuTjFOQUdIZ3dESVV3M1lzZlk0YnhDZl9oMnRzRE9rSVpMM1RFclA1Qi03ZkhVLWFLNkRuczQ1M3M?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Fri, 01 Jan 2027 18:32:00 GMT",
-      "base_score": 31,
-      "candidate_score": 45,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "7b2c027dbf13b0b0ad439241",
-      "mode": "sportdog",
-      "title": "Roger Hinojo’s Espanyol future attracts Olympiacos interest amid Saudi approaches - AfricaSoccer.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0JDNlItRVp4SFlvZ0RsVEtqQTN3X3R6SHF5TF9ORmo3Vkd4cmRxSmswNFBLYnRYa3QzU01NNEY2NkFNN1ZtSm1ad3BaQ241emlTWVZkRlNRRzBmM3FnQjFNSmdhNXotRnd4Y1VnbXdBaDczUTlQeDdGUVJWMUhBdE1nYXZudjE4WElXbmk2bERRN0FNTVVnOW9PNDhyMG0wU3BJbFg1RE1JQQ?oc=5",
-      "source": "Olympiacos Rumour Watch",
-      "published": "Fri, 01 Jan 2027 08:33:13 GMT",
-      "base_score": 31,
-      "candidate_score": 42,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Olympiacos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Olympiacos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "7a752b4742d05c3a2cae1c22",
-      "mode": "sportdog",
-      "title": "Elmin Rastoder- Panathinaikos - ligue1.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hRGNiREY2MHl6OWU3TVBGek5SamxYT0RyemVDb0FkYXZscE5lZnJrMHFkN19nRXcyQVpBQTN5SGNBMzdEbWhSNkFJZ3B4cS1ZOEl0azdTbkNITGUyZ0Zad2tNOW9YSlB1N29fMlZn?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Fri, 01 Jan 2027 07:18:10 GMT",
-      "base_score": 31,
-      "candidate_score": 42,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "2c9631bd1f5bca37389f9682",
-      "mode": "sportdog",
-      "title": "Panathinaikos thank fans as EuroLeague home average hits 18,031 - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TS1lZS2ROWmRyYjl6MkhILXY4Z001MlppdldDSUlVQXpXbEVNLXg4amM3N3FlejBKZnNYZzFuLVBXY2RQQ3phanFBWlhwNzA?oc=5",
-      "source": "Panathinaikos Rumour Watch",
-      "published": "Thu, 31 Dec 2026 18:47:00 GMT",
-      "base_score": 31,
-      "candidate_score": 39,
-      "priority": "Normal",
-      "matched_keywords": [
-        "Panathinaikos"
-      ],
-      "content_type": "news",
-      "editorial_type": "Team News",
-      "team": "Panathinaikos",
-      "readiness": "WATCH",
-      "needs_second_source": true
-    },
-    {
-      "external_id": "a80e5c53b209874b46af4b78",
-      "mode": "geopolitico",
-      "title": "Yunanistan'ın gözünden S-400 süreci: Atina F-35'lerin müttefik ülkelere karşı kullanılmamasını talep edecek - Gazete Oksijen",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVjNvd2ZKTG5GRENYZmRWVm81Q1NjNHMtX3Fid3VtX0Zqd1NhRUlybFdaYi1Nb3ZiU0s1a2NudDYtTi11eVlqSlpEQkxsT0Q1cEpZeWExOVJFdmFxcS1kb3RTbHEwT2E0cnZzbGV2bFFfTUZYTEQyQ1dJMFc5VXJOdkg4dFliZGotT2RsbUxtdVdKb3MzX3laVXp1X1daMTVBVnlGdDNiOXlpOGx6b3k5aFQ5eXYtLXlLTFZPMm1IYlVoQWNaNDFjckJiXzFBZGlpa2I2bklsU29MRlE?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Sat, 02 Jan 2027 01:31:23 GMT",
-      "base_score": 100,
-      "candidate_score": 115,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Yunanistan",
-        "S-400",
-        "F-35",
-        "Atina",
-        "F-35"
-      ],
-      "content_type": "turkey_greece"
-    },
-    {
-      "external_id": "2e5e9d2ecc6ae99a406968d8",
-      "mode": "geopolitico",
-      "title": "ABD’nin Doğu Akdeniz planı şekillendi: Güney Kıbrıs merkezde, Türkiye dışarıda - Bağımsız Gazete",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0E5WFVDc1M2eHB6UHdhRHpPUExySDFpQkpmeDZJVUVvMXFUUS04UElqN1BxR0ZzdThFVlptbjJabVZoQmk0OV92d1BpY2VCZC1OM1hCUUExcGhwcWFHOEJaZkhVSmRrVXVsekxmLS1jeUZnb2dQTWkxT3UxU2JxMTE0eGFubHFvUlVQakxhX1ctZnhPYWJEN3FhbmtsdDJpN3c?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Fri, 01 Jan 2027 10:39:00 GMT",
-      "base_score": 100,
-      "candidate_score": 106,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Doğu Akdeniz",
-        "Kıbrıs",
-        "Güney Kıbrıs"
-      ],
-      "content_type": "turkey_greece"
-    },
-    {
-      "external_id": "84d614d269f41dc7bbbf3d4c",
-      "mode": "geopolitico",
-      "title": "Egypt Joins Trump’s Deal With Israel, Greece and Cyprus - Egyptian Streets",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlEwQnFsZjhjM1ZhSzBleEh5TnpCNHdNSTY5Z3o4eXhRREYtYlNiQ1dwYUE1eF9TdWlYNEowMWNIeTRPT0xXRE41ZmlDUXkwSDhBRmtrRlc2Wmp1ZmpTc1d0SmEtbUp4SHhQSHBLWUg4ZHFlWlcxU2JQYm9sbkt3Q3RSV2hMSDJpMEhrQ0s4bV9XZFpRMDYwOQ?oc=5",
-      "source": "Greece Israel Strategic Watch",
-      "published": "Fri, 01 Jan 2027 18:48:59 GMT",
-      "base_score": 90,
-      "candidate_score": 100,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Greece",
         "Israel",
-        "Cyprus"
+        "Iran"
       ],
       "content_type": "news"
-    },
-    {
-      "external_id": "6cf0b239893b139d6e64d698",
-      "mode": "geopolitico",
-      "title": "Saudi-Pakistan Defense Pact: The Nuclear Question Riyadh and Islamabad Leave Open - The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDNnbjk4dy1xX1NZOXd3a1BZRHJsLU90Z2ZXc3c3Mk5CRXdaTzJCZHRQZlJHSTNEd3VrSmZNT3FyNE05SnVaR3ZxY25mQzJYWjE4SFVQV3Q5Qnd1bm0xMkZWUkp3V21yVk1BX0FEWS1NTWlpaWNIcGNjR3pib0pmcVVleUNLTG1vVElVa3hSSDdLTzRUVG1iNlpEZjBTcWpUcHFISFJkSEc3ekZ0czlPdXk1dTJXRl9wSDA0?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Thu, 31 Dec 2026 21:48:02 GMT",
-      "base_score": 94,
-      "candidate_score": 97,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Pakistan",
-        "Pakistan defense",
-        "Islamabad",
-        "defense"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "b9fc061cac13403de02c44a1",
-      "mode": "geopolitico",
-      "title": "Trump Signs Act Making Egypt, Greece, Cyprus and Israel US Partners: 8 outlets compared - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZTFNVVhNY3hKY015RDY4bnFIck96b2xzQlRBZVdmWE1mZ2YwU1lTRm1OT2JlMDdOUl9ELTBQQVF3T2RBSW9xQmtwUVFfMGFXajBuaTJKOHktTTVPTm83Z0ZJN3lyekNTLTNycU8tWlBNUzhsVUdyRGIxR1pvb0g0bFlxV1JUbGFzdDQ2YjlVNEFsSmxtOWd5NWlQU0htVmNoTzdCcFhKOTJPU2JELVBlT3FrNUZuS1NkV0VkRDFaNHdiY21kelIyNGtQWlR1QjhlbG9YOEdB?oc=5",
-      "source": "Cyprus Eastern Mediterranean Watch",
-      "published": "Fri, 01 Jan 2027 20:24:26 GMT",
-      "base_score": 86,
-      "candidate_score": 96,
-      "priority": "URGENT",
-      "matched_keywords": [
-        "Greece",
-        "Israel",
-        "Cyprus"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "71ab3db2944fc3b53178f0ce",
-      "mode": "geopolitico",
-      "title": "China Reaffirms Support for Pakistan's Counterterrorism Efforts - thekabultribune.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hS2RHdTRPcTRWT080X0paMnpHUi12NWxzM3I2b2FFV3FWX3NQdkVwdWItUW15U3czc1I2QUl1M3Jhemo3SDdkOVV3aDRONm8?oc=5",
-      "source": "Pakistan Security Watch",
-      "published": "Fri, 01 Jan 2027 11:04:42 GMT",
-      "base_score": 88,
-      "candidate_score": 94,
-      "priority": "High",
-      "matched_keywords": [
-        "Pakistan",
-        "China",
-        "terrorism",
-        "counterterrorism"
-      ],
-      "content_type": "news"
-    },
-    {
-      "external_id": "29a11f68526bd1d7c4c551ce",
-      "mode": "geopolitico",
-      "title": "Erdoğan’dan yeni yıl mesajında Doğu Akdeniz çıkışı - Bugün Kıbrıs",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96RjltRnJlbjVjdVNkck5SaXhzU081ZU1teHZlLXQ2ZU1fcWpBM2ViVWc1SmJGZlJVWS1QV1ZZenNFSm9rcHl2RWVPeC1zdlVobHA1WElSOThYZkwxdFl4bWhhMFpmRm9MVWxvdGlHYm5vMmFxZENmOUEtdTJBUHM?oc=5",
-      "source": "Turkey Greece Breaking Watch",
-      "published": "Fri, 01 Jan 2027 06:14:23 GMT",
-      "base_score": 84,
-      "candidate_score": 87,
-      "priority": "High",
-      "matched_keywords": [
-        "Doğu Akdeniz",
-        "Kıbrıs",
-        "Erdoğan"
-      ],
-      "content_type": "turkey_greece"
-    },
-    {
-      "external_id": "46061fbd20c937805449b789",
-      "mode": "geopolitico",
-      "title": "[ANALYST WATCH] Namık Tan — Namık Tan | S-400: Stratejik tercihlerin ağır maliyeti ve belirsizliğe açılan bir süreç - T24",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0NQOV9EQXdScy1hUjlOeXIxeDN6MExmWEk5azg4dW5jUGhqWjM0Qnd1RFRhbGRTSktrRS1od0x2Nzc2V1FZZHpvNG5DMEVTU0haZEh6d2ozWTVzbFpjUUN5YzI1VXdIWVcyd2xsTG9HdlJNbEhjX1hWRkFpMHJHQ29CU1psdm12X3pPMWhTUzRTdmZGbzFjWXdoSHVwS2RydXVWVTVQZTdycUVfRm1nM1NYc0xzQUVYc0E?oc=5",
-      "source": "Analysts Watch · Turkey",
-      "published": "Fri, 01 Jan 2027 21:00:00 GMT",
-      "base_score": 75,
-      "candidate_score": 85,
-      "priority": "High",
-      "matched_keywords": [
-        "Namık Tan",
-        "Namık Tan"
-      ],
-      "content_type": "analyst"
     },
     {
       "external_id": "eb640e5a8aa8026e2edb0823",
@@ -1046,7 +196,7 @@
       "source": "e-Pontos",
       "published": "Fri, 01 Jan 2027 15:31:57 +0000",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Πόντου",
@@ -1065,7 +215,7 @@
       "source": "e-Pontos",
       "published": "Fri, 01 Jan 2027 10:50:24 +0000",
       "base_score": 100,
-      "candidate_score": 106,
+      "candidate_score": 103,
       "priority": "URGENT",
       "matched_keywords": [
         "Πόντου",
@@ -1085,54 +235,57 @@
       "content_type": "news"
     },
     {
-      "external_id": "028ae3f2274985123be3c00c",
+      "external_id": "fcff7ce38b281250e3876aab",
       "mode": "pontos_voice",
-      "title": "Αλέξης Τσίπρας: Κάλαντα από την Εύξεινο Λέσχη Αθηνών με ποντιακή λύρα - Pieria24",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZk5BOGhHS2szcG1MVkREZU1RNEo0T2c5UHhtblJ4RVJHTkNoRXNZZlhUUnNzQUhNdzU4NERjeGl2S2xHd0R3MkdMQm9WWlFkcWlkQy1IbkF2QzhyUENHUER2bS03aGdyX0JaTVpfNnJjTUVkSmZNSlUtNlctMVR5eklhWld6NkpZTWxrYWZVcW5pVmxYakE?oc=5",
-      "source": "Greek Press Pontic Watch",
-      "published": "Fri, 01 Jan 2027 06:30:38 GMT",
-      "base_score": 100,
-      "candidate_score": 103,
-      "priority": "URGENT",
+      "title": "Trabzon'dan yaban keçisi avı tartışmasına farklı bir yaklaşım!",
+      "url": "https://www.61saat.com/trabzondan-yaban-kecisi-avi-tartismasina-farkli-bir-yaklasim",
+      "source": "61Saat Trabzon",
+      "published": "Sat, 02 Jan 2027 11:42:00 +0300",
+      "base_score": 60,
+      "candidate_score": 75,
+      "priority": "High",
       "matched_keywords": [
-        "ποντιακ",
-        "ποντιακή",
-        "ποντιακή λύρα",
-        "λύρα"
+        "Trabzon",
+        "Of",
+        "tepki",
+        "tartışma",
+        "Trabzon"
       ],
       "content_type": "news"
     },
     {
-      "external_id": "3d89277e4d0bd849e9710003",
+      "external_id": "f0f71b3f372c536364b456ca",
       "mode": "pontos_voice",
-      "title": "Τριάντα χρόνια Πόντος και Μικρά Ασία στα Τρίκαλα – Η Εύξεινος Λέσχη τίμησε την ιστορική της διαδρομή - pontosnews.gr",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWxTS05yWnhFNlc0M043aVVESjZUS0luVTFwY3lLS1RqT05jLUVwMWZYQ25icm5nMERiNk9UbDcwOE0yZnI5c3d4SEFUQk81Q1pHXzBibFdyNDBxSmJwdmVCSW5WdE55MWdsakl0clhseGp5VTMtNWlLNThDS1duS0w5ay1PakxueGhWTW5hWHA2QlU0MHhv?oc=5",
-      "source": "Greek Press Pontic Watch",
-      "published": "Thu, 31 Dec 2026 19:46:43 GMT",
-      "base_score": 100,
-      "candidate_score": 100,
-      "priority": "URGENT",
+      "title": "Trabzon’da geliştirildi, üç ülkede kullanılacak! Çiftçilere yeni mücadele yöntemi",
+      "url": "https://www.61saat.com/trabzonda-gelistirildi-uc-ulkede-kullanilacak-ciftcilere-yeni-mucadele-yontemi",
+      "source": "61Saat Trabzon",
+      "published": "Sat, 02 Jan 2027 11:27:00 +0300",
+      "base_score": 60,
+      "candidate_score": 75,
+      "priority": "High",
       "matched_keywords": [
-        "Pontos",
-        "Πόντος",
-        "Εύξεινος Λέσχη"
+        "Trabzon",
+        "Giresun",
+        "Trabzon",
+        "dil",
+        "vali"
       ],
       "content_type": "news"
     },
     {
-      "external_id": "9f4448312d9766765c9f8848",
+      "external_id": "a04012dca2a9c673cab77509",
       "mode": "pontos_voice",
-      "title": "«Η μικρέσσα η κόκκινεσσα η κοσσάρα»: Ένα λαϊκό παραμύθι στην ποντιακή διάλεκτο - pontosnews.gr",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVRBVFFXS1JnYWFQZkFMaWxBeWs4alRteW56UXdLLWVwVUxDbmhpcjQtcTcwek5BUVRVQmNXWHBqVTVXQjg3a0x6cU5Db3BuVURaSFQ5Sko0OFMyREJTeTRQcWhlbUZQYm53SjBhVVRVN2FoOEozR25PS3A5SVpaTmJ5bkdrNXVYeGdGeDhoU091V2E2bE5VU1Z5bUFrcEh1?oc=5",
-      "source": "Greek Press Pontic Watch",
-      "published": "Thu, 31 Dec 2026 09:22:48 GMT",
-      "base_score": 100,
-      "candidate_score": 100,
-      "priority": "URGENT",
+      "title": "Trabzon'da kadınlar için yeni dönem! Başvurular başladı",
+      "url": "https://www.61saat.com/trabzonda-kadinlar-icin-yeni-donem-basvurular-basladi",
+      "source": "61Saat Trabzon",
+      "published": "Sat, 02 Jan 2027 11:36:00 +0300",
+      "base_score": 46,
+      "candidate_score": 61,
+      "priority": "Normal",
       "matched_keywords": [
-        "Pontos",
-        "ποντιακ",
-        "ποντιακή"
+        "Trabzon",
+        "kültür",
+        "Trabzon"
       ],
       "content_type": "news"
     }
