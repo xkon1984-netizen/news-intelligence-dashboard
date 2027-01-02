@@ -1,0 +1,293 @@
+{
+  "generated_at": "2027-01-02T10:01:34.983728+00:00",
+  "counts": {
+    "sportdog": 0,
+    "geopolitico": 1,
+    "pontos_voice": 6
+  },
+  "modes": {
+    "sportdog": [],
+    "geopolitico": [
+      {
+        "external_id": "b1b1a06a2a9467f1bbfc9c60",
+        "mode": "geopolitico",
+        "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+        "url": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+        "source": "Defense News",
+        "published": "Sat, 02 Jan 2027 01:05:47 +0000",
+        "base_score": 44,
+        "candidate_score": 50,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Israel",
+          "Iran"
+        ],
+        "content_type": "news"
+      }
+    ],
+    "pontos_voice": [
+      {
+        "external_id": "eb640e5a8aa8026e2edb0823",
+        "mode": "pontos_voice",
+        "title": "Ποντιακός σαματάς σε Κοπανό και Βέροια από τους Μωμόγερους του Μακροχωρίου",
+        "url": "http://epontos.blogspot.com/2027/01/blog-post_986.html",
+        "source": "e-Pontos",
+        "published": "Fri, 01 Jan 2027 17:52:41 +0000",
+        "base_score": 100,
+        "candidate_score": 106,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Ποντίων",
+          "ποντιακ",
+          "ποντιακός",
+          "ποντιακή",
+          "Σύλλογος Ποντίων",
+          "Μωμόγερ",
+          "παράδοση"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "908a83c6df13e27bf85854db",
+        "mode": "pontos_voice",
+        "title": "Οι Μωμόγεροι Αλμωπίας αναβιώνουν στην Αριδαία για ακόμη μία χρονιά",
+        "url": "http://epontos.blogspot.com/2027/01/blog-post_01.html",
+        "source": "e-Pontos",
+        "published": "Fri, 01 Jan 2027 15:31:57 +0000",
+        "base_score": 100,
+        "candidate_score": 103,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Πόντου",
+          "ποντιακ",
+          "Μωμόγερ",
+          "παράδοση",
+          "μνημείο"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "cab2f82187430ec80ace8a4e",
+        "mode": "pontos_voice",
+        "title": "Ιάπωνας τραγουδά Ποντιακά κάλαντα στο Κιότο και ο Κεμεντζές «ταξιδεύει» την παράδοση στην Άπω Ανατολή",
+        "url": "http://epontos.blogspot.com/2027/01/blog-post.html",
+        "source": "e-Pontos",
+        "published": "Fri, 01 Jan 2027 10:50:24 +0000",
+        "base_score": 100,
+        "candidate_score": 103,
+        "priority": "URGENT",
+        "matched_keywords": [
+          "Πόντου",
+          "Ποντίων",
+          "ποντιακ",
+          "Πόντιος",
+          "ποντιακός",
+          "ποντιακή",
+          "Ποντιακός Ελληνισμός",
+          "ποντιακός ελληνισμός",
+          "παράδοση",
+          "λύρα",
+          "τραγούδι",
+          "ιστορία",
+          "πολιτιστική κληρονομιά"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "fcff7ce38b281250e3876aab",
+        "mode": "pontos_voice",
+        "title": "Trabzon'dan yaban keçisi avı tartışmasına farklı bir yaklaşım!",
+        "url": "https://www.61saat.com/trabzondan-yaban-kecisi-avi-tartismasina-farkli-bir-yaklasim",
+        "source": "61Saat Trabzon",
+        "published": "Sat, 02 Jan 2027 11:42:00 +0300",
+        "base_score": 60,
+        "candidate_score": 75,
+        "priority": "High",
+        "matched_keywords": [
+          "Trabzon",
+          "Of",
+          "tepki",
+          "tartışma",
+          "Trabzon"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "f0f71b3f372c536364b456ca",
+        "mode": "pontos_voice",
+        "title": "Trabzon’da geliştirildi, üç ülkede kullanılacak! Çiftçilere yeni mücadele yöntemi",
+        "url": "https://www.61saat.com/trabzonda-gelistirildi-uc-ulkede-kullanilacak-ciftcilere-yeni-mucadele-yontemi",
+        "source": "61Saat Trabzon",
+        "published": "Sat, 02 Jan 2027 11:27:00 +0300",
+        "base_score": 60,
+        "candidate_score": 75,
+        "priority": "High",
+        "matched_keywords": [
+          "Trabzon",
+          "Giresun",
+          "Trabzon",
+          "dil",
+          "vali"
+        ],
+        "content_type": "news"
+      },
+      {
+        "external_id": "a04012dca2a9c673cab77509",
+        "mode": "pontos_voice",
+        "title": "Trabzon'da kadınlar için yeni dönem! Başvurular başladı",
+        "url": "https://www.61saat.com/trabzonda-kadinlar-icin-yeni-donem-basvurular-basladi",
+        "source": "61Saat Trabzon",
+        "published": "Sat, 02 Jan 2027 11:36:00 +0300",
+        "base_score": 46,
+        "candidate_score": 61,
+        "priority": "Normal",
+        "matched_keywords": [
+          "Trabzon",
+          "kültür",
+          "Trabzon"
+        ],
+        "content_type": "news"
+      }
+    ]
+  },
+  "items": [
+    {
+      "external_id": "b1b1a06a2a9467f1bbfc9c60",
+      "mode": "geopolitico",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "url": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "source": "Defense News",
+      "published": "Sat, 02 Jan 2027 01:05:47 +0000",
+      "base_score": 44,
+      "candidate_score": 50,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Israel",
+        "Iran"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "eb640e5a8aa8026e2edb0823",
+      "mode": "pontos_voice",
+      "title": "Ποντιακός σαματάς σε Κοπανό και Βέροια από τους Μωμόγερους του Μακροχωρίου",
+      "url": "http://epontos.blogspot.com/2027/01/blog-post_986.html",
+      "source": "e-Pontos",
+      "published": "Fri, 01 Jan 2027 17:52:41 +0000",
+      "base_score": 100,
+      "candidate_score": 106,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Ποντίων",
+        "ποντιακ",
+        "ποντιακός",
+        "ποντιακή",
+        "Σύλλογος Ποντίων",
+        "Μωμόγερ",
+        "παράδοση"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "908a83c6df13e27bf85854db",
+      "mode": "pontos_voice",
+      "title": "Οι Μωμόγεροι Αλμωπίας αναβιώνουν στην Αριδαία για ακόμη μία χρονιά",
+      "url": "http://epontos.blogspot.com/2027/01/blog-post_01.html",
+      "source": "e-Pontos",
+      "published": "Fri, 01 Jan 2027 15:31:57 +0000",
+      "base_score": 100,
+      "candidate_score": 103,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Πόντου",
+        "ποντιακ",
+        "Μωμόγερ",
+        "παράδοση",
+        "μνημείο"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "cab2f82187430ec80ace8a4e",
+      "mode": "pontos_voice",
+      "title": "Ιάπωνας τραγουδά Ποντιακά κάλαντα στο Κιότο και ο Κεμεντζές «ταξιδεύει» την παράδοση στην Άπω Ανατολή",
+      "url": "http://epontos.blogspot.com/2027/01/blog-post.html",
+      "source": "e-Pontos",
+      "published": "Fri, 01 Jan 2027 10:50:24 +0000",
+      "base_score": 100,
+      "candidate_score": 103,
+      "priority": "URGENT",
+      "matched_keywords": [
+        "Πόντου",
+        "Ποντίων",
+        "ποντιακ",
+        "Πόντιος",
+        "ποντιακός",
+        "ποντιακή",
+        "Ποντιακός Ελληνισμός",
+        "ποντιακός ελληνισμός",
+        "παράδοση",
+        "λύρα",
+        "τραγούδι",
+        "ιστορία",
+        "πολιτιστική κληρονομιά"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "fcff7ce38b281250e3876aab",
+      "mode": "pontos_voice",
+      "title": "Trabzon'dan yaban keçisi avı tartışmasına farklı bir yaklaşım!",
+      "url": "https://www.61saat.com/trabzondan-yaban-kecisi-avi-tartismasina-farkli-bir-yaklasim",
+      "source": "61Saat Trabzon",
+      "published": "Sat, 02 Jan 2027 11:42:00 +0300",
+      "base_score": 60,
+      "candidate_score": 75,
+      "priority": "High",
+      "matched_keywords": [
+        "Trabzon",
+        "Of",
+        "tepki",
+        "tartışma",
+        "Trabzon"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "f0f71b3f372c536364b456ca",
+      "mode": "pontos_voice",
+      "title": "Trabzon’da geliştirildi, üç ülkede kullanılacak! Çiftçilere yeni mücadele yöntemi",
+      "url": "https://www.61saat.com/trabzonda-gelistirildi-uc-ulkede-kullanilacak-ciftcilere-yeni-mucadele-yontemi",
+      "source": "61Saat Trabzon",
+      "published": "Sat, 02 Jan 2027 11:27:00 +0300",
+      "base_score": 60,
+      "candidate_score": 75,
+      "priority": "High",
+      "matched_keywords": [
+        "Trabzon",
+        "Giresun",
+        "Trabzon",
+        "dil",
+        "vali"
+      ],
+      "content_type": "news"
+    },
+    {
+      "external_id": "a04012dca2a9c673cab77509",
+      "mode": "pontos_voice",
+      "title": "Trabzon'da kadınlar için yeni dönem! Başvurular başladı",
+      "url": "https://www.61saat.com/trabzonda-kadinlar-icin-yeni-donem-basvurular-basladi",
+      "source": "61Saat Trabzon",
+      "published": "Sat, 02 Jan 2027 11:36:00 +0300",
+      "base_score": 46,
+      "candidate_score": 61,
+      "priority": "Normal",
+      "matched_keywords": [
+        "Trabzon",
+        "kültür",
+        "Trabzon"
+      ],
+      "content_type": "news"
+    }
+  ]
+}
